@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T11:52",
+ "updated": "2026-12-26T11:21",
  "metiers": [
   "Marketing",
   "Insights",
@@ -20,10 +20,1304 @@
  "articles": [
   {
    "t": "",
+   "u": "https://mastodon.social/@matetleweb/117852319798209032",
+   "o": "Mastodon #IA",
+   "ts": 1798283688.0,
+   "m": [],
+   "s": []
+  },
+  {
+   "t": "Le dirigeant du constructeur automobile chinois n'a pas une haute opinion des véhicules électriques japonais et européens. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNc25JWno2XzJhWWZoQkF6VnRrblloLXYzQnVVQk0zREFvVjBnYlJDVm5vNWNxWS13cG1VaTRENGdUNGNmdkQzU1lWX2NkTGlDQkgxLUt6MVVOVmY4SGNsRGstOUYwYzBrY3dkRFlINEN5WkkwcHdOWDhLXzUtZ0l5dlEyeW1GNWQwWEJDQXVnbnNmdnRndGhCQjkxSmtKcnU3R1E?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798282883.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Tottenham : De Zerbi évoque de nouveaux transferts en janvier - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdFBkR2VGNzg0SzQ1TEE4V21WZzVKYWI3R0hYZjRFZ2JsWEptOHE0ZHFtd2VLTGlVamRzZmJOZGYxcEFfWnBYSzQ0Ynd0SUJ5QXBmeEtEU1IzNEFFbFdlSFVUSGVDeVJPS3IxaDF0RE1zQk5aNW9tMWFaWjc0eVNOT2hvcE5PWUJheWNCcUVwY0tURWZnS2YyMmVLOEFqMElOeGdUdThqS0htYXV4SUFqdFk2b0MzUVk?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798281489.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Trois voitures asiatiques obtiennent zéro étoile aux crash-tests ANCAP en raison de graves défauts - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOakllYksxTXp3N0F2aW5aTkczMm5EMzNodHIzNXVPTklBSzVuSEtWWGt2ZHVXelN3STliSWlXSkRyeDVrOWVtc19sZS1kOXNzZmlOdmoyU3BZNGhEMG5OcjZ6SXlSSTlsaEJVQWt4amRXSjZEa1Nicm9wQ2NaZzRMdDNqQXFDMkVNSGNWNkdlVkxNLUNPQ2gyNWxrVWJZZ2t1Mm8wVTJteGpmald0RURSMl9qSThLbE5ETUhBT285NA?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798281402.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Stellantis débloque 1 565 livraisons de voitures en France - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkpWVlowWUVnLWJEd21PbHFxNUl4Y1BGWE0yOE9RM0Q5cU9kSXJNRmFyZ2pWZ0Z5d1RYTW45aXhmU0kyamhSTmNSLXRxb2hUTnpsRE5DY0RpYXFaQzBUUFNQR1g5STJOMVNmaFkzTEhiMXJxUWpKMVdoTW1PSWkyX3l6Yk8xUGNjZy1DaExQbk1wV2p2b2RrWnNUUmh0cVc0S2xKT2hJWUFubU1VUW5Lc3c5bUhSVXNEcE9Cbk85dw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798281125.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "La Chine et les pays arabes renforcent leur coopération économique en 2026 - سانا",
+   "u": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE4yb2ZseGo3S0d4dnhUUU8xZmhNb1hQZXMzVk5Mc1JXZlQ1YzVRdXNPc1NZU1diMWN2cEp6ZXpFNWxYMjc2Y3EtWjNIcw?oc=5",
+   "o": "سانا",
+   "ts": 1798280520.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "De retour d'études à l'étranger pour devenir livreurs : l'ère des travailleurs « de retour de la mer » en Chine touche-t-elle à sa fin ? - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNRTdoeDdudTFIS3lEUFp1NHhUMXlZNUxXQTY5Q0pUSGVoR19nb0tjWFBCdW9ocm16ZFF4WXY1bXVDYldJY05aalhmc1dhcm5hZUxYaEhTcExaa3FWX0JhMEEtTDVYaVVBQ3BpMFRWcm5vWVNleXFIWC1rSUFfZVo0U3lvc0JKal9FekxZY05wb1cyZld5?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798279955.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "La France étend son réseau mobile sécurisé 4G et 5G pour la police, les pompiers et les services de secours - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSTloeks1WUxXS25Bakw2QVVDb1dod1J1NnU2MXBCTk9XX2dfTlZXYlltc1J5ZEF3OUlLbFNHSlo0UVI4NkxJU2tuS18yTlhGRXpzTElqeG1IemRwWThlYW53bmRrclZKNmNpOU0yS25Ba0k0OS1ENGl4Um9yWGVGQjdRYmpoRTJSc25zY2VVRHoyTi1iWnB4VC1BTTVQdkNzdEx2b1FxSnNTUU8tNGZLdjVaSEZUT1RMVC1FNmVR?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798277204.0,
+   "m": [],
+   "s": [
+    "Médias & télécoms"
+   ]
+  },
+  {
+   "t": "Antarctique et Groenland : étudier l'évolution des glaces - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeHEyWkkyUEF6LXhGWDQtb3dkbFhGNldLZV8zZXNyQjI0QkE1NWFpZ2ZfWVFvNVBXVEEyb2ZIWC05NjRRZy05LWRTemNoNE5ha29uaFFhS040WDN6T3NWSkRaTlJHeU8xX3ZIekVmNGlaNHBtVE9hcG5jdURmMnN0R1Z4UFo4czZJd0pDSnRwcXdhYTJ5MGh4a2dycGFQS2pXOEc0VDlEb1U3VXd6Zzk3VXp1cUVkbFJlalNYYXRvbw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798276878.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "L'industrie allemande confrontée à un recul de la production - وكالة الأنباء السعودية",
+   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBGbkp1SlhFSm9GZUpfMmcyVGpKUW9TTFJRc2FUb3dQQVpKZFZXMUJPeTdadFB3V2lUWGRndnlEdGRQZjdDTEpMTDl3?oc=5",
+   "o": "وكالة الأنباء السعودية",
+   "ts": 1798275795.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Lille : Laurent Davesne nommé à la direction de Positive - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVFROaDhFOWoyTURwOXF2amtNQWxzN3dycFVwQ28tU3hwTnV0OEFkRHQxak1xbXpvV3Z2MERCVEVBUUZZWG9jOTlSVUhxM1lZdkkyWHRkRDBUODkwOFU5ZDB5TlF6bTZsN2Voejdndk5rLUdkV0hKX0NqLWphTXBqbGV1N255RFVJWExQQmhfZnF1VFZZdXU3OGRR?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798275600.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "DécisionIA : Des directions à temps partagé assistées par l'IA - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOUDI4X2l6WDc0WVRUMnhhZlZTT2VWOENQRWhtbjhZbXplTlZTNzBsR1VjZm5sOWVmZFRRNEN0V21tckdMQUFVc0t3Q21qdXU0S1pjR3RwUUJKYzh1VmVicUJab2xrNlVlWHRLSHNMNFl1ZXBEWmpYZ3gxMEtwODh0VXNEb2NBSXFNRXpZM29uckN3cm5KTkJlZFNyU1g1SFhhRUxocGlyRERPTDBMUXU5TmRLZ3dIV3ZHNWlTbmJGbEk?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798275600.0,
+   "m": [
+    "Direction générale"
+   ],
+   "s": []
+  },
+  {
+   "t": "Getac : l'IA embarquée pour sécuriser les réseaux à Vienne - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNajlTTkItcDdqdnhjRkNQRVZFenQ5WFQ2djEyV3NFODhTcXFrVnJqbTBNNEJUSjRTWFRvUlRYMzQ5ckx5MTU3QmpXWDZvbU9xMm5TaWR2MGxUZ0xYYWdxY3lLRnoyS0YwcHdKZnVjNFpPaWdsNGFJb3czSkJMSGZVTVFTWlV1WVMyeWxxczl5dllSell5WXhfUzB1OTU0SDZZY2VzV2MwaFlGVWs?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798275600.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Alternatives à GitHub gratuites et auto-hébergées, comment choisir - Pasquale Pillitteri",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWHh4Y3FfSWxMSGJERmJXblc2YnpjbDdFVGsxRlRQQ0dUeFhzMTZpczJEX2RKRTZGRlBmS3ZvOU5ULW01SmhMQkRpYU8xRTN4UV8tTHI2b05ZRGxaeVpHZXdpbDFPbm8wSW1tWkp3aGduMnlabWd5bmlrY0Q2bkhXMFhSU1ZiWnBnSjRxQXR6MFJOQ3N3OEp6MmpkRkdKbnhWajlyQ25PZVZvcUctSXc?oc=5",
+   "o": "Pasquale Pillitteri",
+   "ts": 1798275344.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Oberharz : alerte orange aux rafales de vent violent - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDN5T01UZUQ4Vzg1by16eVVSUWo4SXZTV3NkTElwYnNCMFJnM2kwc0JsSnJqbWhWekxQNEF5cTJ5T0tWMTZVMzY0a0FpSW9FUG4zSTdhc2diSHg3blQwdFM4TDZFak4tWXRKSDlLWV9uTnpwcUdkX1BYemsxRlVubW5rcmYzczhPMlJVcENhM1VPUHNRUUQ4R3JxSDlQV1NLR2VSWUpTY0N4R3Y5Q09nY0pvbEx4THhJ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798275310.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Peugeot rappelle des 3008 et 5008 pour un problème de pneus - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUJyN1ZLV21BelBDdlctOXg0Q01NaVJyVXpkR2dWWDJhZFVvTS1NeFJGWHhCbnRnUDVvc3lvOUlRUjFVMVU1VUNPSmFINUNMZ0J4TGVrWGp6WGFNSVlrSG1QbF8wMlNzRVc2eElxZ2k1VkZaWG5TUGF1Y0pYV2hvTUZEcUZZNU54WlJVWEwyZ0JVcU1UOUFKZ2tJTjRTaXZQTVYyMGhhWHRIYzJPNXkyVTBlQll5Y3pWejNLbGFRMA?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798274323.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Tunisie | Investissement : NAFFCO étudie une implantation industrielle - Afrimag",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1nakZIbFpMd2pqWEFfR1VoZVBpdHhBQTRzWlMtSEJ2OWlBSVFnNlpkSGJpdWtvOGNNYU9TclZWdm0tcW4tMndxeWRmRl9TQ0Q2ZmZQWGlwZVhRcmNkLXNBR2k0TkllalNocERJVWJn?oc=5",
+   "o": "Afrimag",
+   "ts": 1798274166.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "La révolution des machines : l'emploi en pleine mutation et le risque d'une nouvelle fracture sociale - Atalayar",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNUHg3V3NzN3k5UWFObG5hQ1ltTW44a0x4MWJST3FDYy1VWU1VV01oR2FKeHQ3emczbmc3X19HQkRJNUJLTW1XSUdWQ1B2b0NxUmRYamoyUV9MQTdEd0NwTndaNW9XODN0U09ZX1VQRnhHUHpHTV9CWDllTlQ4eGVTMG1HTkx2RVNzWlVxbC1kYm9UVGcwdzEwYWZDUi1BT0QxTWxxaVN4aE93cUpsS2pCWG5YTE9CQTM5Z1RMaXZiQ3A2SVVsOFBpM0tVaElyb0VncFpYY2tVTThuVWloYlZWeHJFNFVhNHpENWdmOURRN3BXNFRMdlMxVU9nS1Q?oc=5",
+   "o": "Atalayar",
+   "ts": 1798273800.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Micro-entrepreneur, le prélèvement Urssaf par les plateformes arrive en 2027 - Pasquale Pillitteri",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOR3IwVThPeHE4Y1dMUUItRVVTQVJLbllUa215UVN3ZU90QmNyRUpPcHFDUUVIbzdJQ3k5em9yUGtxYURGQ2NzcU9VYlo0RUdkVngyUjdlbmhHdTRsUVczSjNBNWg3M3FlRC1BblpzMDdJQXJIaWxiMUZNNGpOcERnZXNxNG5oaWhvNW94c0JTWHRwdktOQjNwM0c1N1BPSGM?oc=5",
+   "o": "Pasquale Pillitteri",
+   "ts": 1798273495.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Cora Schumacher à 50 ans : carrière et nouveaux projets - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeVhNenhCQmQ4ODY2QTAwcWJreHA4RTZ5MkhFeHRrY08tcnNTTlJZV1BMWE0yLTRuVlAtNTBRWEU2QjNyLWYzWFpEZFhuOEpaWm9EUUk0VnUxVzNiYXlGcEdqMUptOEd5Y0Z2NDJHRDVPcFkzc0JQWjUzRnh6R29oX0tELWpiU0xETmlNckRWMUFQY1JTZEJwdHhRaU9BajhUbFFBWUYtNWt5X0oxVHpaSjNJTjFvcWNZTFYyYlI5ZFVZSWc?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798273370.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Secrétaire, assistant juridique, traducteur ou développeur web, agent logistique...: ces métiers que l’intelligence artificielle menace - Charente Libre",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQYXo1YVMxbURjT3BDVmlzeDFnal9mZU9zRkdQaXRTV2t1cU5vbTByWVVUNjlYU0xuRmhsY0k0NlNRQ0QxVHFCeGVhZThyOG9DdnRVSE9YV21mMzhJY2lXQ3lMX0hMOFl6U29CcTUtcEkxOTlZQmVYX2tLT2liOEFPZVViR3c4TDRiRkVaSFVveE5IanZ3S1NZbGkzMUdfY1EyMUdmY3NNaVFhQy1fME40WHJCUUFZNDVRRjhSZWZkMlRuR0pQNm5LRVctYVo0c3Y3U1ZoYkhOU0lmdw?oc=5",
+   "o": "Charente Libre",
+   "ts": 1798272779.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Le retour du CD porté par la génération Z et la K-pop - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWS1XQmdQdzk0Wld2MHh0dTg1RnVpWU1kV0RlVGJTdnlnQlNlVG5IUm8xbVkzS3lUcG1jNXpESmViMElGdFFleGVqNWtyTGlITnc1OXRUX2RhWWVOTW1jaXJMZ3N5VmdiWXVCd0x1b1VEY05Ham9GUU02S0hXNld0LXp5WWhLZnFvNzN4SDVmNEpvYXVUMVRVM05GTnRBZkxXZlFFLUpyaEZtd0FEZ0VBSU45SWI3dDBMaGc?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798272553.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "BYD dépasse Kia sur le marché automobile européen - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPbDBsekZ4ci0zcVhZU0FsdWxsSzhJMTV1cF8waWpaWG5mbENxVnU2Sks3NDc1QnR6YlJBMzI4R2FRelBDZnU0Nm14NlEtTkFsZ1FOZllEM1NrSGlFTHd4ay1rWElhZi1Uek9CWGgyUUVhVUc4U1RoRkMwQlFHN2FTOGdHU1pCVHAzaGJoWHh5TWsza3Y5ZGpLQl9kUWdBMUNXR0dReXhha3pwN2Vic2pMTTFXLUFWSXVBWVFmV3J3bw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798272523.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Pourquoi les marques cherchent-elles à créer leurs propres communautés ? - vu-magazine.com",
+   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPWG1yRHVsN2hFMU1CLWRMOUotUFFpR3Y1dDIxTzVWS3g5T1FXU1UwaHBMRG5MdEhsYkxHNThmeEp1d1A4N2lJWWtnV1hFemNEV0NLa2dtQ2xXSTVQVXZRbWRRZFBWMXVTTzV2ZWhjVHlnTlZKY0xhNUdGSkpaSFJURVBnbzJjMWV5OXc?oc=5",
+   "o": "vu-magazine.com",
+   "ts": 1798272000.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Le Brief Tech du 26 décembre 2026 : Meta, Tesla, Google et Nvidia au cœur de l’actualité - s2pmag",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQandTaXJPd3FFeVRxemEwdHBxVU9iTllrZWF1WS1DZ3YyMHVkMWxuUjhIbUo2NDZBRlhVd18yaUlJaThBQ0JjTDY4YW9OSFlmbDd4N1NlbEdORWJ3OTdVVDNGQ0NwUk52bjFiZXB6bHRQU0NJR3ZJSXowUmxJNWVUN09Nb1BaVXduLUE0YUs4MGhtNk81cmJzb0RoYWdPYTd6d0IyLThR?oc=5",
+   "o": "s2pmag",
+   "ts": 1798271671.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "HelloFresh victime d'une cyberattaque utilisant l'intelligence artificielle - 7sur7.be",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNVHI4V1E0b2N2ak85RmI1b2NPTV9ZYWZwS0NwNUxJX1hPSEFKSHNpTmF6WFppenJ2VGdJRWR5UUxacVJscmJzQnU1Vk8ta2l2T0VGRVBOdHV6V3NRc1JHaDRxVHV5a2NLdlYtZ3ZBMTE2ZlFpZmt2UTZXdXJfdDRYX3p2T3lJSW9laVYxQ3d1Z3FyVHV5VVBjTXBSUU9sWEUwZ2tSemR0eUJOc3FrV3Fpengybw?oc=5",
+   "o": "7sur7.be",
+   "ts": 1798271580.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Thaïlande : le taux directeur reste à 1 %, la croissance revue à la hausse - Gavroche Thaïlande",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNcWpoQmNIMmhYMlBiTndmeXpubEh1QmFtYXVoMm1kOXZ4THhJdktqeC15Sk5tOFYxV0F2bFg0RjZwNy12TFdQbjIxWTZyRzlXNHJqdVQzakZmUVdoUjNyeG52YUs1SXBkTjlNNkJPRXFKSmRwS0lLSzkydVNsZUxsLWt1eHUtLVBYdjVJaU5uYlF5MjI0cGdN?oc=5",
+   "o": "Gavroche Thaïlande",
+   "ts": 1798271193.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Vidéo : François Hollande en Renault 5 Turbo façon Retour vers le futur pour 2027 - Les Voitures",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZHYyTEdaZUxzSmlYMUphWjJxSnhFcW9TY3hEeXcyWGUwNlJNNlRaN1BiN21QaXY0MGJFWFlGZDlrbDU1M2xIalJFd0h6cF85SDFLLVVobEd4NXpUOVpydVRNVERoWG5ReG5YbDhSVTZaRElMREF3a253Z3hhenFNdURFYzHSAYoBQVVfeXFMTzl4alhQeGF5eWFvQVdaZjBoWEp5bjc1WjVkU0o2eG1rSHhrbFFfVkM0dTBJcE9pSXlGZk5KTmtzbThmUDdfM3ZUVVJVb0VnLW9ieEtocUVFbGxGRVl2bEJyQnhNdEk0V0xRTmhiM3QyLVlsM2lycnNTZlZPdWhxZy1pdFQxTldFNjhB?oc=5",
+   "o": "Les Voitures",
+   "ts": 1798271091.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Microverdi : le mini 4x4 électrique à moins de 15 000 € - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOV2hyMEFHTWdSU2hlLWNQWVljQ0Y4VGkwd1FVVk1iNG5XX09uaVZUbzAtZ01ob0RBMWFaZkJMR1dnVEs4RzBhZGJRbkxyRVIyOWNFY1RtV25KbUFHQjhWd082OUI2cGFIeXN5SFg2YmZLcFBVMlF2dDJ2cHkxZGh2R0lENkhkaHktT2JOakthTVUxYlFhRlE0UFN5RzNhVDZTbl9zNkNQVEZ3djRwMDJyZVRoRGFOVmEtZEkzV2JyWQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798270779.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "L'industrie minière du cuivre est confrontée à un déficit d'investissement de 332 milliards de dollars. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQnhKWXFQTkN2OEFQUWdKUS0wOGNVOXR6em1qUEdXT01qdVU5V1BsdmlSYkN0OE1ZeGxTdG9BT0Z6dFFrN2JuZDJXdVhzeE9JOUxCa3FOU0VraDBLaEdMOXNqZG9sZWlHY0p0bFFoa21ZZi1RMVdCZGpEWXROS3Uxam9udlBIbE4xb2oyUDBB?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798268947.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Lyon : Stéphanie Boisseleau décrypte les métiers de demain - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEd6dWlETXpCemNDdktyd05qOGxyTVpfWXQ1ajFzX2RCRTllaWZhN0VMdHp0NGcxRURQcVhfUzFxZkZxN2llT2xoT3RLdGZfbTF4dnUwT3JuODhtVVhQWHhUdVV6WVYxMEF2dXlBWGR5YTdVQ2ZlWGFfUHN4MDBJMXRYeU1nZE5kUnZIMzd2UTRfTFh5VUY0UWoxSkRSaE5rcUcxZ1FodlVNNkZNZWFTemhIMlZiTzdsd2FpcVQ1MVpnQQ?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798268400.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Pierre Wunsch : “Il n’y a pas encore d’impact clair de l’IA sur l’emploi et la productivité” - Trends-Tendances",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNeWQ3Z255bXlIWXVmVEdtM2N4V1NMV2tHWG5YeHd1TkxXVG1XVG9oN1VMTm1IWlVrcG1zOUhHbWd0SUZCTlBROFVQYUFxUGk2U0ZCbVVIM1JrY0VmM0VBSzBVcmpiczFpc21zWFRoU2ZjYVl0RVZSVlFCbDNud1BGaUhBWXcydFI3TjZueWVPX0lkSU9XOTY3WGJydUdlZXJNTFA0bDZGR3UtdlJ0RGxGV1huUTZRT0o3dHE4M3gtVjVzbW8?oc=5",
+   "o": "Trends-Tendances",
+   "ts": 1798268400.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Xpeng et Magna prévoient une usine en Slovénie - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONmNJcFk5TG5BSU81Zm91cTdFcUtqZXo2SkcyTGpjTWhBT0pXdFFVSzZHbHVneXBiNVBlUWItUlMzdkxOWWhfb3pzS3JNUVlZdVR3MU5ieWx4N1ZMV2dhNGdHUm9KSk5YSVA0TF9peV9ScFZpRUNENVRyTzdfZ2NtZ3Qzdk9JTjdEWXYxWWNxZVlaeEVlSHBycTh6SGVjYUhjeXdvR1ZUR0xnUlMxQTZwSUhaN0xOTmY5TkZjM2pIUQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798268062.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "L'Europe mise sur le quantique pour rattraper son retard face aux États-Unis et à la Chine - AOL.co.uk",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOWXo0OXpIX0IwTHByZF9CMjRWNUxPTkZMVGJGUzBoRFctRldoZE9jN2p6eThEM252c3pSeVpPblFTMzJZWDZtbHVTMlBtUUZETGRDV0g5MThfdGhTb1NUenkyYS1ISEZmbmZyZlcyT0NScERwVDFyY3hmOENSSlhQZ2t4amk0OVhfMzFOUHVB?oc=5",
+   "o": "AOL.co.uk",
+   "ts": 1798267500.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Panne de télésiège en Pologne : 24 skieurs évacués - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdm16cTBPdGF6eFIycUlIbFQ1TVdVNEVMMVlSWlFzY0xVSTVxQ21vazQ0bFhVeGxSU0QtRFhoY2JRemdhRVEySVRBRmpBTkx6RmlFU3pheWJkWXV4R29UdW9CVzBhRzVMMFc1Vzd1SFFnYXpJemhfRmFpUjdsOHdBYjVQYXRTTk9LVEJYUG8zMzJ5M2Z4bFQzU2dZX2p1TlRlOU9LaWtUU1FwcURCVGoxRnVCZ05VWUFp?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798267335.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Des caméras à intelligence artificielle à la gouvernance intelligente : innover dans la gestion du trafic dans la capitale. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQaVZZZmgwR1JPYTJGZ2xhRnZwRUMyN1dNY0xHSWJVcHRQT2dhaDNMbFNJZGZOMGdZeGV4WTNodzhldVFBSXJCQ3ZwSTR4Rkg5Q2tLQWplbW9zRjRCb3B5eTZLOUNaSlZJRUp3N3FRVjhoZ1NOOUFSRTVUTl83ZmRWOFBkd0VqS21sOUhJMmRCdktNVHdpYnptR2xMVElrV2NxdDQxRjY3YnhjUmJ5NEl3?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798266731.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Rosalía: le film du concert LUX Tour à Miami en ligne - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeUZtaGYzai1wSUVpcDIzdmNmS2lWNEViOHA3V0w2cjFpc0dra0hMaU9VcF9SU0N6VDl1WnFIRVU1ZC10Vi1KdnRQYlo5UU5iWmliV0RERHRmVlM0UzB5NEJFY2ZnejFlX3hOWHVxSlpWSU42X1hYbUtsakwwZ3pCc2dWRUR1N2FTOVc0QkRySVV1bTM3bkg2ZERRSWdPTkZ3SGhmNnRpek0zMDBRaGttcU5xcHFleTBsaEE?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798265697.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Le premier Tesla Cybercab livré à un client particulier est venu tout seul depuis l’usine - MotorsActu",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQa0dCalo5RGhVR1NIQ283aDd1d2thQ3BvSVVxQWlnZl83NHY4VEw1bEJINU5qZzYyQ1lwTW9iOFYxYVBLN05EQVFJMlVUR1BMZFhEQWVsaUV0d05GVEhMX08tUjJ1TnpRaFVJLWEyUGM3bU1oX2Z5QWgwOHJ0TFZQNXJldlZjYWVaTF9V0gGTAUFVX3lxTE5OQkJhb2ZJN09DVVVuaVdic3lzX0RTYnNIOXVXblFwSXRoMnk3U2kybWl6NV92VU5EeEVod2lTZGNaeWstTlh6V1o3bGtXQXFMYzVkZUs3WWhERUJyMngzYV9YQWJPeWFzTFlqN2d6NlJYRTJkb3U5RU51UjEyR2x2UG1nQkd4VTZrcHpweXFoZE1qZw?oc=5",
+   "o": "MotorsActu",
+   "ts": 1798265635.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Le prix « Make in Vietnam 2026 » récompensera pour la première fois des produits intégrant l'intelligence artificielle. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOEtuczNyMVhFMWQxWERVMVVGa2QweldHOVlCa094VlNwQm8ySTZBUUx2UlA3YlBFVjNkbHlLNEZRUk5JVWZHUFpyaGhmV0I2MlJIREp0bEpKRkxqRmg0cHJOb0hudnI2SUdiX0MxTkxyUjRlS3RMbXhaZjVzWFNTZmVVUklJS1kyQWpsZjU3MEE0aThRdDNnNFVVUXJNRnd2MGU2Uw?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798264958.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Éco d'ici éco d'ailleurs - 2026, année de la défense des souverainetés économiques - RFI",
+   "u": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQc09hRWF5Skp3SE5DVHh3TDZNUFhiZENHUS1QcDBmZE5HUlpRMU4yaHpYb1ZpbXRZTWtwRVVhY2RhN2N6ZFZmUHpzZVI2TjRzSTFQVTh3bktCSFZWWVBZaEg5Rk9ReU00RGJSTUVpZWlYZUdPajBaUXhqT0RCdDhuUEU0QkNSNHlNcE03X1c1MmZheS0wTjdETjVZMDkwOV9HeHVyT3Q3VXg5QlMybzhQOEdYOXRNNWJnWkhWNVFkM0FxV1hlcmE5TThZZC1uY2J3SU9BQ3l5QmZvUUF1YW82bHpTT1hyREVDT2VZVzM0dFo1QQ?oc=5",
+   "o": "RFI",
+   "ts": 1798264806.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Foodstuffs enquête sur un accès aux données clients - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMUtBRUxsTE9Jb3d5V3pHczUwUEJFU0ZsSTRDSnc5NlVEb1UyX20tQXJLT3d4c1A0TE5UZ0lzTHZfeE5mQWZ5eW83UVBqWDZIcm1GZ3Vfa1o5N0ZMVVVva2Z2WHhuaUliNzFUTTJGTEktQzgyQlItcWN5ekhGX1dEWHQ2OWZhdm1zZFNwWjFYLVRDRjRtUmpKQU91dFN2dU5XWmd6U0c5VHYxa1h0b0h1T2NmOW1Db05pTzk3TEdiYw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798264612.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Microsoft Copilot accueille Claude Opus 5.6 et Sonnet 5.6 - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2Zad0RraHlZTk91dVpMV0F6NTRUVTB1R041Ujlod3lQRWFLRWtfeE1xclRkNWF3dFd5NlJVeGFlaTc2elhZVV96bkdueWhPMVdqa0Z5YlBkMXRocU04VkFuY19KemR4OUlCbDlmZEJHQ3JZdWxZR0FMblhWZzZnazZiMDJKMFJ6SmlWNW1lbm41VngxMlp6a1hUdWtfNnRVaGtoUUtMYmkydjBNZGhNX3ZwemJwX3hsQk9pZFVZaw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798263751.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Le mythique mini compresseur Bosch sans fil N°1 des ventes et noté 4,6/5 a convaincu plus de 25 000 personnes sur Amazon - Auto Plus",
+   "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxONnZrck51N0V1bFRWdzVUczFyUHJ0aktyM1Q3YWM0cEoyTTdHd1Vaa2ZyUloyM2Y0TU9sV2lSZ3FwWklIcDBhUGZPaVUwU2c1ZS1zRllPTWZyZUNFZXl0aUZROUotdG1aZmVMZVBWODFrSHhjcmpZMmVfcVhhR1RCSDNfNndtRko4ZGg2ODZNYzJYMUFtLVlVS0VtX3pyTEZVa19qeG1PNjJaR0U5bFo4UWhLVUozdTVyTGliRXN2NTc1QmZ1MW1XeDFtaXQ3aEV0ZVBRa0VKMVpBajNVSHpocEtwNmgzV1l3NG5mbU9rdTZyR0NQWlhnckZBN0ZPNDNwSlRnUmdva0ozRURET21RdXMwNUhCanc?oc=5",
+   "o": "Auto Plus",
+   "ts": 1798263020.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Essence au Royaume-Uni : une hausse de 8 % - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRWFIblRWSkZHN3h1X2lzbjJTRjEzYTNOZzZCZ29zQnRWMDNPX2RTQnVxY3o1enluRGFPSkNFMkZfWVVsQjYwdDc1cGRkTUJoOVhqLWZFWjNvTEp2cnRxUDE5M0F5S1g4Z0RrT01IcHNRdjZHRV9LaGZSYXp3ajFpNmFYM0NSdFB3N2pRUktGNWRiYkRJR0RrMmNPNFJMbDdtcXlDNFFIelBlZ0xNS1lFTl9qa2x3WURUS1E?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798262784.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "BMW et HERE intègrent des cartes IA aux nouveaux véhicules - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNWWZiU3NCQldfbzlZTmRYaWFnbks4Q0s2dnFnSHd4UE1QbHZoa1owa3FTY0Y3R2RSQ25ac0h3bzFIamtZX2F5cHplWS00MWhpNXU0UVJleThmczFTYlZEcFNqcGZ2R05qdEk1YmoyRnRITXZIQzF0UUZnU0hNZGtaYV9pWmF2cWVQMTJPQTJtN0xzem90NmNhaDN1LU1tSnhzeGpFQ3NZNXZFQ0VvbkItM0NxVmxVbXZ6RUdNZXBXQQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798262279.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "GitHub, alternatives gratuites, open source et auto-hébergées. Le guide pour bien choisir - Meteora Web",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNN1U4Y2dPRzVTRGdpcXM2eUhyM1FuVUZ0b2pRSk1UNEk1Rm1LY3VKNjlBYmVFMWxOZWQ3VUhDdUxCZFB1UkIxeXZyX2lPZDhqWGJUSTVzZzNQZ3RhMm9pTVB0Nnhlem5lX3NnTjBsX2FhWlBjQkdrOW1NTUZKOTJvdWQ5VnRBQm5tYjF6RXduMXBUTDlmcGx6NUIxTjVtU3hYRnBVTG53?oc=5",
+   "o": "Meteora Web",
+   "ts": 1798262064.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Michelin s'associe à Li Auto pour son jumeau numérique de pneu - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQaWd1VDBwX01OaDZnOWY3eGNvS0VsOWV4QmZiRU5md2h0emYtZUlqYXJfcXMyZWF3M1F6MEpZZ3g1cVBGOGxkdVBnelFkMzdYVVplYXZTa1JqazVNdFFDV2JXeVZ4SEc1b1VsR2o2ZGhTRFpBazFVeU1IUzJsVFdrWUJjSXZadmx2OExMWEo4c3lENmo1UkVlMi1fM2wzWEJrTlUxeDdUY2NXajFQX0lBczdONUZiTTRUcjhEZlNTMldsVmlEN3l6NXlnSGRNMnV0djcwRU9sazlOQQ?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798261200.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Microsoft, Amazon et Google investissent 900 milliards de dollars dans l'IA ; d'où viendra l'électricité nécessaire à son fonctionnement ? - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPWEFyRDE2VjBVN3RSbW5wOW1KWFV6Y1NCQkxDOTRocmhEMFN3NFF5ckhleEUwaWliSjZzX1U4OGZ0RjZObjRaNGhXdm5Sd3R2b3hlTkNFMWZMcm5MYklWWlJ1N3d6WWV1ZWdTQnZ3WERjdTROdzBnTXJvWm0tel85TExBSDJKb29wWWw1RjEtTHgyYThfSTk0VGpJS24?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798258080.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Lorsque l’intelligence artificielle cause des dommages : qui répond et pourquoi l’Espagne doit encore adapter sa législation - Demócrata",
+   "u": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxObmxnY1VYSkNNZFY1Mkp3aXU1M3dPNzY5cGJmUjZWaWJyY3hmb0FCc1R0R096MlJqS3RQWTJDa04wc0FaV2NEOTVHOTdCR29lVkdrUzZUTFJSNldpSUs4eGpqdElpQjhkRzVmWnFHUXNfbGdHM3dRR0JHTGdBQ0wxZHJCSzhVQnd2RExWekdkQzJnUC1STWxYREpQYldRR19wTm9CbWxrQ0Q5V09nVXFhVXRlMWdHYUFjZTBiQ1UtRldoZkNDLUE0N0gtak16bnBPdjdNVWtja29QM1kxSVp1SWp6UG5mS3E2UXRXbWlaMkM0UzlX0gH6AUFVX3lxTE8tUEFTQmFVOGQtS2U4TXo5ODZ0Q2dXNjlqWnhwd2dMdG5oZ04teUhoaHVTcnhxb0hzaXpkZjROWXlQS1R1TmtaWG85Zk1RR0tsaG93dE9JOWo1QUJpUFlyY2FRVVlvNFA2dVBBVjUzbHg1YTZ6eUIzS2RNQ0FLZGlCLW9uTzFqUGcydnFzLVpMWUg5aGlTVUFXZHE0SFl6NVdzZUV5YUpMc0tSbjV3MWRsaW1Wb3hnVVkwZkZHd3JRdGNrZHZTZHd3SUM0cldMZkdzTnJacm43WDJwRFhySjRMelNWWE00LUJOWVJOdnAwSU1VaVVVdHpGTXc?oc=5",
+   "o": "Demócrata",
+   "ts": 1798257600.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Optimisation du budget pour l'industrie des technologies numériques à Dak Lak. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOUTVMT0VHakdtTE0tbzZ5VWxjNnE4dmJwMkwtNVpKeG5oRHpxTERxdkp3Nk9aOGxPUmgxMkI5M29nMlFrZHF1UW9uTzRWcHRWUE5uWkNGQkR2UzRmVWRTVjRDbEQ0QVUwaFJhR0F5SW9sMkJKR292bE1SQ2oySEtTZkhmQ3RNYWM?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798257036.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Avec un salaire de 60 millions de VND par mois, quelles compétences les étudiants doivent-ils posséder pour impressionner les recruteurs ? - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOXzNRR1JfaXBoTno3Ym53Vm1NUUJOQnpBbFR0MFZoRm8wWTM5WjU5bEVsdnJxOEJwWFc5amluV2FNOG9wOHRhcmN0a0lPdG8xTGUxTWtMVlR4Vy1lTzVtZi1NSWtkalJkWDZnelJEOC1LUldzNWg4ZVhLOU1Qc0VoTGhPbFNJOGJ2bWlSeXB1RkVxOERUMVFVNVBXR1IwczlTckowci1KY3JrQjRPTjE1bA?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798256039.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "L’Université des sciences et technologies de Hanoï sollicite l’avis des anciens dirigeants de l’université sur sa stratégie de développement pour la période 2026-2035, avec une vision pour 2045. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPWS1pRm0yR2Roc0VBNGc4SGlQdGQ0YlA1SWJOM1hKX2NFMmRRSkFrMFNEVGI3OUpBaVotOW5zdGJab0gwdmI1Wl84Rm9HeVdZVkgzZk5pRFVERW54RTU5MXMzYVA2aFJRNEJ1dm9YV3RWVVRSZGxIR1lVOWpjVEJTRmpaZnZOY0xjLW1haWFBampBam1hRUFSTEpBUmphYTFIUnNONkkxajFZT2hESVE0Ry12bkJ5cUxCTUVXRnBJcjdwdWZWcWVHVmJ6bS1feDBj?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798255893.0,
+   "m": [
+    "Direction générale"
+   ],
+   "s": []
+  },
+  {
+   "t": "Club des Créateurs de Croissance 2026 : Hommage à ACB et La Vie, et poursuite de la dynamique de croissance avec AI Agent. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPeFJkZFBXN2tFNzlMOXBneWZUOVpSNmhmeUo4TnFvTEQ1cm5SWDExWUpHNDluOTZDWVlHMVYxX1pvSEhPdm9wa3ZzeEYwdjJiazFvaEFZa28xQmJzeDVVa0duQzBPMFlJZlQybFpyUlJ0MW9WTk03dVVJUFR0cVA4N3o0T2gya1drTmRyWTFENjcyUk9pQXU0VUNvZy1hYzhDbU5zU1Nn?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798253998.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "iQOO 16R : caractéristiques divulguées et lancement en Chine - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPdGFOcVc1bUhad0NrOEl5akhVTkdqZTdVRC04dVFJcHN2bmVGUnZCQWxUUlQ4QlRFOFBzR2pxa2thdTk4TjVzTU1UN2FEX1d1dUlvX2l5dlNWN1hqMlU5ZEFJcnVJV1hJWVhWX3ljbEhGX3ljNzk1MjRLOUZndlRQZjk2cHR5ekNOSTVCWkNwTUMycVJzS21xQktQR0J2U0ZJMGxiMmdmVVRDNkhjb19YMDA2VzJyVmdzbjczcVRR?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798253087.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Demain nous appartient: l'enquête de Benny et le dilemme de Gloria - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaU1wckllSFVhbjNKd1RWaFJ4QU1sQkZ3ZGQxamRja1lNRlBLa0hSXzdLMjd1ZVdWZ1Vab3pJNjdydDBIbTdjVlYtNm56T3BWRU9RckVHY3JxMl9sR25leDNaNmdLWnhTVmNnQXVjTjF3UXZub3NfRDlLS1lTNExrVFVRcndhclZFYjhKUHduVlZ5b2wyUlV2UXdwSHlBeHdpaVVNV1ZGZkQwVWw5WUhuYmlTTkRHRUtrcWVnaHh2TGFPYlU?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798252365.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Lancement du Championnat national des sciences, technologies, ingénierie, arts et mathématiques (STEM), de l'intelligence artificielle et de la robotique pour l'année universitaire 2026-2027. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORFZvckkwMGtMTXNab2pyT1o1U1NNOFYyZzkxb1UxNnBEdWZLMFZ6V01qWTEyNmxyM3dlZDlKVjl5MW5Cc3FfSjdPWFZ1b21Qc3hCc3MzVGltZ3VkT0NuWGZhVFE1M01BYmw1R2h5cWlHOWxPM3MtU1NfSlBhVnV2WkROR0FnOHdMWlZqZFJQZlJoQkk0aGtxcUNBeTBPQ3lVNkE?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798252040.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Jeff Young met en garde contre l'IA dans la musique - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeHhHcFRHdkFobWZLUEl4QVpDaEFLRU1FTzJsczM0Y1BmMFl4ZWxzWExDbW1pV3B3aGVRSmptSkdRRjNBelJObTQtXy1kekFMdUtjV2d4OXNxbzNoOUtUSVZZZm9vVXdlcmMtTjhKSUVqNHY2WDN4R1VBb0otVDlFbHBHbHJYTUVwcU9yWnZpajRwRDgtSUJ5OWhMWXJtMS1IalR2VUNMNUZGbm5uTG1wZkdyTUw3SEFtSkE?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798250767.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile",
+    "Industrie"
+   ]
+  },
+  {
+   "t": "L'IA pourrait-elle développer elle-même ses futurs modèles ? L'industrie mise sur la supervision humaine - 재경일보",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9qR1U1bFpBV1JxWGhkN1VRM0ZidTlwcDNKUDdHa3pycXpGZlZLTmIwd2s0NVZTdFc3ZEJiN2NJd0JCQlAyNWNhOUV6dVpBYkhweERXQXdLT0NOWFQybDdEcA?oc=5",
+   "o": "재경일보",
+   "ts": 1798249892.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Le paradoxe du Japon face à la vague de l'IA générative. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTmZnTVFCbWJBVWZTYkt5T0ZhdXVvazZSc3F4aW1nWTE2SnFjcklMeHVETjRVOWtZVjhRTnljS3d3U04wZmxwMGI1bF9YczdkLVpGMFFfSTA5LTdHYWNpRVRzZ19XQ1dGWlVtQ1hzSC1kcUFlX2pZOWJYX1pmcm1UWg?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798248668.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Evan Seinfeld raconte le dernier concert de Pantera - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSXQ1VkVOZ2dDcEhjSHA3WFg2dEF2eGhHS2RtUE9Ga0NkRXI3Wk9VOF9sQzhRUFBNbEpOOGRjUE1abGQ4dWFzTWdYOS10eTNDQ3pRWEFPeW5pNS1vYU0wa09Cd2R0aTR4Y3k1czlkX3NmMWpVX2toRU1sbTY2TjBRcFV1NFh3RXVlMGZTUTh4clR2YVNHZENsT0ZUQmxUZzFZcDVYc2U0dlZCZ2VwdlpPeWEwNTR4eXdiV2c?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798247998.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Retards de vols et tempête à l'aéroport de Raleigh-Durham - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOd3V2N2pCcGwyeG5zSkhCMnJRejBjeFNfZVJUQmlPOW0xTDkzRkxLRE9EVDJ5MC01OEZTRHJoTF91c0JESmRnX1hWcldNU2NHMmVlX3RRbHBic0RnX0FVTzJNMUFNSDhKT3A2dmdXRm53RklRaXpLeUhvOWhEVjZpTFh5ZnNPZ1RlbkxFc0l3TmlfaVZsaDZCVzFEbjVUeGRYQk92VUhaZTZlSGozcldTSzZJU3dETDJF?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798247856.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Les cyberattaques : une menace transfrontalière - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9SX1RQcnBFc3BfSEtfZE5WQkZyeTFWMDdtLXVyVGJ5WHJSejRnQnY5anFKcU9ycGY2VjdzNVBBdGFta0EtWHc2ZFVQdnIydzQ1WnNlNW1IQWhrZGpXOXY4Mjduc3drRFdLRllIZDVCY2xncTRf?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798247120.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "L'industrie des nouvelles énergies soutenue depuis 13 ans, mais seulement 0,3 % de budget dédié à la commercialisation - 재경일보",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA2LVZvTVppX19OdUZRZl9GUGRodEdKSWczN1JDWTVKc29IZ3E2T3VjSVpqQmYtb1lZM2JZdVRyYktnenduNjhoY0lMaXRvcG0xNmNDU2dRRWtJRl9Rd3g2WA?oc=5",
+   "o": "재경일보",
+   "ts": 1798244114.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Sécurité de l'IA : des experts quittent les grandes entreprises - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNU3RiWDluWmhuZ0NTbHhqMkZPang4akZ4cXNWem5BbDFhakZUdEpWNTJWTldCcHhzSHBwMFIzbml5QWkyU0FXRGpEVFJ5dlVyajljQzdsMElJZC1kcFllTzdENU9WQWY4Mm9zb1FORnNRbFlRcWlZWmRaSU9RcUlWaWdJbm50djJiSkNEZERrY3dVWFhnUkdPVEJTbk9VUWtZaS1qUVBDejFTczZ0S0VKVmZwV2JmRWdWMXV6QkpOcw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798243530.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "MADRID : Intelligence artificielle - Xoople et Multiverse Computing scellent un partenariat stratégique - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakZKUndaVmVJYnhMOW5WYlJETUdzU3A3VXRVb3k3TVFNdkRwOVJLaFh1ekJvRzZIMlN5eVB6RkEtc0FSZFFrRE9JNGwyQi11Y1pnU29LZk1hWW01aXRBS2JiQjlGZEpYMmxvUmpUbVhVRGtDY3BsTzJtQ0daeGVjVmtWYkpLM3FMcmdEN2dYN0U1dE14NWlsTWpwWnQxOHN6dXQybGdNcGNzN05hVXpaTW5XTkhsSk9IMGRPYThBNTBydw?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798243200.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Scott Ian défend le rock face aux annonces de sa disparition - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxORDZ6bThITWFONkxueDVYT2x4VU54cEFFNTdtSFNOQlNwQXJWbl9ocExEUlZncG9BTFNRSEVzU3VmSnk5THdQN2wxdU40dGZnNzFDU2FleGZHamphWHRlSTBQNzdiOXdxbWZzRHRCcFU0UW0wVFkzR0JVRzl5bjUtMTZRTDg1WkRvRDhtTTdKR05FTE1BV0lKTnBGVlhQMmo0Y0poV2tBcXJXeS02cTVvZUVaR3ZIUml6X0E?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798240742.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Main robotique de l'ETH Zürich à déplacement autonome - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRmpiQVVRdTY0TDNzSXkxUl9xNU5UOWFmN1FYNFJJTC1DQmsxWTVKMHN2Vk40a0haUUZRU0ZscGs0ZTltSGtHTlVSc3ZqNXV5YWtZeUZuNktFOFZsVjljRU0wS21JNTZuYWhaUUkwZFJRUTdmMk9XZjVWMC1oTzFrc2hGQnhnRlNrTzk4eXZpWnhhNkhZNDRENll3dDFJNGN4NHNYa1hZeHZXN1YzdXRYOVBiLXFTZGJuZU5rT3llTQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798240707.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Soldes d’hiver 2027 : les bons réflexes pour comparer les prix avec l’IA - Économie Matin",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNQjZfSVhVSlpsdlZHT0s0QnhtU05GajRtN3dqZml1OW1vSXBEZU1ZN1pZVVZ5eFpPZVlYZHdPcll4Qnk3MzhfM0xUVlVGVVpSV25NRV9xYXJDX2s4NlNkZEliWXE4YXc4UUltMHN2Rk54UVVHejhpQkdCUENqZFZoMEFrYUpROGV5MHJGODF0SGVYYmRxbk5IQg?oc=5",
+   "o": "Économie Matin",
+   "ts": 1798238738.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Cybersécurité : l'IA et la dette technique épuisent les défenses - Dosya Haber",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPSFhHcEU0amY2RnFmeEhZdVlEMXNZa09OcFBHMjNUeWY2WFV4WE52Y2UwNGNEUlpIb0I0ZlNRRG5tMVU2TURoUzFrMVNpVmt5SEpEdDlnZE4zbnBzZHlvUHFNVHZfdHQ2TEkxdldmOEZGTWpjVGUtQWViMUxMUVJDYjdBMXhMY2FDaUcyem9xNkVFQVk1WUhHTWVxZjhOOVZiQmJGbGZpUGk?oc=5",
+   "o": "Dosya Haber",
+   "ts": 1798229803.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Iran–Chine : Qalibaf plaide pour une coopération au-delà du pétrole - Libnanews",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPSUNDb0VJSGZaWHFTTm1KbDViOUQ3SUNIRm9LVU85SEtadmc0M3ZFM2ZtckxFM1A3VjVpTkwyOGQtSVRYb0s1X1B0TTVMMzBxUDh5Sk90eEpEaWVLcjFKZ085Wkc5YTZ5cmZacDRxTTdwV3Y3Mm91RmdqWGdhRFZPSm03R294a0VHcUZ6UDFQa1NWUQ?oc=5",
+   "o": "Libnanews",
+   "ts": 1798226340.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Sam Altman veut une agence fédérale dédiée aux risques majeurs de l’IA - 24matins",
+   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNd251RkN1OUNLd3ZKeC1XZTJDS2t0T0lTNGg3aVJKelJWOEhNVnE0Yml1NlVTNC02WEdaQlpxa21wUktsdjd2eHBmZGJ5UkRBZGRWblZfVWlIUG01Q1lnRWZCZ2lmYTh5dzlDYWY3bVM0eUtUcjZGXzRaLWVvZHZka3p2b1JCaV9HLThqenRHSERXQXFWUWVma1hFUkFpd2FVZE80?oc=5",
+   "o": "24matins",
+   "ts": 1798225228.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Sony enquête sur la sécurité des comptes PlayStation - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNeEs5NGtDSnNGdzR1VUZuN29PUjNlYThTeGFocS12WWFvbUVUR242VVJEVVJtMmI0ZEdqblozR3FvLWNnUEdSdDNqd01UR3lGVUZxS0VvMlZFNlA2SFhFdHJ3cHNjdTY2QnhXZmtzLUxacTRkcjBCWXlXRmFEQnpsOUp3aHI5Z0NONldtQ05lUWhQdmQwV3J1eS1kbHZPTk5GNzlCSzdJcThIOTVPMVFwQWlyTU5KbzRHeUpJR1FVbw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798225171.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Le marché automobile mondial enregistre un recul des ventes - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOTllGODBFWHA0RHdvSGhVWkdQcDhxWGhTRjBRMVdfZWtLU1FkU21tdmh5TlFXX0ZpTnJ6OFY5RjFIYXVBbkt4REVidzFNMUVkNUZpcGM3WWhKc3l5dUhpZ3RuV0YwOF9YM25RWkNLMk9DQll3WjNoQkJjOVNYblRiLUVyc0dVYy1Bc0FkTE9QUDR0elBzNERkSHFBM21KNEVGc19hV1pNM3lJOU5BeVV4Y2xWZGNySWdmMDBKNE1iVQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798223667.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "UNFISKERED OS prépare de nouvelles fonctions pour le Fisker Ocean - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUnR5bEV3bkEzc2dpbVg0cnBXTlVzeUdaemFKQ2tBTlJQcTh2UEhfMHJyc0hxck9EMWFUTGZkZUxXWVlXTUtPTUVJZ3lJSkdkR0hOeVNyRUlmNEJ1SGZHSFplS051SjRybGZGaVpyQ0tYSzBERzlSOFpiVllJVjM0aHlLMENsZFRRLXIyU1FiRzE0RGlveGJ5WHlnVVVCc1YxQXNtZkJqOWhjUjNNVWVRN3NxMlpEY0w4VlVLQ3A4RQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798223659.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Des centaines d'études suspectées de données artificielles - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSlFtZUtmQW5ocmFxZkV4VTFUZHFFM0NuclBkMXk4MGNfWmpKQnExV1pHZWFQM0ppQ1NIM21XSGdqSlN0YjRHOGU0b2tlVzd4TFNlMFFjVzVpWHhEZlczQjZ2NFFhV09rS0I3SGVKNS1DTEdZYjRkU1F1YXBqTzllQll4bVNkNldmV0ZQVEs0MVFpRENnQzNGNUl1eXpJRFE2LTN3Qmt6eW1GYm55WUJ3WHM0dzFpOUhDT25udHZ3?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798222107.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Concours de Recrutement Ministère de l’Industrie et du Commerce 2027 (35 Postes) - Dreamjob.ma",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcXJ1UDlhUFUzSm1OTmZ2MkFGamdMeUxhZWk4T09HVEJiQ25fajNOLTdDVzRHenNkek9UZ2YtSVQ2YkphRVp0OVR5dkZGdjhVaHE4TlJ4ckdsbWFKV1VucUlMX083T1JHaTZpYV92WGMxc25FZ2t6a3Y0WTNMMGIza25rRUFPUnNfOURsMlpuMzNyOWJGdXc3T1BDaVVodXVXWDBoOFh2QlFTMGI3TGlsQ201Q0VXY1E?oc=5",
+   "o": "Dreamjob.ma",
+   "ts": 1798221093.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Le Maroc et la Chine préparent une nouvelle décennie de coopération stratégique - Atlasinfo",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNRjI0djFNVGhWMEUyX21tcHVRY3dUSUZKRnhXSFJEZ2RaMVYyTWI2SWhraFpMOFZfOTlQSTFjMVFfOUdBOWVqTGVON2I5S2ZleUllUmhsOEFsOVA3YW9XYl9Ja1ctdU9QV1dzZUhQTjBkalZBX01WX185OVI5NHU1cjFrdHBRYXJsRjVBcXYtWURMR0h2cWh6YUs0UG5RRzlfcHc?oc=5",
+   "o": "Atlasinfo",
+   "ts": 1798220763.0,
+   "m": [],
+   "s": [
+    "Automobile",
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Auto Nejma lance la nouvelle Mercedes-Benz Classe C au Maroc - H24info",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPaGpra2hHUU9Objc5SHhzZHNUaHFuSm5OVTFPMmpVRGNYd0x6STVsa25JZlRqQ0I5NUg4WmQtRkx6T1BhaUlXeWN1cTlnMl9ZbjJveV9zOEt1QXAzeWgyT2hLei1naG5DXzVhd2k5U2d0VFRUYW1nRTQ4U01OWXJWR29XRmlROE92Wk95ZEtuV2dpVVhO?oc=5",
+   "o": "H24info",
+   "ts": 1798220578.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Parme : une femme nue et blessée jetée d'une voiture devant l'hôpital le jour de Noël - upday News",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPaHJPMmJXb2Rjdk5hTUlwdzJtckRabHdGdGtNeEwxdGJ2MTNzaFU3Vk9hRVFEOE1VZWpaSDF2ajY3aHQ0blBHZFpURGhtOTZQUUV6SnRJYW9CSUplMjF3VlZiN0hnTnNydHFXdlRQQUJWX0V4b0pvVldzcDBSMTFCU3daWVZpaEdNR0JjdG42WXBPaHktbFRZWjhpdkRNYWxObmhVZlVFeUVvUzFuWTFQWWVmRFI?oc=5",
+   "o": "upday News",
+   "ts": 1798220312.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Volvo veut remettre des boutons physiques dans ses voitures - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQMU1fc2U1UjhuQmJHY3VrdldkMUJibF8wbDhSWUN4OUJmQS1hUEMybHVWWDJrYXRKMHl1S3BPZUtGeTZ5QXJGTlp3ZTJMTVdqVnE4cEhVT0diOHRQVFRDZVNRbTNXOVM0ZTEyLVRjdTB4TThxUzZWV2ZseTZqUXhCMXNnbWgyOUpzWUhhVWVNOVFjMTdtTW13TTR2N09jRXJtZFNUU1hwd1IyMFpLWEs4SjZvQ3VvdWd0MGpHMURKaw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798219692.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Sonde robotique d'ETH Zurich pour étudier les sols - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYlBRZHNrSF9MYjRzWnNKYXRJMHJJRENhZzdyd3U5UHVfVjUzcmd2YUFsR0xaMlJXcUFqeUtxS243T0xFcC16NXBiM0pvbTJMaHFLZlM4dFB2MkxFOFlLNWpVcHRBRGJSTUU4VXNBUHkzZnVMYnlhc1dRUThORU9VWjNIbmszTlZGSXUzOUNnQ0ZQOFJpTWk5Q25Wa1NxTnRvZ0dVVkVEVVp6bzhKNWVMTTZmWGw1WExGSE16aFgtYw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798219519.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "David Fincher explique l'usage de l'IA et le double numérique de Brad Pitt dans le film Netflix sur Cliff Booth - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbFVGbm54aFlHa20zUGlFTU5Cb04wQzZQQmpJb0kxWnB4VzJmRGFkRmotcXNCTzlJU2ZNLTV0bXdjX09sWXZlMGVZWi0zTURJSFVMdnRMX19Bdkd5T3BkQlVCbXFVb3J3alFseWNXTk9mWVVCd09ZWG5pRkE2MGNRNjBwcTdkWU4zQkdHQ19nNGhva1haUGY2TWcyVnlMLS1zOGRMejlvTUk1dEV5dEx5ZlAxUm53SUM2MUVsTFZiRDNkZw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798219181.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Voiture revendue et acheteur remboursé pour vice caché : faire payer l'ancien propriétaire ou le garage qui vous l'avait vendue - Reda KOHEN",
+   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYkhQYWxIbnRUWXVtYk5vUWZDX2l0YUVCS2psSjRZbUd2Z0I1OFNaVmxqWVA2QWVJZVZBUnhfVmFiMk9ob1Btak0ybl9Rb0h6eWJpaU02UFg2V0NSMVZRb283VUNqc2dIUWdEeFQtSmk5U09JbUM1bEhfdGhreWZPeXVscVV5WmVJYUxvMHIzVng4dUh6Ny1mWXo5d3RyMGRYOE5WUUFucW9ZQnp4S2xj?oc=5",
+   "o": "Reda KOHEN",
+   "ts": 1798218960.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Cyberattaque chez un prestataire de Renault : données clients exposées et risque accru de fraude chez les clients - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOT2hLdmViUnhaWFpodl9YSU9KX2tFZk55empKaEpDWElhaVo1dkpCdXcydjdhNUlpMzNVcWxZYlFJVlVYbmJya09ubHhyTTl2N2FlMVF1M3YyZUlfREhScG9EdV9takl2UnVSTF9xTVA5X0t3V3NwRkxJNm8wR09yLXNUajVlSnQxdWZzQlc3TzFTLWtKMFFpZU51enE4OEV1SUlLcHU1S0czTHVPMF9VaExjbWtQQ0c1TTdoVUtZWQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798218224.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Ils avaient remplacé leurs salariés par l'IA : des entreprises font déjà marche arrière et rouvrent des postes - Futura, le média qui explore le monde",
+   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPRDFwcVdlczRJZXlHUGs2ckd0ZGdIU0hDQXB3U3p2M0xiWUFJeS1kM0xra0JDSnQ4TEFjZkVpZXNpcFYzem1JSzZKc0UtOFFMV0loQXlXR0pHaGthVTc0Wkk0VG9qREw5TnhkaFYzWmFpQ0hOQjhsbGVMMXZhRDRkbWZ0eXh4SFEtd0UyMmZqcjBWZEFQaTlHaU9aU0k2bk4zR2xSdkQyRG85dTZIOWU2NkVKS3M0SU9xVXhwZFRlOVQzTDBMYkpKNHB2SS1PN3VYV09uYXZMMXZSZXpZcGFUdkZ0UmpuUURtOTc5N1pNN1pkVzRLRTA5MGp2Q0M?oc=5",
+   "o": "Futura, le média qui explore le monde",
+   "ts": 1798218000.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Ray-Ban Meta interdits aux Pays-Bas, amendes jusqu'à 10 M€ - Meteora Web",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPTUZRVl93WkxEeUwwdU9DNkhoLUJsekkwX3ZYcDNFampNOEpnV29qS1AtTGNKdnVXRWRaT0czRVVlSnBscWs5ZmpPOWt4TkRfY3JhdUpvZ1dpMUxUeFRqaVZvbFZQdGVDRk8tLVUweXY1Yy1WZ1ZRcXU5N2JJajZWTWpTNUNWdXlYa1ByWFVrNjZUVnlvSGFXTlBB?oc=5",
+   "o": "Meteora Web",
+   "ts": 1798217211.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "L’ASMEX lance un baromètre national de l’export - Lebrief",
+   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPLXY3YlVoaWxiQXFhejZESGN4eDJDeU1odDNkTW9TYjFqYUZlRE9JWExoUm0zTlJzUFdhbHJ1alI5NFdKbEZVSU9QaHkwRWRVZld4dVpHd3JIY3RtaFUtc1cxc3R6ZVBkQm5sUXBFU1h0Vk9hVzJFMHJVbkNTOEFPSm9tdlp0Zw?oc=5",
+   "o": "Lebrief",
+   "ts": 1798216440.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "GPT-6.3 Astra reconnaît l'écriture grâce au son du stylo - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT3RYSUp5WHNPLTRYc1VPMDJCU2RoYldnNmtQQmxZOU9XaUZSVno4Q2RkNlpRTDNiNDdEZUFQbTZ5Rm8zYXk1bk9XbzM1QnFicG92ZExjNWl4dERQRU41RmxuUXI1akV0c21KelVoOF8yY2VlTG9Gb2NsX256eERzRFhPY3FfN2g5MDRZZ3dDR3hMS2czbXo1eE9OM3Z4aG1KRUVpVmNCSndjVWpINE0wdUFmUG8zd0FsQVoxQVVB?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798215414.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Le programme de bourses Acecook Happy Scholarship 2026 a octroyé 320 bourses à des étudiants. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWmYzWUEybE1xUjdpRG9ELTJ6bXdtVEQ0alN4STY0UUNnRDFXNmZkM1ZmVUxLX1VkT080eElFSFZZeXhreGxuaXlobnpRYmJ6bVR3YVd6UGxHa3BYOWxHNDhReXhGd0VOWERTbkZHZFg4SUVLdVB4UWlHYVpWRXRfekNhaDVRRGNtdFRTLXVWWk9qSWw3SW5uag?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798214905.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Toyota et Lexus : recul des ventes mondiales en 2026 - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPLUIycF93TTNEUUdHWERLRWNRT3ZxWktuWDgtRTE3aWlhdXFGNWc4dml2N1NpblR4bWhkZndSazI2cVRwWVNPV0lrOXNNX2NzVWc1VmVuV1k4WGVqVTBKMFAtb0lqRXJ0MFc2M0ljS0V2Y0JFUGk5T19RN3VLcGNINnAwMEYxSTliY0J0WEZORzRIaVFpRzlIcHhXWmtwazNUaWU3ajZ2UUl0VWIxVGd4ZWZfTzhtUy1oYV9YWmJndw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798214879.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Gestion financière : l'IA au service du reporting à Paris - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQU1qUVdCTnFUS0MxVER1Z0pkeVVmT25RR1J4OGJ5OFU1SXlMWFh2WHZmWjlDbzZSMkQzbGV5OHFlTTBHd1hvdDMzemZSenNjYWFNQk9jaVZMOFhxSS1tVV9HUVJmUmxJbDZZSlNQcTR1NkUxbk5QdUJTdDlQYkFTMGNiZldQYjh2WmtXazYteUR0MWlaWXRCMklmbEQwSmFuTHFRZEJ2VEpVeWd6ZjVsR0Z3?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798214400.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Le roi Charles III appelle à ne pas laisser l'intelligence artificielle «éclipser» notre humanité - Europe 1",
+   "u": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNTHNVYml5djhNYXVrWGJseU1jRUNVZFE2X3JuSGhqM0pPaEFZRVJDTkZtYnowVzRmck41b1h0c0ZxcGZobTl5UVdNQUh1NGozV01vdVVDSlpsTjZ4N3hUVXRmaGtDZHhsVVdxLWltUkVOMEZSVVZTcHJ6d085M0NWQnExSTRoT3h3dDdldkdDTThHd0NzQkxwUGlhTnA4Zy03aTgyY0J5OXFOSldUdmt4VDJRUnM4aWdOaWpwdWVlUDlLODR1LXFsS0J4VDdsZG81RV9GR2Rn?oc=5",
+   "o": "Europe 1",
+   "ts": 1798214040.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Recherche scientifique : 30 projets tuniso-algériens retenus pour un financement - webmanagercenter",
+   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQaTdqUG00THpDaTVpSmRPODMtX1FRZnJvTUdaQmxZRVVhZ3lfWEtNeHQycXc2OHNkMG10ZEZMazc3a1YyX2JLSlh1QWM4cnR4Mm9ocFBBOXVBbWZNZE9YZXBTOFY1QlZ0Q0YxM3JGUmt0Ti1PcjdOS3Y3Z1VkOFltM1pEYzJiLUFCeW5iOGF0WUthMGNNejhneUIySVRQeVhadWYwQjlFZGRUdmZhOFJsUVpCdU42SjhOUHdwYlJybHJLdzYyazl1UThn?oc=5",
+   "o": "webmanagercenter",
+   "ts": 1798213836.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Exploiter l'énergie de la jeunesse de Gia Lam, intégrer la transformation numérique dans le quotidien. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNY19TZnhCRW5PZ2JDT2RMcS1rMGJyM3M2S2VySkhYMjkyWWVfbFMzWGE4SExiZW9md29wdm5PSHJ6dnlXa056ZkZwZzJkYUJ4UmdMLVhoa2Z3ZE9rWm81NEgwN0diWnBKMHp5eFQ0VWprREUzZkZEZnVDUThtbTRlUlRRdnFjN2s0?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798213528.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Musée des Douanes : un nouvel espace inauguré à Rabat - Lebrief",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQMFk4aExhUm1CM2ptSTlmSEg1VWZieWxFc3ZjWkpWdVZrMU9icmtsLW5qb3NoRHRYZlloZm9lNml5aVZ5ZHgyOUNwQnVQeWhrWlpRb0FHUEFsVDhKVjVBeHA1aEhrWmtmeEtPdHpDVVFrdVNqUFBHY2tiOEZ0ei1uc01GcTBQbGV2R3hieFdGTlVTZGNwMTRzdFd6Z3pjUS1Ob2FuYUFB?oc=5",
+   "o": "Lebrief",
+   "ts": 1798213500.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Energie électrique: L’intelligence artificielle en renfort - Cameroon-Tribune",
+   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQb2tkNzEtd0QxTHJDZy1XNTNYcWQ3ZXpoMFVJS1RyMU1MMkRqdms0bUd4Y3ZpNlozV3FJdU9QeEJBRm5SRzlqN3RtS1kzV2owUmc4SFFWemFOSVdITTl4bzVSX0M1bTJKR25fdFBvSHNaUGZnc09MVmo4a1BIb3JLUUhKdUVVeDAtcGlnc2ZuUm5xZ2Vtd3d6OUhWM3lfeENtdE0wTk5sN0xobV9sUExvTGhfVkY?oc=5",
+   "o": "Cameroon-Tribune",
+   "ts": 1798213080.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "En intégrant l'IA dans le secteur manufacturier, les entreprises découvrent de nouvelles opportunités de croissance. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaXRVZkNoaVJqbjg3SV9GYl9qUTFTQ2hSdjVXX0xkWXh5eU1DNkcyb0t2a0JNOFJJajE3eUpLNnVfbk5Db2p0UzVzcFZtMnBSazcxVWYyWi0tQTZqSmU2RnFQVy1Ec1RwRWxuOURZWUpacVRhcU1JZjFSamdCdUVoendxaTBacDFsQXFFclhn?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798212350.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Des livres sacrifiés sur l’autel de l’intelligence artificielle - Lebrief",
+   "u": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4yUk1YU0w0aE40TGV5UUtXYWxIVGxpZzN4enlEXzE1c2tqLUYtaE9JNndKVmR0emVYRkVVeU9zUXRObnpDeVVqT2otejl4TXFocjdicThnSDV6RHVlRVNrRVpfaFYycEo1OEV1UDVn?oc=5",
+   "o": "Lebrief",
+   "ts": 1798211880.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Terres rares, industrie, Taïwan : la Chine tient-elle déjà l’Occident à sa merci ? - ActuaLitté.com",
+   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUWszZDlKNVB0R1MzaVJqZ0JJbWRycmVrMXltV0w2N0l0ckxMUEtWU2x5LVBHQjVXbllXeldBUk80RUhweHVvV2I1S0hkR05od2M3eFFwOC1PSWplYWJFeWZmRUo0VG1pNVptc3pTU0dOMVpMQUhQRktMSGprV2o3eXZ6bnRiYnR6X29mTTdub0dDT3pQTFJqTXN1cnhHUHNXZ0VLczZPQmZmM0RObkdud3RFTjVzN2twakxqMjJrakI?oc=5",
+   "o": "ActuaLitté.com",
+   "ts": 1798211100.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Paris : Cloudera booste son écosystème pour l'IA d'entreprise - Presse Agence",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZzFvMmVhN20xeE5KNm42eEY3Zzk2VmllUHotQzdHVUJkbXlqZkRLYkFockc4RjF6UWhNNE50ZnIwSDBsb1FvWGZRSUFNa3pWczRNTkN5MmluVWhYQmJWajc2NmdmZ29CSW13MmxhNkdEM3BqeU9kSF84Wl9VamgyM1dGLXdac1N0eHBVeHUwUXlJSlJGVXcxZl9LUUpDNlUzNFE?oc=5",
+   "o": "Presse Agence",
+   "ts": 1798210800.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Léon XIV place l’intelligence artificielle au cœur de son message de Noël - Le Revenu",
+   "u": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdzdCT3FnSng1V3EzNjl1NUdaNkl0ek9XYWJHZ1k1VDBzYmtVNmZlMDByQi1FYzEtZ3hfZXk3bG9iekF0Um9RSHZkM2ZRS21qUXpoTldDT3JkcGZfcW00QW85YjhsOXkzc19VUDFxQ0E2OEpXYW9fU004TnV2Qk5oYXZTUTZ1dnF6QWRzcVJMT1o0MUpHV09iZ2JGSXJMdVg4bmZTd0gtZGQ4UFhILWNjMnV0WVF6LW56QUtMMGlFODJiTGwt?oc=5",
+   "o": "Le Revenu",
+   "ts": 1798210740.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Tunisie-Algérie : 3 projets retenus pour financement conjoint - African Manager",
+   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOUFB1TFJqQmZodS1MYVI2MjRRT2ZhT2pXdVZuWVdtMHZSclBUYjBCbDRPMHVnYmRhZTVESzdpdFBTS0E3dGNPTldPTXZMVDlMWUFzd1dvT3BaaHE3UmN3YVNvQzB6VEF5V1Bfc1N6M0Q1eHZWNmVfbmZlcFgxekpLQnh2ME40WlFCSG9WSU90bGVzSk1pb0VMdDVfWjRiMlYzZ01UWDNxdHFUWVhzSEp5MUdWcHpIcnE3Y0FrZzNoa0RyNGo1YTJmLXgtUlh6ZERTa3NGUnZxV1hmd09kZjNoZU53?oc=5",
+   "o": "African Manager",
+   "ts": 1798210406.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Diversité et innovation technologique au cœur de l'industrie militaire nationale - وكالة الأنباء الجزائرية",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNRGxzU1hwaTl6LUJ1dHNpMi1qNGVmd01iYndxYnVKUlBqd0VZelJrRlV6c0ZwLWM5RmtyaEV6V1hDM2JGR1JqTlpfZlN5dDZraTJvUHNPUWxoZktPMTJCME1fUzFCOTNBWGVha1IxcjBvUlJwbW16Q1ctdGhUa041bkZwbEZtVTJkZ0tvU3NRcTNLSHVTMWUxd19yUXNMcGFDbXpvS3ZZV29HSmpTZ1NtaDR0RF82YTJjNThmVWxhVWdVUGxob1FnLWdtRUo0VUpQZC05b3JPYTBza0tUSlowN2JObUpDZw?oc=5",
+   "o": "وكالة الأنباء الجزائرية",
+   "ts": 1798210200.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Les entreprises relevant de la Direction générale de la logistique et des services techniques visent un taux de croissance de 10 % ou plus. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPdWxVWm9ieXo2Y2diQUJRako2bzFISUlFdGp1LTB5Szg5dHV4cmQzOER2S0JLV3k5RmN5Q1kyaVhwMWo1QVF4NWFoZ0E2TTBkejZuTExMZTNDU3ZMcTRfdTRTb0IyZ1BDNEpMZDR2OVc4RURCT3dZY0F4ZGp3YkNrQk9zS1BmYmpaaUNhOHpJUXp0WVFBd05sOWtMZWhTeGJrdC1LUDNKYjl3dnRQSmc?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798210175.0,
+   "m": [
+    "Direction générale"
+   ],
+   "s": []
+  },
+  {
+   "t": "Automobile : Nissan se rapproche de ses rivaux japonais pour fuir la concurrence chinoise - Le Revenu",
+   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOX2V0bVhSYjJGRkxRQjRCUUFGSUJvZU5XS01FR0FxTDh5Z2o0MzUyRThEUUl5bDBaVk1sV1ZMckVxWkV1VGozNUhSUmNPYTRGVXB0TDdFdFRDc1ZKalIweml3cmxNMkFjaGxaSm1EX0QtVDBsSmZGdWVVLUl3bEZGY3pmNDBpYzFkTWdncjJkS1k4QVVYeGlpSm45WVJpY2tDdDFsX0NWUTNxN0FTVFdvNGRzY0hOSG53UmZNM2lCaXJkVFNtdkFFQ2NxTFFGczhLeFBNU1A3d19weEg3NDl3?oc=5",
+   "o": "Le Revenu",
+   "ts": 1798209720.0,
+   "m": [],
+   "s": [
+    "Automobile",
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Microsoft warnt vor KI-Angriffen: Cyberkriminalität wird schneller und günstiger – so verändert KI das Risiko für die Wirtschaft - Xpert.Digital - Konrad Wolfenstein",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTHIwNThRTko2OHpyY1V3TjNLVzBZSDNpdmxYaFB0d3pZdnZnU2NZLWp6d1ZxT1Qyd0E5c21FQU1PU1NaWDNfOUtqam8wVXJSQ05qa29rOVY4eGp6MFpWVTFwWVNPTUVZMGZDZldMUExvcGpBbGM0bmpWN2ZHWjZBMXY1NzEycURSc0M40gGTAUFVX3lxTE1CZ3lTRkpGRDdaVzBLNVl1X21EbEdtSHlrUHRfZlJXOFhraFpXN0FQWm1tdVgyYXpaeUgyQWJsNjJ6Mm1tVHl1cFkyMVFlTWhHMHRjZHRPNy1aV1BvV3RSVjBFQTZFMVNSUWp2cnBmUzRsOTcyd2tPOC1HWTBZRnp2aUJ4aVlqbnd0ZjU1a1gxSTVPQQ?oc=5",
+   "o": "Xpert.Digital - Konrad Wolfenstein",
+   "ts": 1798209664.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "L’intelligence artificielle : fausse menace, vrais dangers - Mediapart",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZ3VKdktsZDE1ZEpTcGttT3BRYTMxNzk3WWNRNmdtUlVUT1lnLTlXRnFDS01XRWwtc0k4NmVaTVZlVHQ5OUQxWDZKLWNZdFRldnhjN0l4bnFhOWt3SktxcU4wY0F3UG5zbER2ZnJQYjMtSEh5bFlYQ2tXSHpFRWN1SHZXSnRlek1zT2NnLXNGbFFJQmI4YXA0R0o0OW5hRnkwSzdxai1RZkRQYWpDXzV5dEpR?oc=5",
+   "o": "Mediapart",
+   "ts": 1798209172.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Modern Warfare 4: Activision annonce la croissance de Call of Duty - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPRGQwZTRFal9WMkQtYlBneUdkU3ljblRSa3RoTi1XOWd0SWpHbGhncGowZU14VkVGeXdIUkNDUzN0cDI4cEZyNlVUajBIN29mV0hWMlh1R0w1eFVBZFZpeHRiOXdRNkY4TjhZc1dMcDNpelJ5aTlldzFNVEdFb08tQTBsdlU2Q0RiTGVjV1hGbmVTdV9jUkRVTWtobjhkNUFxaU83TGJENDRIZGZfTkh2MDM1M1pDVDBmcXdyTjhBZw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798209156.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Mars 2027 : l’université de Gafsa organise un congrès international - Nessma TV",
+   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNLWJiU2RLU1Rxc3gyYktjTVJaTFhuY3M1dUJRVzNQZlc4MjlOU3Vhd3JvSTVWMjhyWEs4Vms2dG5mc2tGaDk2WjVWVVlXQ2xsZzhEWGVrUUZuWXdqMm5zbTNXY2hMcnBBaXNES2tINmVNay11MU1jaERwMUtVRGloWEtsbThqZVo2SFZUaGkwdnhGTEpKVHhERkV3Y2RLSzlKMGI4MFZsek1FZHVqZjBETNIBtgFBVV95cUxQNDdlSXVKOEljMXcyYlJJVnZHX0hLYi1NTHh4TXRoWk9qQWlXemNCc1hNd3JTcHJ6VVI3QVFnWVhZZ3N5akRHWXVxNWx1b2FyR3pxdjkwdG1veVB6YWc4TUVkekFyWnBRYW1aUElvZFJINTlrUnpGYi1aVkdMQTdBYlp0THdjM1NDanpDNGNBcnE0MUtnYjBpYzdTNVZrT3lQcHFnZkUyamVUNXdBUDV6QUhacHI5dw?oc=5",
+   "o": "Nessma TV",
+   "ts": 1798207680.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Comment l'IA remodèle-t-elle l'économie chinoise ? - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPOXE5aHVMODI3UHA4Q0luS2p0TmNCbGRlVXNjNy1jZFlaUUg0VkRSVkwyMjE3UUZycDJSYVNmUzhGTHRDR2ctZFhXS3JoVVlheHNXVlNSTlNYNVlCTXpRLTcyX1k2SnczTThYa2RGQ2lMbHBJLS1HRGgyZGx1eldTN2NEQVo?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798207532.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Technopark : une nouvelle feuille de route pour accélérer la croissance des startups marocaines - Industrie du Maroc",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxONnMxd0VwLXk1WlBWWWs4WWFKWjIxUlhJckF4M0ZER25sZEU4amY3OUhlUmNQUUhQYktRYXlKLUlhbVV1Q192bDhuNzVTNjdldmUxVEdaY3hIMWtUbGNKMEtKZ2pIUEpJUnEtM3RSQ0ZfblRRRGhXdWlwdW8zdDdIOExMNU1sajVFUzVpT3hRbTVRZHktMEYxT3hvMG9rbzN6VXA0WHJLZlBha2Ridnl6OXUzSnpXQk0?oc=5",
+   "o": "Industrie du Maroc",
+   "ts": 1798206748.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Luc Dupont : Ses prédictions technologiques et médiatiques pour 2027 - Mon Carnet – de l'actualité numérique",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVUVoWFZnbUVjVUhxSENuRTRMaVQxNUNkSFV1S3pYNm1uXzVkcC0wczV4bVZfLWFpWDUyMzlCbzRSNUdXaW85bWhpN0JrbmtOVkpuYjdFNEJvQlZfandEY0dTUHZwTVlPVEx6V2tKM1FjbkEzSVdPQmlzVFdSWnpuU0prb2FWcVlHUzlQZ09iQTZGZjNnaFlteTZlTG9SR1dVYUE?oc=5",
+   "o": "Mon Carnet – de l'actualité numérique",
+   "ts": 1798206120.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Affirmer et renforcer le rôle stratégique de conseil et de coordination du département de police de Hanoï. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPNklRQXJ4dlFva2JpcTY0ZTNlR2NHX0JqN2NydHcyajNFanRrRDV1enBfWHhvMGpFOFFsY1h2dWJXSk42emVlMzhHT05NQ2RSTDRpSjBmZ2RoSUZrckZSV3l2N3lrMnZkLXFBakhUN1ZVSjZXeUQwODdnTS1UVU40RDZNTHlTcUtGMVRmd3VlR1NsOU9NYVVOZHdWVG1QLTk4TG4xWWNwMEFQd3NLVm13d0pWVFM3UndWTVVfRA?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798205784.0,
+   "m": [
+    "Direction générale"
+   ],
+   "s": []
+  },
+  {
+   "t": "Étapes clés du développement des technologies de l'information et de la communication au Vietnam en 2026 - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOQThuVlZCOUlXNkJQMDVUSGNRZU5TcnpXSEFvTzZDeWZpMFprcjRpaWxvWHlTMVY1dFNHa01rb3ZPd3N1cDlVdldOMHNURWktUTdRci1tdi1MZ05RV2l1VzdOcXR1U0J5a01YTW9jVG9CcG9PS25tLXl2UmE4NklBbE14WDZReS1YMTJpb1oySXhzdkl4?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798205500.0,
+   "m": [],
+   "s": [
+    "Industrie",
+    "Médias & télécoms"
+   ]
+  },
+  {
+   "t": "Un exploit trouvé avec Claude termine Super Mario Bros en 57 secondes - Pasquale Pillitteri",
+   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVGt2b3JLR0k2d1BZVEk1WHBEaXpvUHFBZ1hzTi1PSmEwWTVUUjB1aXprWTdRV3gxYXcwWlN4MmNhWDdKXzVuUFFTbldrN092bXYtMU1pcnBEbVBWTVlaS0FHU3dqWmtRcVZOdDBiQWFWVTZzSzVEUXBXZnMwVGdwMzZfY3BMQXhMeXJBOE5ZUjlkQXptY040MnYwU1p0Z28?oc=5",
+   "o": "Pasquale Pillitteri",
+   "ts": 1798205165.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Le Vietnam est un maillon essentiel de la chaîne de valeur mondiale des semi-conducteurs. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQSlNwNUlxMHlNci01Q1pIOUtxVnhRYXhoM0FmWmh4dTZrQ2RYRktYcVlsbXRFV0t2aU56ejdPRmRsTWpfR3Exc2V1Qy02U2MwZE8wZ2Z6Y09nRjh5ZFNpMlhDeUo1UThaQUJsd1pKTXJkcmFZb19zMWthVzIyM0VNdzNFbFYwRjZHZk9EOHVwTVNuUlZkQkhPOU1R?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798204066.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Digital nomads : Gate+212 cible le marché marocain avant son expansion en Afrique - Lebrief",
+   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNbXB4TXQ0OFhseFNkcFMxUWNybjcwZzAwX1dRRlVmWFp0NVNDWkMtUkVBSFE0ZFEwSmk3eFJBVmpTYjhiLVJEWC10REw4bUN6NzNKSEhtLXllMDE4Y1Q4ZGJJZkVrdE43WnNCZlBYeEVYd05tdFFCOGNvSS1sTjk0ZS1mdFFqSGZ1cGNiNkhqcXUtR240ZlBNWndnSy03MUV5eV9jOFVyVkRlWHdtYUFrN2lR?oc=5",
+   "o": "Lebrief",
+   "ts": 1798202880.0,
+   "m": [],
+   "s": [
+    "Automobile",
+    "Médias & télécoms"
+   ]
+  },
+  {
+   "t": "Le Vietnam aspire à l'autosuffisance dans l'industrie des semi-conducteurs. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0yZjhkMk1qTkFpa1YtVW5OMXRBTUlCMXhOYy11eXV3MlFNSGZUZ2ZOZHI3MmgwUXFhbXl5VzdraE5OQVVUZFgzZUtfb2psNVlHQUwwNGszU1pFUE04TDcyZGV5ZUIwTmxsVk9GTW9tbHpUWGc?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798202081.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Sam Altman met en garde contre un point de bascule... - arabcanadanews.ca",
+   "u": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQVVGcGFhdHNLTFFkcERlN1ZGanBLYi1YMW5pY09oX0Y1X1hFOHRrdjNBNVJnSkhPd2l1M0szX3JfRV9rS25SdGZ1SGdSRkJ6RWI5cE9CWVFNUmNWUmRxZUIzRUtwSkxFY1JSMHF6dTctUlBnZ0ZNV2RoMFUwNHZKN2EtcVJQam5SUmJYSS1TU1RmSTdMQUxIWjAwY252OFpIVGk5YnEwSkJ1X3AyM2JrSGtSTDJwRmYzLVVuU1JBRGxJV0luMWwwbXV6OFh0ZjhNOXpWdVZXbUNScGFaRnNoVTRWbHk1OEhPTlhqaEhrT3pBbmFkaFd0LUViWnh1OXda?oc=5",
+   "o": "arabcanadanews.ca",
+   "ts": 1798201687.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "La Bourse de Casablanca récompense les nouveaux talents de la finance - Le Nouvelliste Maroc",
+   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOLXZPTzhYQm1YOFRWaHdYRGh0MGdQUEJUS084dkxZODhZZnp5Sjg1REc4OTRtYWtmTkZRWk5BdFBzczR4d2Q0ejEzNzVZSkRaTVQ1NlZYVktRY1oyZFBydW05VWhqSU0wQUxNTDdjYml2MnFOTXZVVm5ueHhySnp2dWZRUF8xbU1mSEtYN3ctUmhBa213U01NaVFQc2U2a3Q5?oc=5",
+   "o": "Le Nouvelliste Maroc",
+   "ts": 1798200890.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Toyota GR Celica Rally1 et nouvelles GR pour 2027 - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRG1HUm9VY3IzdHRrYk5Bd0I1ckFFT3J5amY1NTBMa19OZDhUZGRfVjdxTVEydXd3RHpyaEs2VzR4dDQxMW5ZdUFEUTBUUFU3SWVFZzJhMkRDMlZCT282TU5NWUNwTG94MVB5RXRJSC1fSWtvRkstc0NpdTRtY2lsUEVZd2hURnpIMGlnbVcwSGdNTklwUnlBYnRFOFJ0U3NaSk1BTEdiYWpFaEtzYVlicy1fUEN0Z2FqMS1FbEhobw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798200845.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Alpine A390 : rappel pour risque d'incendie du moteur - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTV9tR1N5c1Nka2hybHU0ZHVuYzNJX2JjcF9KdHVGMm1IMmI1czZQUWdaTG5od3pvczVIbDlGNWpCdUdFRGhJQjNWRENQb25BRDlBWW41bGFLd05iUW56RU1FRTNMeVhQNjdpNDhxdnFPMkowb3FYWHI0TFB2enYzTWRCZWJXSDVRT2VjZkU4Y21CN2xpSEUxMnhhUndZQ0M4SlcyMjRETUN1ZTVKZnhSVTVFS05kelNadkZDOVR6cw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798200704.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Centres de données en Amérique latine : entre l’essor des investissements, le coût énergétique et le cas argentin - Noticias Ambientales",
+   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPTWxzTXNtQkpJekt3MjlsQWZMb2UtSXk1Q3JsazVEVFgtRVNkS3lzSnJJdy1YRlZkVHZZRlhJWWtvMkZtTkU5QzZuY1l0N0ozcENveEh6bGFaSmtDZDJueEdyUFhidUlkRUJFZVJEUUpjcVo4dWxzSWhiMHdYRE4yUlJLOWp2Q3dNdGVhdXltVlFqR2VJQWswbXhlVDh5Z2hJZW1HajloQmtxLVBtTGx4WjV2bEpZNnVpTi1tb1pjNnl1REQwRS15bnVjQ25GdTA4OWprbGk3dkdNVVFwanBkYWdMV0XSAeoBQVVfeXFMT1VUSGlia0dtbDRTVnpzU3NtVWhseGdqZ3NaWjB0X2ZMTjkwQ0ViUmVValhRRXA1M3lBNVRwbVI1Y1F3LURmY3lnMkhtV1FMck5SZkdLajNTRjlUVl9vaXE2WVFObHBsYkpYUHBEdVZGNURpMUxuU2FqSzg3UElOOFkyWlNRc2FiZFo1SS1PY25FX2tIbnNHZDVIQjN6a0lBM3JCU1RUMlJpZE9DU2NOZlRMSDAzdXFjZHlaZW0zSVRTa3dQVlpidFNTZ2hWdUMzUmFOTS0zNDMtNU1BWXZ5VUdIRWlZWnMzSVln?oc=5",
+   "o": "Noticias Ambientales",
+   "ts": 1798200345.0,
+   "m": [],
+   "s": [
+    "Industrie",
+    "Énergie"
+   ]
+  },
+  {
+   "t": "L'université FPT collabore avec 16 lycées de Hô Chi Minh-Ville : les enseignants reçoivent une formation en IA et les élèves découvrent la technologie et différents domaines académiques. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOeTRSTi1PNmdJNWRTQk44TDB0TVF5TGVhNFFicTlWMFFwLWZQRkhHTTJkNGVMNXNsUWZtYm5pLTdZMjlkbFlicnoyNWlONW4wSlQ1Z3JEYkhTLTJaNk0tV2JpcWJjc09KdzQzSmlVYU1lbXJzd2hxM0dLYnRNYXpCdXhFZVRDdHZnT2dXTEI1bGtNT3RESTYyalZwcGV1bmM0cnRaZzBsenhIMjZfRm83aTQxa2kzM2w3bGZWbDVnSUNjSXVYZS1xbkdLSF9yQUYxZVFzT1ZmaDJKcjFsNzNMS1ZOZjZEdzVI?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798199923.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Wilmaco : Cosumar signe le dernier acte de son divorce avec Wilmar pour 107 MDH - Le Desk",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVTdWaGh5TEJyUGx6eWRzRTlMdWkxNGlJZU1qTzRsRXQ5cXhxMkxQZ3dpS0NlNkNEQ1RtY3Q3T2VfUy01amExSGJhSDIxQm9QeWZSbzd4aWw4X0NLcHc4bmNpR25PVXpJQllrVDBRMnhXRldqLXNqYXpZX2hPQ2w0Yk9ka3pmRzRjMk9DTUszUl9jUHJxeFNVUUZlU180ckEzQXJyZzB0dHppZw?oc=5",
+   "o": "Le Desk",
+   "ts": 1798199640.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Intelligence artificielle : la Caisse des Dépôts veut entrer au capital de Nexpublica - Politique Matin",
+   "u": "https://news.google.com/rss/articles/CBMijAFBVV95cUxObjR6eWxyUjRCWXM5d0FMektJZjEtRXk3UUZLZ2h1R09iODQ0ams5b0JTeXl1N3hFUi1oWUM2d0RlOE5vS0ZZSHVRcmRFRHVBM3h3M2xDakJrb1VQNjdxRGFFUE9wNFIzRzBMR2lJejRvZng4eUl4M2NNV2RqYWZmUVN4LW9vT0FaNlhBMA?oc=5",
+   "o": "Politique Matin",
+   "ts": 1798199482.0,
+   "m": [
+    "Direction générale"
+   ],
+   "s": []
+  },
+  {
+   "t": "",
    "u": "https://mastodon.social/@hyperadar/117846776533983480",
    "o": "Mastodon #IA",
    "ts": 1798199104.0,
    "m": [],
+   "s": []
+  },
+  {
+   "t": "Azilal : avec Dinopark, la région Béni Mellal-Khénifra veut rééquilibrer sa carte touristique - Le Desk",
+   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPemUwenV0SU5DWWtTNndVU0hCTEFzSWZsSEM4ZTlMZlFjWVJ1cDN3WTNGNnBMQjZSN1ZkUC1YZkVfUFQ2bFduOXRhTWtwWE9yc2hYVktZUjFrNmEwSS1JMktOaHU2VjQ1N3NxVWVIUEMzZGVjbHJlMHFBaTZwNHJUcmZTWTRMN1pRZDY4eUNhOVBpMHR6eFE1Nlp2RGdJNEhpSDJnbjVNbEdHRGh2QWhTZTBmVHBMdHM4MlE?oc=5",
+   "o": "Le Desk",
+   "ts": 1798198800.0,
+   "m": [
+    "Études de marché"
+   ],
    "s": []
   },
   {
@@ -45,6 +1339,16 @@
     "Marketing"
    ],
    "s": []
+  },
+  {
+   "t": "Le Vietnam renforce progressivement sa position dans la chaîne de valeur mondiale des semi-conducteurs. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObksyd3BpTk9CWE11eklFLXVKT2lXN0FDYlQ1YWZ4MzY5SG85LXJ5YjB4a2tKaVAyZXAtYXIzdXJoYmFqUFd0V3ZqV3lQTU9xZlNDNlBtZFNXM2R0TE55S0tVaEZBNjgyYkxOeVJ5b3FuWm5UUHNGRi1PSS1kWTdheHVtZHVNY3BDcjVpRGx5MEpMdG5yY1RZag?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798198520.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
   },
   {
    "t": "L'industrie des semi-conducteurs au Vietnam : un tournant vers l'autosuffisance et le défi de la production commerciale. - Vietnam.vn",
@@ -70,12 +1374,30 @@
    "t": "ENIM : trois projets de recherche retenus pour un financement tuniso-algérien - La Presse de Tunisie",
    "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOVnhFWmZiNVBKLUg3cENuUDlwVGZrRjVKS1ZSOFhlaHJVODA2VTU1VEMyY2xCaW1KTFpIN01kVFNHVEhQTEpZd2ZzU2NCQnJybThma3JleC05MDQ4LWRDZy1iNUUtcVppc2RSTTlxME1UZTFUVVVPOW5zdnVqQ25ZbE5RWlFNdmxUT0otQTR1T2k4cHJFaGh2ajRmdVZCUXFIWUhUTGR3OFRKS1pZTUM3cGhyVQ?oc=5",
    "o": "La Presse de Tunisie",
-   "ts": 1798197624.0,
-   "m": [
-    "Innovation"
-   ],
+   "ts": 1798197626.0,
+   "m": [],
    "s": [
     "Énergie"
+   ]
+  },
+  {
+   "t": "Arthur Hayes prédit un rallye de Bitcoin avant un krach similaire à 2008 - BeInCrypto",
+   "u": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9sUkFkM0hkUXlRMW1CZnhiRmtLVVlTeDUwcXRLblNUWHdob2dVZF9yRXJaZ3JfWno5TU9JS2lveFNiTjRYekxqRVY1MW9jd18wQS1UajVhMHRJOHN5NnNIcmJ3NHJhVGQ3UXMyWlNITWIzWi1majhmcmpfNFBtQQ?oc=5",
+   "o": "BeInCrypto",
+   "ts": 1798197591.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Création de systèmes de transport intelligents grâce à l'intelligence artificielle : passer de la surveillance à une gouvernance proactive. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxORGh4WDVTbEIxVGhPWFdHeVlqbXZzY3ItaUttUzFZbVhOWmxYdUViZUxkcUo4a2ptZlFaZmZjdVkxenRDdktwZnpzX280NFYzMldpaC1VZHdCX1J0VkdGVkpUdHdkWWVHWmVnSmlDWTg4dzh6d2h1QlFqTXNSWnU5U2ptVmF4ZGFSb3ZiaUIwUkJZa0FTZlQzVTZ4RUJUWDRIY2JDUi1VYlBXMDhucVBRSU1VcXB2TFNfTnhWMA?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798197316.0,
+   "m": [],
+   "s": [
+    "Industrie"
    ]
   },
   {
@@ -83,11 +1405,19 @@
    "u": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPbmo5VDNoYlhIN01rdGtyaVpSNUxzX3oyUmRWRHJZcnRLcWcyc3VnNy1iRkhYQ3BQYzR0TFN5VGxEVGdyT2pSRHJwSnBDVjRzUEJwYnRNVW05WmI3ZDFqWklnQmEtM19lZHNUSUFZUFJ3Z25FVDZfMVRtV2VVYkJRS1dTQVVMVzJrd251QmcyTkpYbHR3VnVJUi1VZGljZGFiYjVURzZtamlEOGt5ZUF1dEcxbXkyQmtZaDRPbWNfcnl1UWpjck85TE82djJMcXJhSHM2TmtYUzQ?oc=5",
    "o": "webdo",
    "ts": 1798196460.0,
-   "m": [
-    "Innovation"
-   ],
+   "m": [],
    "s": [
     "Énergie"
+   ]
+  },
+  {
+   "t": "Carte cadeau Amazon reçue à Noël : 10 accessoires utiles en voiture électrique, classés par budget - Tesla Mag",
+   "u": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa3NkS3ZsWWZtdVoySWFJeE9lRDhmT3dwcHphdGZsTldwcXFYSVp2bG0zZ1V5MzhlUUx0YXJPRXIyVUgzMlk2RkFnQVVaOGUxTmJtQ0FjSzc2czZ1T0t2VEk1WVBsRGFuVTFucENINld0ckRiWkxmNjdkQkFpcENXVjQtMA?oc=5",
+   "o": "Tesla Mag",
+   "ts": 1798196400.0,
+   "m": [],
+   "s": [
+    "Automobile"
    ]
   },
   {
@@ -111,10 +1441,30 @@
    "s": []
   },
   {
+   "t": "Bourse de Casablanca : six lauréats distingués au Championnat Universitaire 2026 - Finances News Hebdo",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOYW16LW9BVkZwa0tWRUI5eUsxTWpsU0FKRnFnM2tEVHJBb1FrM0JLeW4yNmJscEtkdkJvc01jSlplbUpUUU5Sd0phdEp1TV81Tzc2N3l2aEpPZXpJcFVwS2RaR2VWdDFxaWlibGx2dTFWTW5OeXRZeFQwcV9TcG16UENDVlFjNUE3UmFBa1Y0OWd4UVRHSUFCRTQ5SExXa21YMnhLZQ?oc=5",
+   "o": "Finances News Hebdo",
+   "ts": 1798195800.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
    "t": "Sénégal : Séoul finance un centre IA de 14,5 M$ à Diamniadio - Afrimag",
    "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5SM2RlTkxaeWpWa1JzZURnVmwydnBTT3ZCVE9wRGFFODgyV3Z1dUJRWldoaHZlSnBubzdqZGpOTjlZU3lNcHVkNkMtemdIZkM4UGQ5cHVySS1UNEpBbXJiNkN6N0JNZXNYQUwxblFBUk82bEE?oc=5",
    "o": "Afrimag",
    "ts": 1798195703.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Les connaissances « bon marché » accélérées par les grands modèles - 深潮TechFlow",
+   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNV0gyQXVkTTNiejhIUl9jczU0emplREMyTEkxSE5IQldzM1JFMjl1a1kxYklDSjZpekQ3Uy1fSnI5NWxzOGJ6QmlmdkdwdnFRSklYUTB1a1lBNGhmel9GbDRRbURwUWwyUXRubG8xY1FNRVJnZVl4UTZnOHBueEdZdDJtQktTMEVKN0hOSGlsbkVIX2NaYlE?oc=5",
+   "o": "深潮TechFlow",
+   "ts": 1798195637.0,
    "m": [
     "Études de marché"
    ],
@@ -156,10 +1506,20 @@
    "t": "Tesla en 2027 : une gamme électrique en pleine mutation sur fond de révolution robotique - s2pmag",
    "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNN3RsTzRycmRxUDlCUmJGRWxOWnZINXBlM1lwc0xWODZHbG1iTlh4MlBQcTNiRXBZQWE5WUNGT0JWeFJEaWR6QjJGcDlhbEZkeWlpY1dmYVZWMk04NngzNGpSSW9wMUs1Ri1CU01UdDUyTDV3Y2Q5ZnZhbU1rTTQ2dkpYSktIRDlBa3JIVFZFRmlZRGIxTFNtMXdhRmR2RkJ2ck11TkljZ2k?oc=5",
    "o": "s2pmag",
-   "ts": 1798193957.0,
+   "ts": 1798194806.0,
    "m": [],
    "s": [
     "Automobile"
+   ]
+  },
+  {
+   "t": "Chef d’État-major de l’armée de terre : « Face au retour de la guerre de haute intensité, l’argent ne suffit pas » - La Croix",
+   "u": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQQXZHZDNueGlqVnZWT3Y3ZWVmdGQ4SUo1RzFsSE1DMzQtZURjWnRuMTBFR0FtUjNiOFl5dXdEOWcwZ25uMU5BNnliTjRQalJxMGExM0x0bUp1VF8wc1h6eVhSeU9lbzNYUk0yUGFDa0dqQlhyM3pUZHpOQVFCdFZHQzE2YncyR3V6eFlSNFVUdGx6WVFlbVU5S2psWll0N3JlbEx6Z2I4N2pBM0lGYWc0Z1piWlVMbm1UYVBjN1NpbWNEZjQyTkpjV2tDTkV0aTU0LXZfM3dPbS1SYVI4bHhYd0x1dk15dTdQ?oc=5",
+   "o": "La Croix",
+   "ts": 1798194653.0,
+   "m": [],
+   "s": [
+    "Énergie"
    ]
   },
   {
@@ -223,6 +1583,16 @@
    "s": []
   },
   {
+   "t": "Jameel Motors lance les véhicules utilitaires JMC au Maroc - Lebrief",
+   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPekhkUzBUZEpENXRWdXBHWmNNZU9QbnlWR1NiWGNqN01IN2tJWElUWkJIc05NRURRLWpaRTNtRjNObzRYYjB5WGcxeUlfSzl2dUFUZ1pwUkNQVFBNdDVzUEtGLUkzdGFUNEZzN3RrV1hJRkpKalJrSndNNm9TM0t1dFR1ODBtNWkzZVpRekNlWUU4VEtUN3Fn?oc=5",
+   "o": "Lebrief",
+   "ts": 1798191660.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
    "t": "Développer l'industrie des semi-conducteurs au Vietnam : il ne s'agit pas seulement d'usines, mais aussi de maîtriser la technologie. - Vietnam.vn",
    "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGhKV25Cems5di1SUWszMUpxeGZJX0ltWGNJX3ZmSEZ2UU5LZFNNS0czaWVIQkd2S0VVS1pyU0k5czdVMm1DM21OeGxwZktRT1lOTWU3Y1FVWURDdlBzMmgzY3drTlFacmxNMHF6R1FtTWhncXFFcUN0dnBZUk9xWTFMSjhKZWRJamlyd2ltdnJVUDRSY0FYNHlJbktUTFNubEk4dXNkQkF1QUU?oc=5",
    "o": "Vietnam.vn",
@@ -230,6 +1600,16 @@
    "m": [],
    "s": [
     "Industrie"
+   ]
+  },
+  {
+   "t": "ZeroTier piraté, clés des contrôleurs menacées et réseaux à recréer - Pasquale Pillitteri",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZktZTHN4U0k3M3NaODNncWVMaG15ZlBtQzNiQ0N3bjZacFczd293aUNWd0Vpa3hYU3cxejNvQXgwc0w3ZEpJNXNwaE9oYmd3elNtSFFJT3lrUGRZZUx5WUliTVdvTm84Mkktb0NjR0RZcFE4b2RnLVZ0NVBQcVpndjZ5V2E2RlFyVjc5OW1mOXVEVmo1YWpTMHBn?oc=5",
+   "o": "Pasquale Pillitteri",
+   "ts": 1798190965.0,
+   "m": [],
+   "s": [
+    "Automobile"
    ]
   },
   {
@@ -265,10 +1645,50 @@
    ]
   },
   {
+   "t": "Annonce des 10 événements informatiques les plus importants de 2026. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPa0JqR2s3R3VpVWU4ZjNES0U5VElrOG9EMXotSkNBYnBEQzlPVWJ4ZUhMc1pUc3pjbGdXNXFWZXJsVUVwVXZJTUJ4aUh1Z1dHeElIaENaWW5RTmNrdnMwTXVLdE5RaGVFNy1DaE5KZEF5Um9kZGI2SWs5dDZYdmZOUm1ILUlvU000ejlV?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798190750.0,
+   "m": [],
+   "s": [
+    "Médias & télécoms"
+   ]
+  },
+  {
    "t": "Chèque énergie 2027, les envois commencent le 14 janvier, près de trois mois plus tôt qu'en 2026 - Pasquale Pillitteri",
    "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPVzJOSHpqQ1QzN2ItUUpLWTJ5M1RqRVRValpRNGozemlrZzRER0drTXoyelZDVUozZ3lxRFRXamdPSG1yWmVOdEFJWndySzF1M19oSHBMbmlwMVFQbHR6ejhKTVNxd3Zyb2RfYjd5amZORFNOZmJxWUtDOVo0OVRnMGx0X1ZtWEk?oc=5",
    "o": "Pasquale Pillitteri",
    "ts": 1798190592.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Audi franchit un cap avec la conduite autonome niveau 4 à 130 km/h - Autonews",
+   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUUFOTkMwSTF4WjFSMXVFTDFnOGxvdHZDdThudElncEZ2OUQxS1BfUGhQM2hvYjJ6N0QxLVZpbXpZVEVJNkY0cG1rWktXLW5lVGNUMHdBY0QzaXo5UW9BRGJuVHA3bVJoZmRBeHNEaHREVkh6TkQ4ZUo2NjFlSzRGRWdKUHRuMUxGVC1hRVJTMUhudTViS0JMcXoxVWFRLWNDRmw4NA?oc=5",
+   "o": "Autonews",
+   "ts": 1798190580.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
+   "t": "Orange et Morrison officialisent leur alliance dans les datacenters français - Le Revenu",
+   "u": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPUXBvaXB5U2hNWHF6ZmtWNDdGVTBtVGpTR2FNVkpCb2RhcG9DZnNuNTdXNklSTGZKTzI2UXZycFNVQUVoNWR3WDlaMy1pdHY5SXVybjFJMWwydkw1aWFlNVRyUDBNdmR1Njd5ajFvS3g2akl2b1NhMURtZk5VMXlmRTJ1YU1ySmFybnRsc01BbXhJRm1UVncyT2pXb3ExaDNVTC1UcHMxSEVZRGxJcEEtWUlnYkVraTNVNXgzb19Kd1NXVWE2VmszOVNHbUExZmFp?oc=5",
+   "o": "Le Revenu",
+   "ts": 1798190400.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Chèque énergie 2026 : plus que quelques jours pour en faire la demande si vous ne l'avez pas automatiquement reçu - TF1 Info",
+   "u": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQSTl3Sm5KN3pxOTRNX3o3TGN0MUlZeUFzSzN1ZzFVOGdYalVuMXdBbERJSjdsbDNIOE4xeS1ZbWlOMFdVOFhhcGZiM3cwT280WjBkN3hmM2dvcUN5TVI1clU1VnhaUzdFX1Q2YmFHMk1jNDJpT3JidkhXX19WM1U2RUhzMmRkbTNwSi1aNGFxV2NnUlU0UXBRN2NHbUZxWVZvUkstUmxwN1pyTG5oUFYzR2p6MHpKRzdvU1BiVEFvNEoxcDMtZ01UdThWc0trSHBxWXNINDVVeENkTmNvcUJQVU5MdHladEVSY09aWDFEcE95N2tPeG5UbE11T3RHcHRBdng4Vl9id09kRmd5bHBn?oc=5",
+   "o": "TF1 Info",
+   "ts": 1798190364.0,
    "m": [],
    "s": [
     "Énergie"
@@ -285,6 +1705,16 @@
    ]
   },
   {
+   "t": "Le miracle Starship et un tournant pour l'industrie spatiale. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQX0szTjF3Xzk3dzd1S0pVM2lvTVpPeDlnVGpVMXBialZ1d0RHMXBDc0xnZzF4R1kyaTczNktLUGJwYTVvTHUzWHhlMnJFSzNGRzlzckE2NkpTQm1nLThXZElOeFNpUkFOYkNSTjdRTWx6ZTRMbTNlTnlENjhYbWYzZDFuU2FmNmVhVTNIX19n?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798190344.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
    "t": "Technopark prépare une nouvelle stratégie pour accompagner les startups - Infomédiaire",
    "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQckE4a3JScW5sZ1hnYjBJQ050LTc2TG55aG4tRXRqTjllNTc5eFgyVVlNNWk5eUo2aTJqTWtBV1VWRTVKbFhXNDF2NXByaHZtNzAzVG92QVN4UjlDenNSREIybVgxeURaTW5Ld0E1NnZNTXN5SzgtUzYyYnRqZU85bHowdVFCQ2hpUFQ1U1ktNmhlNERVcktBbjdVYXR6RFRxWjNv?oc=5",
    "o": "Infomédiaire",
@@ -293,6 +1723,16 @@
     "Direction générale"
    ],
    "s": []
+  },
+  {
+   "t": "Palo Alto Networks renforce son arsenal contre les cyberattaques dopées à l’IA - Le Revenu",
+   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQU3RlM0xLRzlBSEN0NlU1emU3clZDMDQ4XzIwX0N0YjZyemE1NHkyOEx2dzFTdEhCa0VZSWcyNzFPR3QzOW8zQ1hwOU5UaUV2Sk51bUY3em1QTE5qdFBWbndscDVxdG9uZmh1SklUajFGamJIUC1lR0JhdGFkbnFhSHRHUjBnVVZhaDl4UTlYRmx0YVdhZU9iNXhXdjJPYWpxVThRN1lIc0JtckpHQ01IQUcxZDFYNjdLbEdsSTRyYjc3Umk1bGlzY3JVSWtSVFY2bE0w?oc=5",
+   "o": "Le Revenu",
+   "ts": 1798190040.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
   },
   {
    "t": "Hô Chi Minh-Ville : Résoudre le problème de l'attraction des industries de haute qualité. - Vietnam.vn",
@@ -319,10 +1759,20 @@
    "u": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPTldxSVFoVTZNRjlPbnhzYWc4SkFNbGVpUWhHNm5Ka2RlZFhXMWNiMDg4OXNNUTdBTkJtdEl5WHZiVVl5SXh6MEptNVJzSmJkNlZVWFRBb3Y4cW80VzdLLVZMZGJfN2JEUFNRQWE2cFlTc0RTVFhSX0dadVl1VHYydk9zRHBKdWpvZnNTVl9UWm1XU3ROdWlqSGdpcXpsa3pDYnRkYjNKcEtQRGVyWXBxNzA3T0RRdEYxQUJLZmVZSzBfTUtxOWlzMU1lT1F4b2p4X2I5Y2M5cVJzS1RnWFU2aFFMNm5YTHdfLVJZV05hckJSczZ5ZDJWT3JzSV9heGM?oc=5",
    "o": "LSA conso",
    "ts": 1798189860.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "SK Hynix : 10 milliards de dollars pour prendre une nouvelle longueur d’avance dans l’IA - Le Revenu",
+   "u": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMUJ2QzlRYTNlbk1iV1JxaDhLQkx3MmZiRlRXQ09udW5la19FaVJMLVJ5c0RJNVVwTkgxQ1FnR042VWdkR3JmR0NVQkVtV3N2MS01QWcxTWxubEpHR1lwaUpkNkdRV05LcUdZdUE4VWpuOHBxQWFsMnltWERrUG9oRW9GRXVnaW10bzQ2WVNfd29WV2U1UmllV1NvY0t2blU5bkJQWGtpNmpXQlJ6ekFMZmMybjlESDBYV01paktIQUxlU3RXOXp4Uk16RTd3ZTlyZFppY3Nmb2FWVm9pYnc?oc=5",
+   "o": "Le Revenu",
+   "ts": 1798189680.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
   },
   {
    "t": "Hô Chi Minh-Ville attire plus de 16,65 milliards de dollars d'investissements dans ses parcs industriels et zones franches. - Vietnam.vn",
@@ -429,9 +1879,7 @@
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPckN2TGI3bjRmQ05qWkViSUhxbmZlRjRZd2EtOUFvZElXMC01TXZTZUNjb3B6Um5wdnFxMFI2ZE90UTBoemNXcXN4N2RpOXVDY2FpZUxwNndVQllFN0hkejQ0b1l5UElSUE5aSDB2VXNsNU9fYW9uZ2MtdjBaNU1DMmNMTGNVYU5iQk43SHZZdGR3NmN5SDlsVkhKdDZoTERudFhwN096bjM2ZGJ2ZEZlaS1lN2ZldjdCRzVwMFpFMA?oc=5",
    "o": "KarloBag.eu",
    "ts": 1798187844.0,
-   "m": [
-    "Études de marché"
-   ],
+   "m": [],
    "s": [
     "Automobile"
    ]
@@ -481,9 +1929,7 @@
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc1RISXZ5emJNMlF6WmlIdmxidGU4Z295ZVJYMkZhR3AwanR1TFdpTVJGeVV2czVuMFc2ZFdPTHRsb2VRcFNSMlhiRmZyb3ZLTWxHWG85YTJmTVUwWUI2X1Nkc1pQcWhTckJBbVo5VU9oZjVpcW1HazV3TGszd3RJZzVJUTV6blNvTFFCS0RDaWhfRjhKVmN3MjYzeU5rdlFKU3plVzNhM0ZadWprU1UtaDR1ajR5MjQ3QS0teDJPQQ?oc=5",
    "o": "KarloBag.eu",
    "ts": 1798186341.0,
-   "m": [
-    "Études de marché"
-   ],
+   "m": [],
    "s": [
     "Automobile"
    ]
@@ -529,16 +1975,6 @@
    ]
   },
   {
-   "t": "MADRID : Intelligence artificielle - Xoople et Multiverse Computing scellent un partenariat stratégique - Presse Agence",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQakZKUndaVmVJYnhMOW5WYlJETUdzU3A3VXRVb3k3TVFNdkRwOVJLaFh1ekJvRzZIMlN5eVB6RkEtc0FSZFFrRE9JNGwyQi11Y1pnU29LZk1hWW01aXRBS2JiQjlGZEpYMmxvUmpUbVhVRGtDY3BsTzJtQ0daeGVjVmtWYkpLM3FMcmdEN2dYN0U1dE14NWlsTWpwWnQxOHN6dXQybGdNcGNzN05hVXpaTW5XTkhsSk9IMGRPYThBNTBydw?oc=5",
-   "o": "Presse Agence",
-   "ts": 1798185600.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
    "t": "Retour sur les événements les plus marquants du secteur des technologies de l'information et de la communication en 2026. - Vietnam.vn",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZlZzWWhPS01oXzBYTmtOQ3VsaTNPU0V3Xzc2dGF3cHpJalZ1cWtPY3MtdHRYZUZqWWMzOVg2X1F5a1h6eHlLNjNvMndYejV5X3V1WE5ibXVIX0ZiVjBtSlg2RGszM250QUFWa05VUWdPZnI2OG1PZExHaV84TDZ5TGRYME5iX1RncWlwdzVfR2xTMmpWQUpjZE0tY2ktb3FEaDczVA?oc=5",
    "o": "Vietnam.vn",
@@ -579,6 +2015,16 @@
    "s": []
   },
   {
+   "t": "Megaspeed visée par deux accusations à Singapour - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNTDlPWlpacW1xSXZ0Q01CamV5NnktYlZ2ZVRlWmRLWFFtM1dDNV9WNzhCcG80ZUFRbUFQTUxRRGEzSlBCSVNNakFySjNjYlZWRGVGaVdlcTB3T1FhNExHYlRJZm0xTTJTYnhQeVo1dnRxVUNiaGtxX2lpNjNXeFVTdFVzWl9vSTJsb2h5Sl9kN2pXTU5RU0p6UzhoU0MyTUNxOVZmYjRpbmxXdm5qX2hUcThKQk9MMTg1UHA2aXVwVQ?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798183222.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
    "t": "Intelligence artificielle: la Chine défie les géants américains avec un modèle capable de prendre des décisions en une fraction de seconde - lareleve.ma",
    "u": "https://news.google.com/rss/articles/CBMiQEFVX3lxTFA1VExUaVdKRzk1SXlTNzRYU3RYNTBxQkZVa1RyekhfQ0lCQlNCa250REZUdHpoZnhkaUNtQlFBVlo?oc=5",
    "o": "lareleve.ma",
@@ -597,6 +2043,16 @@
     "Marketing"
    ],
    "s": []
+  },
+  {
+   "t": "Les entreprises vietnamiennes cherchent à se positionner dans la chaîne de valeur de l'industrie robotique. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOT2NzOU9IZWNXU2hnSjBld1FlbW5Rc0lwX0ZKdGdLOGFTTkp5MWljQjBtcWpBSEFNeGZWbmdaeldnRTc4d2VGc1JYc2ZlTDhpT1NPWkNYNGJKMndWN0NqVlZZNUM1a0s5eXdUWUUzQkhleEVvUXo3cHgxakVJZER1NTRiR3ZqWXJ3VE9nOHBDemJQQQ?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798179941.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
   },
   {
    "t": "Résolution 57 : Un tournant institutionnel pour la science et la technologie au Vietnam. - Vietnam.vn",
@@ -659,6 +2115,16 @@
    "s": []
   },
   {
+   "t": "Japon : l’inflation à Tokyo atteint 3,1 % en décembre - Libnanews",
+   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1ORzE1dEQ2Zk9uWkcydG1ZYkdKWlBwN09Lcjg1cnRGQ0xON0FldzV3bGdRZXRsX2ZPeFZDTHBfZjVGODdzU0Jyc3lrb0xtT3JEMzNIWDFWalc3OWVOc20yV3Y5RWs3RFdDVnVORWRZbG9YMC1oWmlzVHlR?oc=5",
+   "o": "Libnanews",
+   "ts": 1798176600.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
    "t": "Geely E5 au Canada : arrivée du SUV électrique chinois - KarloBag.eu",
    "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNVmJFVlBCWXR6TWRHSDM4ZFVfVEh5QWdNWG9ja3ZnQjZSbXdXUVBTOHFwcVR2enFzbDNwVVczN0YteDRrc3poVmtZWjVvLVZoTUtHQjl3amw1SFdYLXU1LXA5YmlBWkRzdElJXzRvNzhBd2dyeWJFODBnYTM4dkNHSmxyY3l4b2hFellDZ05vNnM3aXJYSEFVREplQUdSOVB3b3NwazlxVVhPMG5nQnhrOFlucUNoS2NJZGczRXRn?oc=5",
    "o": "KarloBag.eu",
@@ -711,6 +2177,16 @@
    "s": []
   },
   {
+   "t": "« Les énergies fossiles nous mènent au désastre », selon Bertrand Piccard - La Semaine",
+   "u": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNi12LWtOV05TYWZrUlFDRm00TXVkc2pTQ3YxVk9DamZUYzBLZGJKTThYMXdfazhJNW9fcHdqYzgyaXNOSFdYS1lkbmNFOW9hYVAyTkZQa2NhQnZnQllKLU43aVdMaVNIVVBzZzBTdHl1eUxfLTJiaHBXVXphRTlQeS1KTzJ3cFZDMDMyUUxtamd3ejJHaGNXU3YwYlNsYTFWZjRfVk9B?oc=5",
+   "o": "La Semaine",
+   "ts": 1798174980.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
    "t": "TOKYO : Intelligence artificielle - L'APO, l'ADBI et l'UNU étudient des leviers pratiques pour la productivité - Presse Agence",
    "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSDVUeTQ5dUR2UDhWSVRpeEs5cmI1elkxTDhnUWxzZlZZaFZYV3NMei1takdKaVhlcmdDNXJ5anhETHZnTG1HQlh4YjUzdmQtV3dQQ21YS1NBVWc0WkdDT1BxOWt2UkkxekNsY1pqUXk5X09IZGY5TzhQakVBbHdwZ0FKa0l6Z01kUFRDdzVmbWlldVRJVUxOcDBvQ1VCdGE5cUhNdTJTWVl4NXVOTjBERkNDSlBGRm0tek1FX1hsdlF1ZnR6S3c?oc=5",
    "o": "Presse Agence",
@@ -761,6 +2237,18 @@
    ]
   },
   {
+   "t": "Hanoï établit un record en matière d'attraction d'investissements dans les zones de haute technologie et les parcs industriels. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOaFQydDcycmw0MzFrcUxyNGNmR2s4eUlsWDZTRXFZeFZxMHNZYzJ1YWx2bmxtbmN4ZEdrV1kza0tZclJVTGxBeUE1Y1NoRTBUZ2VDU3RsbVpDalFzV1BkbkdKSE5ZZGhnZzZLRENqRnBHZDg2ZVo2NmxKUG1tU3JEQWI5d1Vra3NqOUQwZlJhTmJYSkx1cjdsZkhDajhTOWdkaEE?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798172488.0,
+   "m": [
+    "Direction générale"
+   ],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
    "t": "Les restrictions US pèsent sur le marché des puces Nvidia - KarloBag.eu",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ0M3cU9Yb0xtQTJLZTVOUkF4RXRRY3h1eG54RGwtQ2tUZjN2SVlVUFhRUGI0SVcwNnd4Nm1xMWIxY2lsUTFVeTZUMWprNHU0Q0tCY0lrODZOTmNCc05hU0VUdVcwN1VmOVY2b2NRZlFsUTdzbWwyZlNtN2VlOXJRZEQzelZfWGd0N0NRSWR6YmV2SXcyU3NZOHl5bnR1SUtWbV8yZWpmeXFYUE9rMDdGQ3Bqejc0UVA1UV9ESzNIMA?oc=5",
    "o": "KarloBag.eu",
@@ -791,6 +2279,16 @@
    "s": []
   },
   {
+   "t": "Quatre sujets brûlants dans l'industrie de l'édition en 2026 - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5kSFhtTUVIS0E3VHhRcmRxaXQ5cXJra2MxdlpUQ01wRFYzX0dVMEN0ZHFaOWtWcnIwZEZNZERKdXVMVm5fYUd5UGZmeXVOcEgwVmVRQjVQbEIzMzl1LXBDV1BZb2ZpREJDa00zbE43UXUtMHM?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798170054.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
    "t": "Bernie Taupin, l'IA et la créativité dans la musique - KarloBag.eu",
    "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQVlMVjYzZ2JvZjU2Y1dSYVdqdF9RVEhJVTQzLTBKQXJGSjRvMHhWNzdtLW1XSjlOTFg2MVByNGlKaUhNQjU5eVh0a1N1ZFpLQ0s2UFJDWnhjUGFwU0FHc25pLW9zbmVDN1ZaSmgtY2lkZDRCMzloQXRiWEhKb1ByZVJfRGFfSk5nU29YbFR0VHduQnlyQnhmN0o2R1NRZ01TSWQ4ZmJfaGhrQ1ZMX2Y3Y05Ram9JbjVSQ1E?oc=5",
    "o": "KarloBag.eu",
@@ -799,7 +2297,16 @@
     "Études de marché"
    ],
    "s": [
-    "Automobile",
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Avec le développement de l'IA, pourquoi l'industrie du tourisme doit-elle investir encore davantage dans les ressources humaines ? - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORzZsVnBpM2cxQkxUek5fcl9jaXNPZFFxRDcyUnBCdVE1aV9ZNzl4c2d3VERqbkdETF9DZDYxbkZMSW1jUEl2dzhzTjVacFdqSHZadE5DdmlrNFd1MGhnNVhQX0RTQmtWLXIwTXFFLWhfSFRoNWs0R2V6VF8tTGhFNjUxWjUxc3NGWHk1TWlqZUdzdkpq?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798169013.0,
+   "m": [],
+   "s": [
     "Industrie"
    ]
   },
@@ -809,7 +2316,6 @@
    "o": "Vietnam.vn",
    "ts": 1798168166.0,
    "m": [
-    "Innovation",
     "Études de marché"
    ],
    "s": []
@@ -847,6 +2353,16 @@
    "s": []
   },
   {
+   "t": "L'euro est confronté à sa plus forte dépréciation depuis plus d'une décennie. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNaHV6d2czZ0RJUHhULTd4bVFxYXlKM295ZlN0aTVqQ3lvMXdZVXcyMEM0WFZwWUtVMHdOektyMFdZajNrMW9fTGRJdWpYYUJTeFhkam5SY3RsMGZuRzBua0tWVm55S0NGSlNwWDgtSHEwMHN2ZnBFb2pXaDdrTUNjeUU1cWw5djdv?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798165162.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
    "t": "L'industrie des boissons vietnamienne investit dans la technologie et rehausse les normes de qualité. - Vietnam.vn",
    "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmFGalhJY1ZYWmtHTWNpdV9WaDdqcVB4MWJZOXI4VUFTZENjUUdJaXAteXFMUjQzMXdxLUYzR1NSVEZwY09nZk9vcEg3WDlBRWhYUkZWM3llTU45TldFZzRZT0NzOVlzV2d1ZWRHZWxnOEFKWUxTY2VLNDdId1R3NjNVTHEyV25yTktYWi11em0?oc=5",
    "o": "Vietnam.vn",
@@ -867,6 +2383,46 @@
    "s": []
   },
   {
+   "t": "Meta accusé de partage de livres protégés via BitTorrent - KarloBag.eu",
+   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQWRaOWg0Ql9kY19LeHlybno3a1lPMWJBc19Zc0VTSWRoNUhhaVhQMzdpNWxEVGdQRzZCdWgwZDdGaUtRSXRtLUlpblhBVGdXWjRhLUxiYm45clBRcDFKZjJBaEcyYzRHN2NPckw0akYtYnJqdC1IUE5ua1JURzkxVmRzVmN0U0tncFZmOWo1bWhFLVFYVFZYRnV4S21nVGZlU0JESEk2NkxlYlRFY2FRNWVleXNXQnFUWUhqUFdLbw?oc=5",
+   "o": "KarloBag.eu",
+   "ts": 1798162953.0,
+   "m": [
+    "Études de marché"
+   ],
+   "s": []
+  },
+  {
+   "t": "Renforcement des contrôles américains sur les semi-conducteurs vers la Chine : le secteur sud-coréen de l'équipement sous pression - 재경일보",
+   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1XX19PTFdFTmQ5cFBISFRPMVZ2Rmw1c1FabGw0UUtOVFMxcmVxOWJqa2t4UmdGZFVxQl9qU2hMWDE3dF9kSTFvUHJLc2QybWZ1TjEyaFBiU0d2YXhiaV9BNg?oc=5",
+   "o": "재경일보",
+   "ts": 1798161012.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Dix événements internationaux marquants de l’année 2026 - Thông tấn xã Việt Nam (TTXVN)",
+   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMUQ3V1VSTUFCWWRyb2I0SDRjN2FZVnNrMWFoUE40SC1yNHpHQmN0UHJPYWsxaHdJOFM2TTVEbHRWeUFXNXlTQWZhamowSERGSDJVaWdEU2FNbXgyTTlmVWMxVUF0VTBKVGozLThQMFB1Rlozc0pyaWE3Z21UWFJDcVNsVnBtWHlJMHZyM3RsWmhhR3JLZHlMcmpJeFdLVGJKX3h6SVZGVlVNVXNFeHc?oc=5",
+   "o": "Thông tấn xã Việt Nam (TTXVN)",
+   "ts": 1798160766.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "La demande de main-d'œuvre augmente parallèlement à la vague d'investissements dans le secteur des semi-conducteurs au Japon. - Vietnam.vn",
+   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2k3VDFEemJzek9WVHlYUEdMd3pyNTVNRFlGZVZtVHRrUlBnc1hlTENWYXBRTG9Ia2VaaGNqdEdibnFBMS13S25ZMUNUcXJjcjNBS1FGSDg0R2tvSFlNRUtZS2hPOFlEWHFNZXA2cHZtaWJPelIyREpoMHlyM0JjblczWHFXU01ydFdQUWx2SkhyVm8?oc=5",
+   "o": "Vietnam.vn",
+   "ts": 1798159536.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
    "t": "SpaceX et les centres de données orbitaux : les risques - KarloBag.eu",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOVl9XS1RmMWZDa3lMVTF5YVVPeVJpczlMTi11Um5neV85Ql9OeFlWVGRqQXNsbWRWdnBfOGFUZzZYU0x2WmNRSXQyYkQtZzhUaW9vbXI1ZE5OQmtaZFBxNWxfT1pfV0ZrWjJEeTZISXBxTkY2QlZCRzBoWE45djdjeW9vOFVIbzF6UWQwTkk2SXd6dVRsQ3YzT1RfeTBmZ3RwT2dyOUY1MVNLQ3hKQWduUUtSMV9zZ1drVjVDdFF6VQ?oc=5",
    "o": "KarloBag.eu",
@@ -883,6 +2439,16 @@
    "ts": 1798157942.0,
    "m": [
     "Marketing"
+   ],
+   "s": []
+  },
+  {
+   "t": "Statistiques en Afrique / La 8e session du Comité exécutif de la SHASA débute ses travaux à Abuja - AfrikMag",
+   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUzczNFppVTQ1V2pQcVZvenZyZjlaY1BxcDZjRWVEQTd2SFNnOFlCajJpTVlCYWlkOG9sbFZOb0l0elhsa09tQkdwOW9xMnh6LVY5Y0RobEd0MTNqcERwRkVIckR4aDM5U3RGY3ZXRWgwZmNEZDJaT2ZLQmFSZ2ZGV3JyOWlCT0dVTlpKZ1hZa1FZODVIdzdSQlgwYnVPQnRjUDVaQ2ZyaW9ZaUxjZl9iX2czQTRXNXJ2?oc=5",
+   "o": "AfrikMag",
+   "ts": 1798154710.0,
+   "m": [
+    "Direction générale"
    ],
    "s": []
   },
@@ -915,6 +2481,16 @@
     "Études de marché"
    ],
    "s": []
+  },
+  {
+   "t": "Pourquoi l’âge d’or des séries est révolu: «L’industrie est assurément dans le dur» - Focus Vif",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnVhRDZiZFJIUVgzNDZJcjhCeEVjMy1jRnd6b1dzejQyTzNpQUY5Tm9hTFU0WUtyU0wzQjdnbUpDNkdrNUV5UTN4YmJuQUN2NmQ5dF91VWc5OXVzVjV0SXpScHkyWUxyN3lQUXJHMWg4OU8xXzlYUUs3R3hvSG9YZ2ZEbjhsSzVycWg2NFIzUU45Qng2UDhLOFA4RVpGcDR1cVFwSHJGMmNUMnFaTlo3NXJ2cw?oc=5",
+   "o": "Focus Vif",
+   "ts": 1798153200.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
   },
   {
    "t": "Technopark Morocco prépare une stratégie pour mieux accompagner les startups - Yabiladi.com",
@@ -952,8 +2528,7 @@
    "o": "Atlasinfo",
    "ts": 1798149917.0,
    "m": [
-    "Direction générale",
-    "Innovation"
+    "Direction générale"
    ],
    "s": []
   },
@@ -966,6 +2541,16 @@
     "Études de marché"
    ],
    "s": []
+  },
+  {
+   "t": "Cloud et IA : Scaleway veut renforcer la souveraineté européenne - Dosya Haber",
+   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOclpYdE9Lcmc1ZU9qS3l2NzNkcUxiVThBaHU3YjE4Zkx4T3hHTE5fZ1g4U0Vrak1CU3JfQ3VWRkhkcmc0aktyX1pQSHI2dDVFZU9uXzhhWnUxQ1BGY3JLMFlRRWFWNVNCTlZaNXV3SmdMUm14czYzMktPeGRKMEtwTDdqb1dZZzFOd2trRTkyakZFTXdrSllIRDBWR3c1T1AwT2x0RUJsUFc?oc=5",
+   "o": "Dosya Haber",
+   "ts": 1798149120.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
   },
   {
    "t": "Hyundai Nexo : record mondial de 1 468,95 km à hydrogène - KarloBag.eu",
@@ -995,6 +2580,36 @@
    "m": [],
    "s": [
     "Automobile"
+   ]
+  },
+  {
+   "t": "IA, cloud souverain et câbles sous-marins : les grands enjeux tech - Dosya Haber",
+   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPVVhxSmh6aFRaOVQySExxdkxxeW9nZHBHaHRSTEV6Z3J2OXY0ZlpYZ2t5aHVPYlgyQUtJamZjUVJBVV8tM1VGbTV5S0d0UEdCMlFVdFhoTGxzT1VocHU0TmJTZE1fbmJPT3JFMmY3aHByQU0wQ3pZR3M5akJ6alFLREtHdXl0MFdHenQzSXFoaE5uN0lmYkVVSGxUNEhKakE4eXdiZ3VzZ0hpdw?oc=5",
+   "o": "Dosya Haber",
+   "ts": 1798146143.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Elections - AIP | Leader de l'information de proximité - AIP - Agence Ivoirienne de Presse",
+   "u": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB3Sy1yM1ZLM08yYWdEdW9hcWdjZ24tM0lPdVpUbGt6SVRVRllkTkZnRkdLRTl0NllEM04zR2Z2b3lUdE5lTHdLaU1zRmdKSlJPZ2paNng2ZFgxMHpGZERpT0RPVzV3YXlQWjZMRFFjeVJBaEtMa2c?oc=5",
+   "o": "AIP - Agence Ivoirienne de Presse",
+   "ts": 1798145818.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "Mar-a-Lago : plan américain contre l'énergie iranienne - Daily Beirut",
+   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNWE1OM3FDWGlEMFZXSWZYV0xZdDJKWDdYUF9rY0tsU2hhM1dQRzRYWVBIQUNOM2diZHNUTUN4M2dtd2ZnRXduQlJVdXZUNDgwRTRlNUVzR2lpQ1J0anVyWXpLaUp4LUQzM2lQTWVtVXhNdUowdExBc1lMV19QbThTZUF0Sm9JU3FRNURTY3ZWc2I3dw?oc=5",
+   "o": "Daily Beirut",
+   "ts": 1798145770.0,
+   "m": [],
+   "s": [
+    "Énergie"
    ]
   },
   {
@@ -1068,6 +2683,16 @@
     "Direction générale"
    ],
    "s": []
+  },
+  {
+   "t": "Banque d'infrastructure du Canada.. Comment financ... - arabcanadanews.ca",
+   "u": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQaWI3YTczeFk1Wjd0aGJJYzYyMWxmWXNwU3hzTW8xU1lrczBUTXhxRjNycFRXRXVaSDNxNFdSd2x1cjdCejZpaG8tRWFoYk1HWUhjTFRLQ2dJdkNGSDBfdE1kaTFXRHVURlhxMlJxQnVlbWVZcElyVkoxT3ljNUdrdHp5c3B0SVdiQ0I4TEQwdDgtYUxUcTJRN2lqN2w2U0Z1NlEtaWVfWHhsdmVOYjRMQ3g1NEI1OVhpRUpOX1RRbnRaTjBINnhUU0swOFl0NmJtbVYyTHRqRjlXOTRSZy1YWnlybFZIdw?oc=5",
+   "o": "arabcanadanews.ca",
+   "ts": 1798139345.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
   },
   {
    "t": "Extrême Sud : Alger accélère l’offensive énergétique pour sécuriser l’électricité et le gaz - El Watan",
@@ -1172,6 +2797,16 @@
    ]
   },
   {
+   "t": "IA: la CNDP prépare un encadrement spécifique de l’utilisation des données personnelles - Industrie du Maroc",
+   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxONzNuWW80dEVVdjdkT0pBRHZVT0ZLcDZFQlR2M0lUc2x4ZjBhUlo2SDZDeGE2ekhYNkJHZkR5NmpueGpBbnl0bFdDanVTNV9QUGE5X0dSbnduSHlWaGZLdnBySUVuWE9sRDBVb09aQVdnLWs4STlSNGRHZGd1dmdwdHlZaGhkZFFMc3l1akc5UEE2NEVmTm9NeWdXbTBmc0NGSU5uLUNnMldCV3hk?oc=5",
+   "o": "Industrie du Maroc",
+   "ts": 1798132306.0,
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
    "t": "Entergy poursuit des propriétaires pour le centre de données Meta - KarloBag.eu",
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOR24wX0Nfd3Z4M0s0dV9scGNOcHhiWllYZUVSakdySWhERnlVMVYtbEVhNUQwM2Nya0d4NEQ4cmJNdDJXblFkclpYM0tjSTZDNi1uQVBDOHRzT3JqYUFyRm10TVhpcTFpUHI5UlZTSldXOUU0Um5JVWhRcjFjSkxEZ1k5X2ppb3BDdGlXZzdIMy1iekFLdDJGQm51MXV5MmNOYmlSZlhzYzlGMEttTkpVZnA3RDJaV3BJVk02OVZiZw?oc=5",
    "o": "KarloBag.eu",
@@ -1179,6 +2814,16 @@
    "m": [],
    "s": [
     "Énergie"
+   ]
+  },
+  {
+   "t": "La Corée du Sud va rémunérer les auteurs de chansons créées avec l’intelligence artificielle - Entrevue.fr",
+   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOVTBLQVJ6b1dLZmJja1RBbmRqWUJFWWF0NXpvRXp6VjA3aWhBVHE3RVFSTVo2SzVjNVo1bDlMSVpJQ21aT1VHTEZDb3hFUjZKRUluTndhRm53Ynk1TEdQWXowdWZQNlFKbnZXM3d6dV9tWF84REpUVW5OTnJSaWdlei0wblItS19uaDU2T29n?oc=5",
+   "o": "Entrevue.fr",
+   "ts": 1798132080.0,
+   "m": [],
+   "s": [
+    "Industrie"
    ]
   },
   {
@@ -1210,6 +2855,16 @@
     "Innovation"
    ],
    "s": []
+  },
+  {
+   "t": "Savoie. Dans cette station, c'est l’intelligence artificielle qui guide les skieurs sur les pistes - Le Dauphiné Libéré",
+   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR056SGxzLUZweEtVd0xVcmNyVThrdTlIc0ZhR1JlNnhvVHowTU1zMFdkMU1kS3d4bGtQcGxXbTNOV2FWWXlma1pCUzNnMlE1UFA2LVhiam0xQV8zc2hJNDltRHVacDNMU3JrcGdlcGt0M3lBQi1HYzB1emdWQjZmMC1hLWoyLWQ4RUhsXzBwdHYyYmlLS0pEdFpfd2FkbGlGNy1Xbjg1VGh1VDg?oc=5",
+   "o": "Le Dauphiné Libéré",
+   "ts": 1798130100.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
   },
   {
    "t": "Enseignement supérieur : l’IA en force - La patrie news",
@@ -1256,9 +2911,7 @@
    "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNbjViOG5zblVXaDBRVFpPUFRJcFFCYW1jZ2hTN3RIQzVXdjhJRm95ZnF3Yy0teUFNRU14UUtGZEVSRmY5NEcxNlVna0xlQVBJbGE4UGlocGJ4Vk8tUVF1bUxMTmU4aHluMXlmcUtkZWE1RjZBZmJFekJIOHVxcDM4czZ3Wm5sSXpid2xEM2ZSQ050MktqaEpOOVV1LWtqSE5FVXhMRllreEQ1TTdPRFlxMkFzUW1rQ2VUd2IySWVrUQ?oc=5",
    "o": "KarloBag.eu",
    "ts": 1798128536.0,
-   "m": [
-    "Études de marché"
-   ],
+   "m": [],
    "s": [
     "Industrie"
    ]
@@ -1291,19 +2944,7 @@
    "m": [
     "Études de marché"
    ],
-   "s": [
-    "Santé & pharma"
-   ]
-  },
-  {
-   "t": "Savoie. Dans cette station, c'est l’intelligence artificielle qui guide les skieurs sur les pistes - Le Dauphiné Libéré",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOR056SGxzLUZweEtVd0xVcmNyVThrdTlIc0ZhR1JlNnhvVHowTU1zMFdkMU1kS3d4bGtQcGxXbTNOV2FWWXlma1pCUzNnMlE1UFA2LVhiam0xQV8zc2hJNDltRHVacDNMU3JrcGdlcGt0M3lBQi1HYzB1emdWQjZmMC1hLWoyLWQ4RUhsXzBwdHYyYmlLS0pEdFpfd2FkbGlGNy1Xbjg1VGh1VDg?oc=5",
-   "o": "Le Dauphiné Libéré",
-   "ts": 1798125954.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
+   "s": []
   },
   {
    "t": "L’IA pourrait donner aux boissons sans alcool le goût... de l'alcool ! - Pourquoi Docteur",
@@ -1373,9 +3014,17 @@
    "m": [
     "Études de marché"
    ],
-   "s": [
-    "Santé & pharma"
-   ]
+   "s": []
+  },
+  {
+   "t": "Dépendance à l’IA: l’alerte d’un expert pour préserver notre autonomie ! - African Manager",
+   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxObWxuVFJuSEpJYnNxS2oyQ0liZWhKLWNfbHZwcVBjbTZWSWtxaG5OX1gtQzE3VldFa1ZNRzl6ZUQ2dnB3N0VEQmFIbEFBazhidUY2cmVtMFdRSXNpQmJkNmY5VWpzM29MYjMtc3NHbmI0RXlHdnJDYVBDQUozSkJmblZDUDRDblltQ0FtTUxLcTZCWnd3ZWtPREhR?oc=5",
+   "o": "African Manager",
+   "ts": 1798122973.0,
+   "m": [
+    "Marketing"
+   ],
+   "s": []
   },
   {
    "t": "Baddari s'enquiert au CERIST des projets de recherche sur l'IA - وكالة الأنباء الجزائرية",
@@ -1392,9 +3041,27 @@
    "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPUVFfMEp5Qlg4S0F1c0dGZEw2aGhhQjFjRzlBN2xfS1VfTTdYVmdLc2owUVhBSEhmSi1GeU5mamlubUt4OGhJVk11LXlLMjZjN0J6dVdsMmFaRUNveURWWWNEakR1UXJJUGRCWkx4WENvdWZudm9aNVg4Ukx1ZTgwODRQWmtnSnJIei1QTkJGTXdsdHYwWVNYNUhxR0I1cU1EeW5TZkdkSDliUDhvZUt1Vi12MHQ0ZUwyTmJ2bnVGazNvZVhBdlhF?oc=5",
    "o": "Laodong.vn",
    "ts": 1798121842.0,
-   "m": [
-    "Innovation"
-   ],
+   "m": [],
+   "s": [
+    "Industrie"
+   ]
+  },
+  {
+   "t": "La Türkiye et l’Ouzbékistan fixent un objectif commercial de 10 milliards de dollars - TRT Français",
+   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Pb25Kam84QVRUSm1BaDBJRDRfUmZHV2VOdXJhcENXOHBrbDFiWnFmQTlmRjZQQk1GeloxR0pvZGt3S3gtazlkUlVJWWFXLXlWVDFmN1o1MmdkRGZo?oc=5",
+   "o": "TRT Français",
+   "ts": 1798121644.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
+   "t": "Défense : la méthode marocaine que d’autres filières veulent copier - Industrie du Maroc",
+   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORnNSWkZEUmJLVlZub3hjNjk4eU5IY21IclJUeGZBSDUxNzRDYkJEY0xha2dIbVZsTm9UMktVbFljcmM0N0RGdXo1ckVlbjJXajZwcUZ0MEVURjd1eV9xR3FNSmdFcjRIaVM0QVJxQ0w0c0YtQlZwNUtYZGUwWU54aU0yY2F0S1JxdGM3czVFRGg?oc=5",
+   "o": "Industrie du Maroc",
+   "ts": 1798121270.0,
+   "m": [],
    "s": [
     "Industrie"
    ]
@@ -1531,6 +3198,16 @@
    "s": []
   },
   {
+   "t": "La BCE doit marquer une pause dans ses hausses de taux - Stournaras - Boursier.com",
+   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPSWNsU3lFME5kUEhJZ1RINzREWEcta2NTelIwTlkwZ0ZpTVlxX0ZTOFM1Z0tfcU1ha1Y0Q2wwSld2b2VrdGNRd1UxekJiWXdDeFBOc1lSRGpLUzUwUy15OEtJd1dua3hBX2dnVHRwa1ROb3VRNEJicENET3czQnczWmZJY3dnMHJ2VjJWQ0VSNzlteEJDQzZXSk4wQ3B6UUJaNWotZEFabkpoc1dmczd4ZFRQOGlZM2dseUhOTWF3?oc=5",
+   "o": "Boursier.com",
+   "ts": 1798115740.0,
+   "m": [],
+   "s": [
+    "Énergie"
+   ]
+  },
+  {
    "t": "Taxis autonomes à Londres : Après avoir fait appel à Wayve et Pony.ai, Uber veut aussi intégrer les véhicules de WeRide à sa plateforme - L'Usine Digitale",
    "u": "https://news.google.com/rss/articles/CBMi2AJBVV95cUxONzQ1N1dJNGRJLUVzZnFqdkhGVWRLU1VOaWpfNW1XbnUzMEpVakxBNU1lTGxUNEstbEVGV1RQaUNITTI1Q2plNlVWMlZ3bmpFS1A4YWlJcWFXUlNsdnVHOGtLNTBzNEIyaEZFR3lwUlVqV2VvZTZXOU5iN0hhTU9fYWkzT1R6cEtXak1jc1VUaHc5UGh0ZTNsLXlCeHNNVFpqV0w3bm44SHFlSmkyNERxQUVLNy1CYzd2NEptU3pudG9VaS1zRmpCSDh3SV9PMkxzYmRPQlVQamZOUVRDOFdnNTh0RnhOMHNvUlctbHdkdnRYWThORlY5VnRwWG5Xb0FIT1VGX0pDTjlYZXIzbTBnaC1iVW9wbG9mRmVWNEJWRlhxVEY2YmZESTk4ZlBvOVUwZEFkUEVwX3hwY200TmRVSGtlbXBDd2xIWDcydWltbV9HalBNdmZxeg?oc=5",
    "o": "L'Usine Digitale",
@@ -1568,6 +3245,16 @@
    "m": [],
    "s": [
     "Automobile"
+   ]
+  },
+  {
+   "t": "À Noël, rappelons-nous pourquoi l’humain n’est pas réductible à une machine - La Croix",
+   "u": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNUndOS085dE9VNWNYLWRkVzBoTGJINkxtcUZ3Vml1R3ZTakZYY1JrZl9xUElFMHZUUVNfeF9wQWRhZDJkU0JQMHlfUXRaVmh1czdSckNlTEZ1Y0trR1hpUEdzZTBOTG1MdXE5NXlsUWc5YU9WenBXdlotZmVfb05Gb3o2RTdrVHNxeHoybW55OUtJbGVzMnJzQ0Zvc2dndnB0ZFgyZFFMR0dZUzRqMUlpR2I0bw?oc=5",
+   "o": "La Croix",
+   "ts": 1798114365.0,
+   "m": [],
+   "s": [
+    "Énergie"
    ]
   },
   {
@@ -1614,6 +3301,16 @@
    ]
   },
   {
+   "t": "Oriental : 1,12 milliard de DH pour renforcer les infrastructures - Lebrief",
+   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZ1JRdzcwTjFZMXFsVEpUTkhKdEZ6cWI2anprakdVM2E3aVpCVi12SGhRRGFYV3J6OVAxekM5cnU1UklJMi1fMDlFVHNibEx5cnVrRnpyZEFQenVpd1dWVnJQdzBEWTdkUllGVzRFV1oyZGFqN0o3QmVkMGVMbW9pdQ?oc=5",
+   "o": "Lebrief",
+   "ts": 1798113300.0,
+   "m": [],
+   "s": [
+    "Automobile"
+   ]
+  },
+  {
    "t": "Connecter les technologies, les données et les ressources pour développer des soins de santé intelligents dans la région du delta du Mékong. - Vietnam.vn",
    "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQWE1MWm1UQVdoUGxvVk9BalA3M0hSUFVYcno2cnhfMVhSdllqem1BcTd0QTUzVzJhc1JzVEQ2aHh0ZmdjOTMyT0JwRTdtNHJ5R3h4dVZuZG03NG91OE1OYTk5QVFjb1B5bU9BT2ZqUVV0ZFA4VE9SVkVPeTZGMEc4RmlDM2E3bzlUTE94SUVCUWY5RTF0Tk5VNUlxZ1FPSWFpel9fVA?oc=5",
    "o": "Vietnam.vn",
@@ -1643,6 +3340,16 @@
    "m": [],
    "s": [
     "Industrie"
+   ]
+  },
+  {
+   "t": "EM Énergie lance une grande campagne de recrutement de 40 électriciens dans 3 villes - Dreamjob.ma",
+   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPZnQ2ZEc1Si02Y2NxUjNPY1NFaWVVRU1zallJUDVOdDVYN0NGUERHdVQ3ZGQ0enBBZmdfWUlIZXotc3oyZko5UlZMWl9UVS0zSTBtbWV3VGpyZERwOEMxZ2Jpa29UNGFPMmxBMFdsS19wSHhQVUg2RDNzVFo1OUo1bVNuVGk3aS1ZR0V1NGtsd1Rzc2RxX2FDRjNVblNzMkdpamtsemppdlN4QlU2aG8wRi10UEpoZjA?oc=5",
+   "o": "Dreamjob.ma",
+   "ts": 1798112201.0,
+   "m": [],
+   "s": [
+    "Énergie"
    ]
   },
   {
@@ -2357,1728 +4064,6 @@
    "s": [
     "Santé & pharma"
    ]
-  },
-  {
-   "t": "Garder du liquide chez soi ? « L’IA rend les piratages d’envergure beaucoup plus accessibles » - Le Point",
-   "u": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOcFlfSmFRTG5lVWk5R1IyMTkwMWhZOXIweFFvR2JwV1NXVm96T1lwTFFXbEhSeGZrQ3Jia2pmNkZyeEhETnVkR0M0TXRfd3ltbjhLRVZyeTkwNXU2dkZNSkxNYU1aMUZNa1NzRzhaVG5fVTFWRDlGaG9hU09LamdGM0lKcFJrMGJSS3FfUWFCVnVCcGZsOThnSFpndnp2VHkxMkpwdGFQY2hBX2hBQ0ZPd0xOampUbFBkejJWd1hwVDh5OXh3OFpYUWtTWGtCYnRSTUFrYTdHaGIyemN6a1BJ?oc=5",
-   "o": "Le Point",
-   "ts": 1798098076.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Travel tech : les levées de fonds ralentissent en 2026, tandis que les acquisitions se multiplient - infostourisme.com",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQSC1HV0xzMjB6U255WENmQXRYMUh0Tk5aV2Z2Sy01ZEJqRjBQNzMxVkx5cjlPSU5RWXB2NmY3dU5Eb3JuZFl3NndWVk9Jb2d2WjY2QUJXLUltWDktbERnUTB2djhzR3lfR2xINkxzRGJZU2pnMkFqMXhWei12dnpaNHdEUXg5MDJPODhCZ2UxTmRkWW1HVUxsTjFSVlQyX2pReVYtRUFMSHhjYkhiZ3c?oc=5",
-   "o": "infostourisme.com",
-   "ts": 1798097640.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Mise en œuvre efficace du modèle après restructuration, avancées majeures en matière de transformation numérique et de transformation des données. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbXJ0a0lHS0FiYkRncTBEcElsVDk4LXdFamhOQjFCT0RyemtRdnMzTGxuOXU2bnFndHoySjRvYUZZbXRSZ2FLSlprMFUtNFZQazJJVlBzTUlWYXlDcE5vQlpVUHhDajdhX0NtX3lQS3N4NWp5enZkRXZuNjRuLU9BbDc4VW9wM2RGUHd5RVNORHRveFFrUFNIbU5wUXlVYkVPZF9KUEhNZENlVG50QnlB?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798097465.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "EA Sports FC 27 TOTW 15 avec Dimarco, Gakpo et Earps - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVk9CZjhOZGlfbm5laE9tTk1ya0trbi1TQUtJOGM5TlJfX1FNcEhHa1J1VXlGWTlnVG5MX0l2aUd3MXVnUEQwS2lBVmQ1NVNzRTkzb2lTMFlpWk5heUFJZGw2UERrNmplVjhSQ01XRzFzd2prLUFhU0lhYmp5SjMxMnJlbG1OQk9GbkEyS2xBbjNaLVc1OEZGNjZlUTZwV0Q3ekdmVW9OUkhUUXd3R3FfOFNQU29XV0YwVThLeDBGRQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798096951.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Le ministère de l'Industrie et du Commerce honore les personnes et les groupes ayant réalisé des initiatives exceptionnelles. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOZTM3QzgwZFo0bXFKYkFJZHBEcGJNdnd5ZGJYTDR4YnZSRXZHYi1Yai00RmRtTFhZRDVOLVlVZzU1cmVWUWJQd19YeEQyZTBpVkZBbnpCSmZ3WjlqRFpiN3prNEZ0a1R3MmFBS1RSODJQMG9abmtSbE91SG12YnN6bWRzQk93eVlxTng4eTcyN19GTlpzblc4?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798096882.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Endesa : nouvelle cyberattaque et données compromises - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOXczUjVid1NYZXFGSzQ2OVBKTWlWVU9SOV9BajRvWDR2M2lYcTY5SzBvekF3S3F6WkNTRlpDZnRBRnpWamZKVWdwU1c4QWpOZWRNNmRRWVE2WGdsc0R4ZTdGVHhlUTlMUG5UX2lKWWpFdTlkY3J3M0xuRHJHdFFCaHlZYjcyeFVmcmNNYzFmWHlxeER2ZFh6WWROU0dONExfbktXV2pGd0RLQ2pZN041MUdmNnRwWC0wTktZc3JIYw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798096739.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Sanofi peut-il redevenir un géant mondial de la pharmacie ? - L'Essentiel de l'Éco",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaVhpNGs0R1ZzV1FMOEJoTklCWmlRQ3RSMDF5eXdfbWxpUFpBOF91cWEzbHJIcjQ3R2RBQllWaG1FbHVKeEFDZGJ2cEkwSGJvejAxRTQxN0tSWFV4bzlxemdvZ09TZ1ZrQmZGM18wdlZocXNUd3lKYTVsV1p2MmtyaDZmSktIdzN2M19YZ2hvcUpGdkJ3Nkhj?oc=5",
-   "o": "L'Essentiel de l'Éco",
-   "ts": 1798095900.0,
-   "m": [],
-   "s": [
-    "Santé & pharma"
-   ]
-  },
-  {
-   "t": "La Banque centrale européenne conseille de toujours avoir de l'argent liquide chez soi : découvrez la somme à garder - Journal de l'Economie",
-   "u": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQR0RnQm1DYnJlcHVnWGhRZ3pVaUFFOGxjOFFrN3hvVXhvYXo3R1hNR1h6ZlBaVnI4ZjB3STA1VlJhR1RlYXRxQTRWYXNZSEFaSTA5WEFSenp0MkZjTzdRS3VMbnJIcjF6VUI1WFZyUHk5NHR4bVdvbXc2b3hERV8yZlpGUFFDeFBKTkZfRU9VckR4amVLTVAybnRxakQ5VFZpQWFpTWhyTV9SYVYwWFNfTWpBMFVxVUlBTjFHb2pZWkRjbDVneEZFZEFaZG9pb3dKUE16WmdBZ19ZZlFNNVh0QXVB?oc=5",
-   "o": "Journal de l'Economie",
-   "ts": 1798095645.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Face aux mutations accélérées de l’industrie automobile, les écoles d’ingénieurs s’adaptent - L'Usine Nouvelle",
-   "u": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNWmsySnFRZ2hSa2hWNnRsaXFaaTBhd0JjWWpxbm1kVEdMWENpellPa1VXeHJ5Rjl1NW54V21PT0FraVlvUEdFVGNiaU9VLVVlMVBycDQwc1NTaFBYd3J0b2pYN1NYaXlrYTFzTmp3cEhaR3ZkTXNtbGRUdkhhNXhLQXRVS1dLYU9vUS1kSXlvRVR6OS1WcHhXSFZ2SjZpc1EzdnIyWThLOHZnWDhOS05fajcwZUdPeXp2OFdEZ1k1X2xJX1NMRl9XcS1ja25xYnNrbW5sN1dwak5RSzFIeDJiMmd4WUlZTllkZ1E?oc=5",
-   "o": "L'Usine Nouvelle",
-   "ts": 1798095600.0,
-   "m": [],
-   "s": [
-    "Automobile",
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Sony mise sur l’IA pour ses futures manettes PlayStation - Économie Matin",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPODNCX1c0RklhM2lHTzdDTDJtUzM4VF9LV2d2STJYZF95VmFoMlVxYndjdm9ueHZ0eDhTQWtUV2NHQ0FBd1NtNkg3WlBZUmNEdFZYVGtjMk02cTBNSkhXRnZfZFdsc2J6bVhHdFRtSGNoUkJkdElJRE9VR0d1aDBEQlZka05tMTFPOElXaG9B?oc=5",
-   "o": "Économie Matin",
-   "ts": 1798095600.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Quand les adeptes de l’IA poussent un développeur de jeux vidéo à bout - RTBF",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc3Z2cGxxUzFtSXBhZWJIcF9NQ0RCTnVScUE1VnNYYW94SzFKN3BKcjZPN0FIaGJ5akI1WEZ6d3BNaUNmb3pyYUxVbHA1c3VTUF9qMVlXcUx1X3F5VWZ1cTcwMHB6azFFSE5TY2pVZDRfN19jZXYyRUxxT2JHLWV6aFQ3cGZ0QThwNVdHRUhqcmpBX2hyc1kwV3p5TllwVEtQaEZmcjZVUlEzZms?oc=5",
-   "o": "RTBF",
-   "ts": 1798095600.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Huawei nova 17 View avec écran large, trois caméras arrière et 512 Go de stockage avant sa présentation en janvier - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQNTZ1QmlRdDdDMUwwX0ZfT09jOS05Z1Z5eUxWVjJSX1FydEpnUngxTERudXhvNXpsVnU1MGZZZE1RQlVMZENHMm9qOGx5alNqcGVJTkI2ZzlUemxZMEpsbVUzOTdwblhqNHd4bW5qZFNUdVp0enc2SFRoeENlVFA5VDA5NDVSMmx6VjViMmZldEFWRTEzeHZFNmt2cXF5eUVZRmM0UG8zWkNkS19lTzh5UFN6UGVSSmpudzhwRFJmUQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798095489.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "IA, centres de données, énergie : lever les obstacles à une croissance industrielle à deux chiffres. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPbVk2TjlYWndIQUxmTGVYS2R2c24xY3g5U1dvYTlyM2x2SzMyUXgzNjR3Z2xScW45RTVMNVZHa2FTVW00dEFoeFp1Y0ZlWnZ6dEhmaFVkQzJyX0MyUlN2Q1ZDR3VGdUVFOGU0bE4xTTNROG5PWFZ6VEppT2V3ZEJFazVkRWdWOGdRNjZjalQ0R0JDS2JlVTNjVWFtbHZpSU9TMHRpWTQ2ZmtsblJP?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798095407.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Provoquer des changements substantiels dans la qualité de l'éducation à tous les niveaux d'ici 2027. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQUkxWbHdwc04ybGVNZWR1enF2NU9Cc096T3VYRGhpRmlyUEsyejJfSzVWVFJ1SmZsWXFockFQWWtkYnlNdGQ1MEZacE9pbUF0NTJORTMyeWVHNW9GUC00QVVvdFZwTDFMelJ0MG9Eb1k2Z3gwWXhrUFFacnZYS25QRFZ4MjB1WGtBczh2M0xNalhxNmpNUDkxOE1hWHNoS1pwQVBHb3VsbkFYZw?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798094674.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Malwares Android : hausse des fraudes et menaces IA - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVVkdW82UHI3cGdfRkV6cUVQdWl4V3dkLUlyN000WkVKM1paV3QxZ2t5TzdkbUZjMVdqdExKR1Y2MEZaXzlhNHdiTzBXcV94N1F4cnJQYWZhWGYxRE8yeWw5WldPVm55UEVocm8xSE5KQmNPbWlXM28wZjZDaTV0NFhIUU93RENBTjhuRFdlYnNFTXpJQ2cxY0hOU3JuNjNPWEkyM1ljN2NoY3gxdlc4a3ZfLUNVeDI1cDE2T1o5RQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798094074.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Argent liquide : des banques à court de billets dans les prochains jours ? - putsch.media",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0JiQVhkc3F5TWg4cFYwUDd0ZlBseVZZZFNGbVk4MWl2ckZ5dmxXMkRsdXEtTTUxbG9VN085bU50eFoyOTY4ZWQ5ZTh0STE4dHZCODNFNDJJRXRzTzNiZUhNTWFRaVg3dmZEX1daOUREblkwSU9IUHYyWGJ4bHllVXVJTWNUOEE2VnNibE1PeGlnRmRCT1kxQ2xlNA?oc=5",
-   "o": "putsch.media",
-   "ts": 1798093979.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Voitures hybrides rechargeables : 112 % de problèmes de plus que les voitures essence - Économie Matin",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNOWRMNWJ4b1paOEFHZkRrSUhEVVAzX0dzVzFkVE5LRkxTSm5BbjQ5aGYwX2pIR2ZYYmFFbWZFT1RlWi04THQtRl9oYWNJWWxibUs3Wml6NjBUeEUzekJEaXJRUENWbTZURHNNVlIweXpuRnNzTWtZR29VN0ZjejlTOEMwTkZhMVhNZWpTeERrVEE5aFIx?oc=5",
-   "o": "Économie Matin",
-   "ts": 1798093800.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Honda Civic Type R HRC : la version de série arrive en 2027 - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRFVlQ1Y4RWN2WTJkVGU4UndFY1JDZlZkQVQ0RkJxYi1zMnhNT015YzNVdUNXZjg3RUJzakVpVmZ3ZW1EWVlySThXSW9qU09obWZiRXlrRmRzYXdIRUk1VFo0SmJzaFFpenNBUENsb2V1YzFtMDkxVmZKSW8tY2YyeDhnVEVJQ2hxWVhZYlNsSmI1TEdFZTBiM0xpZ3p0UlJJcVVpNk1tWWZTRGFzRUJTNzRhWTRIcm45WkQ5ZURn?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798092942.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "OpenAI relance EIM-1 en interne avec des contrôles renforcés - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVWV6cHUxdVVRbUZIVmkyOG10enhfSU9FRTNDWm1seENBU2JaRVRNQl9ZTzFRcTd1R21fNTg3MEN2LVpHOHFXbWVhaWROLU1LQU1pM05hZGV3TVpwcGRfdi1XZWhCZURXUHN1aFBPOWRGODJXZGpfRWtaWnlJS0l1Ny1Nc0ttRTVoazVRaHhFRWJwODl1OTZ5TWtJYmpROGRNX1U4cXlUMTJKUFA3YXZ2MlN6UmRIbEFRdWllZTRWZw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798092893.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Le programme pilote du modèle d'école socialiste devrait débuter lors de l'année scolaire 2027-2028. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbkdsbXJ2bjFnM3FZVDh3SWdwT1hjVk1WR1JEUzlnNGcwa3NZV3RyQkQxX2VscWJfbHFnYzg2aG90NzYxblNLTWI1TDhuQ040TkFsUnhqeWVIVkZnMmdQVDBzTmQ2b3pZYVpVMVhIbkkxSVRDaDdXbnprdXF5WUFHWmsxM2dIb0x3RXpyVGl5bEVmRmtHWHZmOU1mbEdyYTRx?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798092688.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Jusqu'à 110 000 euros par an : voici trois métiers très recherchés, le premier demande peu d'études - JDN",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNcGRVWkdfeTVrd3pjNzF1b2l2UHo2RnZ1ZmpOSV9WdEhDSDZJdHdScUswWHJWWGJjbU5UUTZUbmVfSENZR25GY2RRWU5NeGxQblRxelRwaXlvY185TzktbkZnRG9ZaVFGbFZLWWNybzBhVWpMSGVTaVhHM0JmaFBBQzBZS3J4TXRJeHJqc1lHTFJyU093TUtIUkR6SQ?oc=5",
-   "o": "JDN",
-   "ts": 1798092302.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Emmanuel Macron à Nice : inauguration de Bharat Innovates et rencontres bilatérales - https://horticulture-abadie-pyrenees.com/",
-   "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE15cC00X1pfU3poSjJ0QmY2ejZ2S0NMMkgzUUNLZ19ENm44bDdGS3dGcHdzbDlhZFhobXB5czQ4ektvd0hvaDkwbmZ0NGNBeFFES2dBRjRWbHpQRDk0dWZFTzIyWGtrNHVONmhKbWZ6dDE?oc=5",
-   "o": "https://horticulture-abadie-pyrenees.com/",
-   "ts": 1798092093.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "L’innovation technologique doit toujours être liée au respect des valeurs fondamentales du journalisme. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOUlNCUldneGNvYThQS0RZdkgzd1RYQXhMNXV0cjlPSVY0ZllNaVhUN0ljUjhqTEdvS29Ic2VsczJMWDRCYl9kMFMtb3gxMUxvTGhsNnROQjRBNE1LUUI4dHpueXlucE4yVE9mTnMyd1FTTnluZ21WZUV1M281Tm04eTFTeU5ZaEFCdVdLeTM1OWkzd1RLV0FjbWQ0RTBlR19rc3ZoYWtBV1o?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798092039.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Quand l'intelligence artificielle s'invite dans les pratiques d'encadrement - FashionNetwork France",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPREstZW9zdE9yMlBFREpSYWhYa3Y0MW1iMGNBZTV5Y0JrdTB0RC12VnpuQnQyeE9TVGhQWVV1MV9NZDBzMnRuV3RLRTZXS2hPbWlPOUxhS0FjYWFla3VfeUotZV9Tb3BwYTdaTWdPalRSa2thendqZW5pS1VlY25QM2lWVW9LN1JpY0gzdmIxQmotWVk5b0U5QmJHX19lc1h5S1VZeEVKNUdneDJpV2M3SUNKYmVzaXdiQ0NmVFBHd1k?oc=5",
-   "o": "FashionNetwork France",
-   "ts": 1798092000.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": [
-    "Retail & e-commerce"
-   ]
-  },
-  {
-   "t": "Après Cdiscount et Fnac Darty, qui sera la prochaine cible ? Pourquoi les cyberattaques se multiplient et deviennent le cauchemar des entreprises - Challenges",
-   "u": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOb1pxcXZRb2s4bHZieHQ5bXR3SU00bE16VUlJOTE4LWJ3M201UGlQSGFYbERLSTlXRzg0RTRWS3NEb3pRVTVkdVRSeFpwYkNPU2tHMTFHOXNRZDJIWllLMWVVR2x6a1VfaXRTOXkzU2xlcEJMRTdiZnFkSEw2Y3FqamNWYWhKd2FrM1BkbmhXY0NNM19BMzNJOWU2X3o0bGxDVDJ0aHFmcVpLUWJ1clhHMi12YzNlbkNHTlZQR2kxNk9BRkFndGFpb3VhNGZXWXF4MzFPbWMxWVJHVVpack1DM245andaeGY5TDVidDhSckZ0VktRN1hCbkp2aWVwSkUxeVRBOU5INTM5cXYtcmR3R05oZl8?oc=5",
-   "o": "Challenges",
-   "ts": 1798092000.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Claude Opus 5.6 : widgets IA pour iPhone et Android - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNbGtwQWFNalg1UlJWU1pjVWRXaTd2VGxyTFJXVUtyYkl5c0JyNU5rcnI0NVI5Vk1lOFRmWW5odHVZUWZBb2Z2UzJ4RDkzMl9uS1NYcXFScThOenVIMXRuS3ZmMDhKZlNZZThTSGl6ck1TYWgwVV9yTVpDem1ZXzczQVh1NUxrSHJxT2dfNVFwMzMwdGpxRjBmaUFKWTRybHp3T3ozTUtINFczOVdPbUtRaDZ4WThQakNFUlhiNWdB?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798090894.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Deux géants japonais de l'automobile, rivaux historiques, envisagent une coopération: Nissan et Toyota discuteraient d'un partenariat autour des moteurs hybrides - BFM",
-   "u": "https://news.google.com/rss/articles/CBMixAJBVV95cUxQeUktT0dTQWNsMXZ4bXk1Ukl4Mzg0V3Z4WWxOZ3JtWW5IVk9UODdfdkxvTnFnMEUxcUI1cUthTTZabURLcC1NMjQ2WVNJUVVSd0JPZDJmOTRKNmswRzJsTEdtdFhBbmM0WlZfNG1ZVndjMW8yOFRwSHNHWUZDUVBaaktQam1HbkNZNjdFMkFJbnRrVU03aDZ0dGhKdFlUN2FOYVZkT0NPbTJzalFWeDR4eEoyTGh4ZjdtNVprV2lzM2Z2STg3eEZWcDllelhtSld3WEZvUW1USkxzSGhueTRZcE5id1dwN2t4OTVqZWVKelQ3QUZ1LXpNemJuOWVkS09fYWRRUldEWTZLMUJWQnBSbzlOOEVXeVdTVVh5ZnBuY252a1NVcnlmSjh2QUpuY1FNVGZ4NFFFTzJ2bERURTUxRVkwRUI?oc=5",
-   "o": "BFM",
-   "ts": 1798090848.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Quoi surveiller au G20 qui se tient au domaine de Trump - Radio-Canada",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBBYW9YREJySG1BWmoxZXNsbjJpNjRMbUFWSkRvbFRuOHprZ2RsbTBjT2huUjZYRHJOS0lQM01OQ2xDRkRsZnQ5bTc3OFdDWWhVWjNpdjE4UXRuZHN4cE9nei0tUFNWbWZzdGhSdUpTclpQVkE5N3JXSEJZOA?oc=5",
-   "o": "Radio-Canada",
-   "ts": 1798090156.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "DÉCRYPTAGE. La voix va-t-elle remplacer le clavier d'ordinateur ? L'arrivée de Skydive, une nouvelle option de ChatGPT, pose la question - ladepeche.fr",
-   "u": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQVlk3bDVEbW9wQTRkWk9DYWstSHhTLWNVWTZUWHYydVUyc05HZ2VJYUh4UkltTkJtUTNPMU5aUzN0dlpnLWlGM091QXBjX19jNXZYWnJMZ3Ztdms2YXBlWm5Fd0s1elg4SElPSHVkWFZIVldVLWZnb1JZMEVsRVFFRDAwaEpycUtZUGVTVmMtTElSZHlOVzMxaHQwbFFyb2ZSdEhTMFd1SzRLRGdVVnBhbm1zXzB3WVZJT2lYX3R4cEhhV0JwVUVfeVVPdVZZb204OHFkdGk2ZU5OVl9SY3VvRlZQdXYxMWNDUHNVQnEtYU9MTDkxdnRSTWRPZkdFV3U5Zi1WVzUta1dBQQ?oc=5",
-   "o": "ladepeche.fr",
-   "ts": 1798089960.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Steam Replay 2026 : les nouveautés ne représentent que 10 % du temps de jeu, les anciens jeux dominent - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQRjNCZTBOaHI4a2Z5ZEp2Y3NFNmFHVG92THFjbjJpazNmbVI5aW5LMXl0bEM5RklXQWt0R1E3cUpQX3NjY0d2dmF2WXRNMDFnaG1jNFJLdmpXbm56ZVBUVmZtRHh4dnVST3Exa0QtZjM5dlBxa3A2Uk9xXzZsWE81NXMyVzNaNjFCTzJXWXU5enNkbkxkaWlFc0FqOW8zMkhhbHJtS2pDZnNqb2JZN2MtUG8zRmQzeFNMSG1UYXk2Yw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798089729.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Siri sur iPhone et iPad, comment utiliser Siri - Meteora Web",
-   "u": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOV2QwZmZCbEVJOXNVMkhNaGxWSUFQS2lhb2NoLWF6WHQyRWx5Z25nRVJTTUlzUmVJX2ViYnFOZmpiLUlPSEZrQzNHZkhBOHBQQXVyLXg0MGpva2NaVUpCdjBRMF9vOUhxc1I2VGNZREJjb0FoOE15SEFiNHd2enFhRUZ5M0w3eXNfV1daQW1UemJwTU1LQUNybkkxaUhBbEFuRERuak5xX3RiQnJDSHhLanJqMy1ic2ZlZEMtcEpNZHpBeGhRNDdXRmhjUW5SVzdjaFE?oc=5",
-   "o": "Meteora Web",
-   "ts": 1798089713.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "Avengers: Doomsday : un coût estimé à un niveau record - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWEc5M3hUSnZWNEs2Mkl5Y2VhZEVFSi1OVXY0YUdQYnVCN0NGQUJVcDZqeERULTFOWU5jLXo1YmpSWjFKOVR0OU9YVkpZYk9Jdm0tRy1wVVhMUDl2bmVrMjJSLTJTRmpITmN5dTVpMmNkS2pucXlqNGhqdEdObG1nRk5sM3ZhREI5TkFNVGhxYXRQemVnVUQ3WVlOOG9Wb2JBUlVWQ1lfSjlpelhfSl9XWG5MY2hSTW9aRFl0V2MyYno5VVU?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798089678.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Grande distribution : le géant suisse Migros change de dirigeants pour accélérer sa transformation - LSA conso",
-   "u": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOSlhfQ1pQbGVkZi1uXzVaY2NZS2VQX1VrZWtJSEZvLTVMVVZiOHZ6Um42cTl5a3dBUjdFTkpZLV9jb1UxYmF3d0l0ZDVMbHk3T3VjWlBpaDdobVZrc1NqYUpoREhzdDlQYjJYdm5tQ002Wk9oVTA3YjJNWEZNNnBRWVJYa0xURXpBQmpZcjM0ZTJoVUdVVDhmZWplbFpEdk85d2ttS3lsYWM2RU8tX3l2VTVsZ0d6UlJXdFhQQkRkVmNCQnhRNXl2S0J6a3RWUlZlOE5BbzBjWmNXTmhROXh4MzhMQUV6THNnclNqZHM1NUduUk1WYTUtX2ozVl83WW9Tc1BsNkM0STNvd0hF?oc=5",
-   "o": "LSA conso",
-   "ts": 1798088401.0,
-   "m": [],
-   "s": [
-    "Retail & e-commerce"
-   ]
-  },
-  {
-   "t": "Le Récap de l'année : Les cinq vérités stratégiques du patron de Hyundai - Auto Infos",
-   "u": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeE5FUHFzVjhmY2RxNWFwV0ZJbFRweHNPSEF3eGdfMDYwUWJXWDM5ak82QWt2dWFYVktZZzYzWFlUb0RrQmprbV92dzBYa0RHV284N1BHdDhxdHdzVENpU0hmT2k1aWFESHlHcDBCZ0UzUXZhVkxTTThETHpnTmlvVGYxcUFVVEdsOG82NUdfaVdqNzlfYVFVNDVTVkZXZVktOWJBS1JUSEJCVTlORk81OA?oc=5",
-   "o": "Auto Infos",
-   "ts": 1798088400.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Été 2027 : 25 liaisons aériennes directes prévues - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaFBkb0hBNk96M1ZZbFA1cy10NXhENE5USE1LeW8zWlRsRzVQRTcza0dqWGd6SS13YVA4aXlTazFnalJKb2oxVHBEdFZtaEFqVTFma3REdzhvUHZ1RDlNd1FUN0IwZ3N4UVQtalNaeERaZXZET3ZvVlFIZFhIOFRXdDZxaHN6S1MwMzA3dGVQNU0xSFc2cnZfbEQ2MXdVbVJyX3RSNFpFRmcyRjRJQk41MW5BYTF2LWtFS1E?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798088257.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "BMW M7 E38 : le prototype secret doté du V8 de la M5 BMW - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaUlfdGFoSXpyVnFJSzJYUExTc2xQLXpvSEtjT2p6TFhHcWQxMElXekkwaTQ3ZzlXVW1lRlpveG1RQzRoYkFKSVFwNlp6X2NoZGlCQi03SjZFYW1NZnpFblZGd0JpUnNGMGNvR24yQ3g5MG54Vm1WZEYwYURTazd5V0ktR2Nrblg0RnB6bWxicHRyMExDdGFoV25fZjZtZi1EbE1lcWRUOU0zc1VYalpIb1VVODlWaE1mLWZKeEY3OA?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798088147.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Perturbations des services bancaires numériques et risques d'attaques par l'IA. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPWnJFYmZpYTctbFZoRlE2SER0Q0pBZk93ZThwZkw0NzVyekVWd2JhZDF6RkE3U21SY3VESUlWbE9IZy1MeHR2bEZNTW9xMXFQWGpEVHFDeW1idVVmVkZDNThOMmMycks1NkNQdkFYTVM0WTl1b2laak91RE9SWEZMd1hmOG0?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798087521.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "[Le chiffre du jour] Grande distribution : les dépenses des Français dans les magasins de proximité ont bondi de 28 % en quatre ans à près de 9 milliards d’euros - LSA conso",
-   "u": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxOTUR1dE5ZSkQ4RHRoMERKM2xWZ0QzR3FQZW5nNm5zdldGekxncDNWY25VaE1iNkdNbllZMU1RRF9MbkpkWXFFSTFfdExBNDlsYnZzSURiX2s1VGtDYW92Y0pkVkNCWlF3M3JReG5JTTdQbVNhZ1JBdFpYNGRVQ3BYWFc3N1hoSFBNaUtMN2JIYWlPS3A5dmJjYlNkZW1VUE9jallEWlF5OXhUdHZsanRNUlU2V1NLT051X25uWGRJdHBaWWVnN1hkU2RiaUR6Ym9SZlc0UnQyTEo1TjdDWEhmdkxHQ283ZnU0OUtQSWZOWTFZdmk2TUFzTGVCMUctZWRkWnFzUnFWUFJXUEx0UWV2RmllNzcyamZsaDFOVnF3eDFpRTFRaUdhV1ctbFVCblVkaWxQRUZ5QmR5UGNwbTNqWTFZdk1TcVdIcXBoZkhLVnJvNzZpODRKbnhR?oc=5",
-   "o": "LSA conso",
-   "ts": 1798087440.0,
-   "m": [],
-   "s": [
-    "Retail & e-commerce"
-   ]
-  },
-  {
-   "t": "Suède : un agent de football inculpé pour blanchiment - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPTFhJekRiV0EtZFJHZWpTakdwWGR0LW9GbGNmZ1R4SG5COG1WcmZGNGh5S1REOUFRZG9RV3BfOC15cVRhcWdQZG56SUtROXl5Z19YR1lZd3NSSzRUOENlM0ItLWRHeEs0TFh4NXA3UE9oaklZZi00Yzlzakd5SHpjUldzR3c1bXp2dzhINUNURVVteUJiamNZZ1RVMUZoQi1ndW12Tk05WHRzNnM5d2tQQnlucTRITmc?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798086975.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "L'IA accroît la menace de cyberattaques contre le secteur bancaire - IDNFinancials",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPemJOLTJocTFSN3pqMGd3SnNrVWJjTF9OOWdGWWs0bVVoNk1scDJwYkNsR2JYUEVSQnZQLUR3UWRGdmxKMm50bnRIQk1wal9LcW9PX2lmWXUxVWJ1YzFhczU0eFF4SVNkOXpfdXU1QlRwWXFGNTZVdXVUeHlSMzJwYTUxeS15VGdSZlc5a1lFSEF0ejVCUFM0emJLOTlfdG1QLWtrTXF6cWZEUHNxeVJZYTZsbi0?oc=5",
-   "o": "IDNFinancials",
-   "ts": 1798086600.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Relier les nouvelles orientations de la recherche technologique - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMid0FVX3lxTFByaFBjOS1HYkhGVnM3cjYza1E0VDZfa1VMclJucHhaQ0IxTkJXZ1VqQU9JZzJvS29pMzhmVU81b3BGbHRmWFFNbURScjNZRDE5Ymc5THA5dEZRX3dReFB5bFZpZWpsYmVIQzZnbmF2d1VxTzJNYk5R?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798085170.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Hanoï associe l'IA, les données et l'énergie pour stimuler la croissance industrielle. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZ1RxbFVMaVA5bHJJUHQ1R2NxOHN0OGRtU0RXOW9DbFpnS3hRR0RsOXJpazQ5aWtWal9jTEdYbHBmOVZLUlhqV214a3ZFbDh6M1c2a0NGWERrRGE2dGNMaDJJTDg0WkExWG44QlJ4ZV92RUhxUkdrMDhCblRCUVJGR2xfT1JDUk9nWW5TXy0wa0gwV1J6d1JvTw?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798082745.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "SK Hynix investira 10 milliards de dollars dans un fonds dédié à l'IA et aux semi-conducteurs l'année prochaine - 재경일보",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE55V0tmcDdOeWMtTU5DWnZSX2ZwZExPamlIQzJDWWpsTHY2VGJKbnRqSkZyS1VNMDd0WThXXzZwQk9LQllJWm5JN1lRakdXOFY0dV9qY3ZFRWZMWUZFLWJXWA?oc=5",
-   "o": "재경일보",
-   "ts": 1798082457.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Des opportunités pour devenir une ville intelligente. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9xUjdNZ3VybkZDTXQxXzJacTJzLUFaR2lwQklBMldWejhuRk9uT3MwdWtUYWkxdmZRaF9tLXg4ZkhwME1GYWpLT0E3LXI0bnQxNnNUNWVJcWp1XzhqemZaWV95VGZQd25xWmc?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798082149.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "DKV Mobility ouvre un Tech Hub dédié à la data et à l’IA à Porto - TRM24",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNQzJKdEw4UUo3R3FOcFFOblJNakVvVzdLQXdieGlxSEdZNjhIUy1kUFJlaFk1a2Nxc3pwRjJxU0lsYXZEWmZubktQc21uSXJydHBkMmdLcWw5Ri1XRmVMeURJWVoxZjhldFRveFBrQmNYVDRYdDZYWENJdVFheXNGVmhfZlJIaGtOQlhVTFRB?oc=5",
-   "o": "TRM24",
-   "ts": 1798081730.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "10 évolutions positives et 10 tâches clés pour le secteur de l'éducation. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNWnJJdVBBNTVDaHJLNHpTb3d6V1FXY194LTZwMGpJczdEX2NqVGRoUmJVbG1WZ1ZlR0U3bjFlNDI3eEs4UDc1d2ZBZnRFZXlkLWJXNGgyVk5FMUdXV0hLWkVZeER1aHpONVZmd2JJeXh3ZHlNM281X3YzSTd4TmVCSEF2OWxWMmNPQnN3TXU0U1cxVlBfTmh0Vw?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798081318.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Les ventes d'exosquelettes robotisés de marche en Chine bondissent de 281 % - IDNFinancials",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZXdYQ1RHOC1FUFFMVGxGVkI4VmlnMmw4aFNpUFk5ZkhYdTJnRWZtUjhaV0dyaEZVR2syTWtSSTNFdk53eFVtRkUyRi1oUERFN3o5RXcxajgtZU9YRE93dW95UjlZaHctTVpnZEc2Ull6c0lnVndkVU1fSnd4eThsbmpWUC1xeldQaENDUlRnaW9yR0FtcW1XQnJhNHhqY29xVU1VZl9NNTRFa1hpcU15dU5wTW9WLXFXYWlQbVV3?oc=5",
-   "o": "IDNFinancials",
-   "ts": 1798081200.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "AirPods 5 – des écouteurs dotés de nombreuses fonctionnalités améliorées, mais dont le prix reste inchangé. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNRGFIZW9nLUk0M0F0Zl9DUGNTaDc5YklVWGNGMUZxdF9ld3hJQXc0bk0zYUhYelZWQmpTbHVZdlU0aERzVmRMWUlFUkZNYkdyRDNaZkNjcDA2ZW8xbDFKS25Tb2cyRFVXWk5EdjJIV2g5R3pmcUpzY2FoT3NCb0xSaVYxX2tnQ25Kd01kZDZHZw?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798081098.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Jouets IA pour enfants : enquête sur les risques aux Pays-Bas - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNaTAyYWMxUExzYWJYaThJQndiRjJqV045NVRyd0xNMExVNC1WTGtmYzVFbDJKb3N3bXJpSlNSc3lQdWp1d2Y2RDk4ZFA5ZTh3aXdGanJabVlucHl6eWFmX2ZjVl9iYkNuSjhlay04UWNPY0xUN3k3T0pDcjNzUUs4N3BDdE9jNExYVWN0RlJqVFBIaGtkOHlqRnZIOUd1QmNROVBKOXUtWjRkSmdnWWRpY3JXWDUtVnFqbUFwRm14aw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798080185.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Faire de l'unité nationale un moteur direct du développement. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNVXVfUDNvdWU3d0RBVWxHR1FhWC1rNjRMVm9Fc1VfRm03clctenJIWTAzN19KekhuSFY1NjFraWhYV1p5SnNuN0pMNDdjamhnNGdtQmYwZl80WFlFVkNHa1hUV1FSSGhSOGlGNUtQWHF2a0pFQVcwbk9tdE9jb2pjWGRQNkNkMTNraEE?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798080159.0,
-   "m": [
-    "Direction générale"
-   ],
-   "s": []
-  },
-  {
-   "t": "Timo et Shinhan Vietnam ont temporairement suspendu leurs services en ligne le 23 décembre, mettant en garde contre le risque de cyberattaques basées sur l'IA. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOTmhjb0xsTTdKVHdPYzNjYzcwcERzaTF0ZjAwdm1kdzh2S0ZiME5fSldtZTQ5U2JCQnpuMy04dUhyYzE0c29Tczd0VHdKcFJaQWlzdmx1TzZtTjczdG80S056MkQzS1h1ZW5ualBZY0M4Y2VNZVZwaDA1Z1ZId21FV3BMTm5yQW90WllaM2RnS3JhR0gxc3ZZMkhMRTV3LUF3TEJxZDB1cWxMOXVxc0gwQUU4YUo1MXlEeTVhRzlCZkJMQXBpcm5JOE40NWZwRkJwclhSTEluVQ?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798080050.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Adopter une résolution visant à soutenir les projets de technologies numériques, de semi-conducteurs et de centres de données d'IA. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQOVVyc05OQkNWbjItZWtTTHZvdjdHbWZlQU9Xc0MwYk5rOGZCYUVnUzlCcXFGMVlOZ3kxVWczd1Blak9raEpPUlB6anpMdE1vRDh2Y2pCQndzamwtMFNoWEY2UU5oVTZZeTlBZ0ZoczB3X3B5RWNSaHNZcEpOeTdPdFdPeFF6ZEtVejBVQVBfaGUyOU5zMDFwUmI4YlVibGFYREp4MGZLekttX2c?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798079686.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "IA et infrastructures énergétiques : le défi à relever pour le décollage des petites entreprises. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSWNndVRpdjFmYXNKNU5lNm5oekdTOVpyOVRjRFB0NFRGR3NILTFUWGhubHJDWjNjR3hMWXFVbmlVaTFoMVlyUTkzSE9BMEQzbGEyQTVkWE5ReFdYajJtNGNKakRPMnNtekk5Z0s4aU5iUko4dktiQWRUNVZKSWVqQThCXzljRnVXM3l5WHRabXZfcGpNelZnbQ?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798079350.0,
-   "m": [],
-   "s": [
-    "Industrie",
-    "Énergie"
-   ]
-  },
-  {
-   "t": "SuperPanther eTopas 600 : camion électrique et batterie CATL - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0tKd256VjhycTJOZmlqZEE2NUc2M2pYNl94VE1wdlRTUFZxYzJXblVNSlQtMUtPVzEzaXFXOFBORXJFNnRlRWZJbloyWEFVejVqOFlBVkl3dGt0MXBsVTZnTmExTzBzMHFKWkNmLUlNaWxHeXJXeG5PMVNJMmVBNC1sb3JSUExiT3Mtd202S0UxRW45dk5GMVUwR05FU2w2SW52bFNXNUFOX2hNNy1xRV9QZjhoLUItMWMyX2JR?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798079350.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Roku promeut les services de streaming Fox après le rachat - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZUhiYzZCMWZHb3JuMHhKalRocWVfeVhoODI0OTFpRnZMa2pCRFFmaXFYeGktMWE0aFVzcW5zU2VvVmQxRnlTSUh4ZzFwRy1ESjZDSVNIbkxNeGZwelE5bU5KZFV5ZDVfMlRDRTE5ZUZBX3g3Zm9ZRUZuX19PRGpYVVdoS3F3Vzl2T2pTUFctSEFEb0M3YmFrQXdHU19qMHBwdDREcWluRk9va0VyeV9BdWlVRlduN29xd3NXVDZQMA?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798078034.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Le président américain avertit qu'un projet de loi visant à restreindre les exportations de puces d'IA pourrait déclencher une guerre commerciale. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNSXFqTWtDUGpxdkFCUC1qS2c4VFd4VVU4czJEZkR1Mkh3S1RFOG4ya0t1NHhYNmtEQTFab3hvcENMSF9YMW4zeXYyTTRDemY3dS1BLUlhcEVSV3VzREM2a1h2SHVuekU5YjZWSzNhSTZqVWg2MDdobWEyTmowQlpnU21pZVZDSzJZa056TjdVeWNGeldySlhwdTNuc29oMEhDU3VybkpQdDd6QQ?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798076750.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Forte hausse de Xenon pour son premier jour de cotation, avec un taux de souscription de 123,88 pour 1 - 재경일보",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE82THVaX3ZibnBXV2dULTEtMVdhWUtJNXNxUnhyNFFQUTg0OTZCT3VJZVF2b1JVNzIxcVViVGozVlZpSURCQWZ3MVNwZVRUWVgzbXpwU0Jzd19ad3pZS2tQbw?oc=5",
-   "o": "재경일보",
-   "ts": 1798076537.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "2e édition de « Lumières croisées » : à Paris, la Chine et l'Europe s'interrogent sur l'avenir de la créativité humaine - www.chine-info.com",
-   "u": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOS2EtVktXZ0VTTVdTZm9MNElPZGNNS1NQM3hPMmtNV0RzMkJSYS1HS3pNTlFLd3FhMUpZZ1dyaXdlTW5LQTFhUmJqdndCRFpaTndHWEhrRnU3UzRiV195OFBabVZ5dk1zbml0OUdrdnBzNlllYUhmR19scGRITTdRdTVQMTFUUFZMUHZvc3RJUnc1VURPVk1Ea2VRUHF3MUdMTVZqWGNkS01UdDg?oc=5",
-   "o": "www.chine-info.com",
-   "ts": 1798076400.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Tay Ninh s'efforce de maintenir sa position dans le Top 10 en matière d'innovation. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNMG9NVV9xR2VKb0pvRnpCczVCU2pRQzhnU2E5NW1ERmZzRE1leFUxOUlZU29GNjZvLU5XbzM1ZERORUxvd2ZuOHJRWDJRYUlyT1NOdWdhT3QzcHFTZzBnLWtIUXBRUzdhSmg1WDhVckdrbTc2cVIyaDMzLUt5dmc0YjRVSkVFdw?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798075892.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Commerce Vietnam-Canada : de la croissance au renforcement des liens - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcE9RcU1SMk5raFh0SVFXUXZHOUY5dnU4VVRxbGptNnM5bDdJRjJoUmlQU25SU1E2TV9Rems1aWJraXEzeDZMbWplNVdtcXVWRjQtMDZWLVRTX2hvYmhnekxmTC0zZEpPZmpweWh6aXIxeHNWNlRPSzRuaGJTR0FZWHhYSWdFeGdjVXRQZmhPZ3RKbHM?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798073778.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Voitures chinoises : cinq étoiles au test Euro NCAP 2026 - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOZkV6ZFo1VVJqbDRyRGs3WDBRbW9Pa3ZTLUNkeFdkUHo0dGdhSUQ5dExWUVAydEJuZXltS0t2eXJQaWFIWERaNGh4ellKUHBNeTdBQWw0MHNiWXRBeUViTFN2NmJpbkxOeXA2N2ZYSUE3RzNSSEVHbG43YlFldEtYbE5KZ0xTTXpXbkJfT0Z4bC1KMXI1MENEazVwVzNSNF9OZ0RfbTlvVmRBbXRXQUF3aHI1NlFPYVRjTVJFcUZPTQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798073720.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "2026 : L’innovation et l’intelligence artificielle contribueront à renforcer la position du Vietnam. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNTFFzRlFaQ29qOFpVeFlYbndkNTJHMVpLV1dZaVpRYmFxbWU3QzZaTF9KelI0SW5USTF5VkFpSFRJNXliS2FPTzlzNkYwUURsbV9GYXQ4S1lNWlhFNmpQY2ZqeDQzTE5tWU5ZYkFEdmx6eUp3ZHNZNTdkWVZRLTMwZ0l5TDMxTGtZOU1EdHBsX1FhWC1McE9NNERZQnZtUmJjUmI3X3dfcWo?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798072644.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Rapport: l'IA devrait jouer un rôle plus important dans les activités essentielles des secteurs en Chine en 2027 - www.chine-info.com",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPS3R2RjlXYWdGeHR3bUNqakx0RHJZTUNYM0p5dkE4dVVCUHhBb0NqSzBXZ3FUdWlIWHVZQktpRTU0Y29IY09oWHJiLU10UXQ2dEhDQVk2eWJpaXdSbl92ZVkzZkxhVWhaaWtLZDVSZVRSd1Jsb2kwZnFCZnpyVy1xbG1sckpWSnZQdkpWS2JwTlZPazFvN01XSGhxanhuY25mQ0cyOUk3Rm15a0lpSzJmOTdGTnpPUQ?oc=5",
-   "o": "www.chine-info.com",
-   "ts": 1798071540.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "OpenAI, Anthropic et Meta accélèrent la course aux parts de marché de l'IA vocale. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPek01LTVVcTdOLXBQbkU3SFd0bUU2QjJjVDRQOS1GSzRPdXJlc1A0VXpXN0h1Qk1ralM2SzZqM3MxN245V1BNZ0syWm1tUFZpTENlNHZzUi1uUUV2WWk5dEM1RDZyQ18xWHJDZHVJenNtRXpCUFdZLWhKbl9laTdYV0N2VnYxS25KT0s3YVBURmQ3Wm1rbHhqY0dLNUw1SDg?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798071425.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "En bref… - lavoiedalgerie.dz",
-   "u": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9yUDNpYmZzd1pqVlVBQTBZcFZBbjE0bk0tODJuV1k0MS1pRHU5TG9NNnpjMGJ5QkhnMjl3eWVnOUc1R2JMLTJFSGR4dmhmUkwtMzVqYkxrbV9veW4w?oc=5",
-   "o": "lavoiedalgerie.dz",
-   "ts": 1798070400.0,
-   "m": [],
-   "s": [
-    "Automobile",
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Sans gouvernement, impossible de sauver l’industrie chimique - De Standaard",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPeXI3cUs2OWdfdjZnOXI2V3dGQUtGS2F0SFBCUHNoRVNLUGNwdkt5ZXdqcm1MY2ZzMVZFcl9PSFFxTzRsUUFiM0MtU1RJR01hLUFDZV9ZUnRlNVlNVGlkTTdnV2stb2tFNVZEdkNiUWU5OXdpSEJtUGN2NDR4cUVoanVLSEJrNEItSHRGdERYc01vYkJoVXJJcEZySkpNcUo4Zmc3cjRVbw?oc=5",
-   "o": "De Standaard",
-   "ts": 1798070340.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Bilan annuel | Amazon et l'automobile dominent les 31 000 plaintes de l'OPC - 98.5 Montréal",
-   "u": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPX0JLYTA5dlZVLXJoakJpTVBUQW1scGQyazVFOF9zZjBfbU5US0YxQUFhVERtLUxrMGc0aUhKY0E5b2otQjk3OUx0cU9jNm1SYVhFVUg3YTRlckdQb05IYTdDek5CdXpfOVM0c2VCY05DeWJjc3prTjl5QUl1NGxVRTIydW1xWFpRUUlZbi0wX1R0WVZLOENzRndn?oc=5",
-   "o": "98.5 Montréal",
-   "ts": 1798069260.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Friend AI pendentif, prix de 999 dollars par mois - Meteora Web",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONC1MV0ZNMWJ3UzFnRmlVcHZvVEYtNXUtR3lGMUNoeGpMVG1qMUFVY1RhclhxQkdob0hHWTFiUDllNExUeEhZSW1Zczh3RThWMFdFVjEwZzI4bjFRbzVIb1o2WTVHQ1RTZUFHeVZNWUttWEs3ODdRcWFJMjA5eDRySlFFYWxxRGs?oc=5",
-   "o": "Meteora Web",
-   "ts": 1798067034.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "Les étudiants ont-ils peur de se faire remplacer par l’IA? - Les Affaires",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSVZtd3hfZUpWYlZ3UVg3bDIwdG5ZLU01ejhOVS0xbE45bTkwVDV6T2twYmp2R1lzcDBxcVNnYWNfT0FCVnhiamp2aXRtV3pDWDYyU05SMC1RX0V4SzdneTN1dXZVVDJibnhYalJJeVVYNzVacGpHZEI5UGgxRXVTLUdqbXd6dE01dWFDMEtkZEYxOHNkSW5OdU9HS2w5SUpWWnl0TV9CQkZEZl9KaU84eGZ0Qmtyc195cUVRT0JHZXpUQQ?oc=5",
-   "o": "Les Affaires",
-   "ts": 1798066830.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Batmobile et voitures rares aux enchères à Tucson - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNY2RqVlQ5LW50YTVsXzExSU5yYjgtNGtXNWRWTlhDN0NsNmNra0I4V1p0MzNXenZXcXlnSVh4U1pLVkhoNEF1Y2tFZDM3SHl5djNEODhEWTNDcmhTU1ZJYU4wNDBHRWNmaVZBek1Bd2w1UV9raXVUXzZud25nNXRJN2lzSGJpMDh0a2hNUmxsejNDWXdUTG03RFdVMnY3SUxPR3dGb3VCZVlMdlF5dW5yRk94MzlkbU5pclFZeFFMQQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798065056.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "La Banque du Canada évalue l'impact de l'IA sur le recrutement, tandis que le Bureau de la traduction fédéral réduit ses effectifs - Cryptopolitan",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOWxTbS1USHlTdXdKUldaVDhsN3pxMXRUZlpNNHlhTFhzRE1kNTViVzNaSHRMMUR4RWpKYkNncHNPVDJ1YTh3ZW1iRU5qaGZNc1dYQUxMLUFJTDVtbzkzUGJhOGdERmxMVHBXLUR4eDg1T3lHOXE0QmEtd0pjVm9BVmdUZk5EMVZ3ZDJBeXdYbnkyQ290OGd2aEJJOXA1bjYwUU9lN254Q1hMR3duM3FobjliaFVmcjBvWTh0NDZLY1pVdw?oc=5",
-   "o": "Cryptopolitan",
-   "ts": 1798064045.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Mistral AI s'attaque à la simulation de crash automobile - Bourse Direct",
-   "u": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQY2oxODR0NWxyVGJvdUlOT3VwVG1CTTVUU0UyMFk3T3k3RkgxSmNtNlQxdXVlc2otVzFaNlJhSGZNMnp6NDVISTFsa3BsWEQ4OFJiUVpxbURndUYyZFZqMkRDSHJRcU9JS2g1cmhwbnEzQ0h4RnBweVlEYm5nUzgtLVBiVUlrcTNUbXJrUVhhRDJyS1YzSGlBb0VGMjJrMmhVT25hRy15MkhadUtuQnJDNVhNRFdjMWM5UDZwNXhLMXdsaGpCNk1taTJ3bml3OTJvNTRHaWNSRVZKRTJjZ3BnZkkxU0oxZEdVZGNtX05Dc01GX0hGdlJ3ZmxsVnFiaDZ0S1NBM3JCNTU?oc=5",
-   "o": "Bourse Direct",
-   "ts": 1798063860.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Les prix à la consommation aux États-Unis ont augmenté de 3,8 % en novembre alors que les coûts de l'énergie ont diminué. - fr.qz.com",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNUW5Ibnl1Z1BoSGtVVjRXTnRiLVNhMG5pbVVJbXdMZlZ6TDc1ajU0cjN4RHRGbFc0YnQtYlVLSnFKNnctV3NnQlpHTGtxUlNVUVctX2E2bVVkUEh5a2w5eDF2VndXMmJ1aUVCOWFJMS02QkRELVpFV3I5S2dXZFMzaA?oc=5",
-   "o": "fr.qz.com",
-   "ts": 1798063617.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Tesla Cybercab : première livraison privée et achat - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPdjY4RFhrdjFfeDdOb1JxNUxxTVdhZVpWaVpsU0J0REdfNnFMcjBodnB2RWxxYm81WngyTWdBb0N1a3REb0VDeUZ4STR4Um40SGxzZ01DbjFDcGlSNVNFaXU2d3lhYWNDVmJjVWF4QklUMmJQbjFPa0lOdV9BMU5LYV8xcFNOQnBjU3JFZHpvbC1iQzBqbHlpYjZRa1dCOTlZMzZNem0wZktIaFhJaGx1VHRKSkFDRVQyblJIaWFHUQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798063596.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Voitures électriques dans l'UE : immatriculations en 2026 - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOUnhlRWZETEpDMUlETktQUFo3R25iMktlU25DNXRzLWQ2TDAyUU5XTlhYTHRNR2xDMFBqejBIVjZ1WWFhRzdJUHBoeDZzVXVFdC1DNHVQeXhZNWxQZ3ZnaXROcFVNdV9vVm1tWkN6Um1TT21qQWs5RjBYRU9Vb1p3NXBqeUx0elJhZTZpZUFpeHJwQ2FWY0FuNTNWZjhJWXhrQ0Jhemlidm9hQWNnNFNDdUdDMUtjVTR1MW9vSmVmVQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798063591.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Xpeng et Magna: production de voitures électriques en Slovénie - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbTVwUGNQM3g0RnFhLWloajZ5NjBlLVF0RHFUWWtxZl95SWZUZU9xajdmeWlfQ3FOUHZCRmV4ZWx1UWo2bEFtcVV2YjluTUdNMVJ6MXdtQUFPamVYTFhFbF9SLTctMndWVjNNZ1J0RW5WTGowUVFXVHFPUndCRmxvd19CYXpzMi01eFpnbmFwZDNkNTNCcFhXNWotN2VOQ3Bjb1htai1aeE93bnlBY0VySVItdWVtbkt2d1hxTkhBZw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798063547.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "De quoi les consommateurs québécois se sont-ils le plus plaints en 2026? - Le Devoir",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUzdmS3lCYVdSR3ZvWE9haDdva2ZsYTF0czVtOTFlblFWY3VKTi1sZzFJNFM1VWJaNnRfRXlKR3k4Y1lULVdWajJGOFEzSWx3RFI5Uk5tek9kYUFqekh5cVNWV3Q1aVVPQkdjNm9zTjZjTVFkTFp3OFNyOFR6QWkzcV9OS0ZfcVVHclkwcUo1X2s4YzNLUjBoTElLWTJUdEVrRGMzZkNjM09xNktMNjhj?oc=5",
-   "o": "Le Devoir",
-   "ts": 1798062600.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Vieille voiture : comment l’IA peut aider à réduire la consommation sans modifier le moteur - Économie Matin",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQaVQ5UXZhS2ktYlRNWWR3Nkw2a05FUjlKVDRmYmRyaWVJV21tRUNaT0NaRkdYcXBZYkVZTG9VeV9FM1ViZER6eXRMb2l3TFZUSE56eUFLaWN3SDNNcmc3aWdPR0xXNjkySzRzNnNIUEZjZ3VUYU9JMlgtb1loSWd3S05mNVRXQQ?oc=5",
-   "o": "Économie Matin",
-   "ts": 1798062300.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "IUSO : le Dr. Marie Zoé Mfoumou prend les rênes avec 4 engagements ! - Gabon Media Time",
-   "u": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTFdLdWZacTZiX29pNkhuOVNsMmtXX1I3cGNWUWRYcEZGWDFrUmhFS3JZcUZ4OW9pRjBSRzRQMkh0TjA3d21OTXRnT0NfN2JaTFpjNi1sa05JOEpkbWllYnBCZm9qNkhreTBBRGM4VEtUNTNSUlZubWpucTdXaTFPNFY3aVozR01FNFo1LVdfekxqOHMwQkE?oc=5",
-   "o": "Gabon Media Time",
-   "ts": 1798062206.0,
-   "m": [],
-   "s": [
-    "Médias & télécoms"
-   ]
-  },
-  {
-   "t": "INTELLIGENCE ARTIFICIELLE : LES BANQUES FACE AUX NOUVELLES MENACES CYBER - NoumeaPost",
-   "u": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNYUtHbER1bXkyckpwSElQQmRjOWJRSDg1cDhPZ1E4UmZCa2p1R2J3Z3puNmRTUTNNSzlrSlVOUUphdWEwVk1QVmR4cmw5Rk80QmJyR2FERm5pMkZSMFVZNmxZZ1UyWW9HQmZyQU9qa053M2xFaEJPY1VFbG9rTDdReGE0dFdLSU1hWHdqV195cjNTc2RXbTh4QnhKRENKbi1IeUJrS0lSTQ?oc=5",
-   "o": "NoumeaPost",
-   "ts": 1798059637.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Michel Field interroge les médias sur Ici - La lettre de l'audiovisuel",
-   "u": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FRDNLTEhkcXRXSEZxbE8wSUJ1T1dicTVRYWt3eGtJWTNUNm44eUhTODJNNE1ISktRbVVZcDloNzRHa09zS2Y1UWFRa2JrX1BMMl9hSml3eVY5OHJwUDNrOWNhNmJZRkltdUY1cTZqcUVocjJTQnpJWGtyZ0I?oc=5",
-   "o": "La lettre de l'audiovisuel",
-   "ts": 1798059575.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Sylvain Catherine souligne le brouillage des signaux de recrutement par intelligence artificielle - Traders Union",
-   "u": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQX0JKOThocWtWejlCRjV2MzFpNWp3c1UzWGozbGhxblN1d3hPRDctNWpxOHBYanptQ21lZ29aNkFSczh1b3NiNXhybk9DZHA0dFV4VXRxSkpvSmpXcU0yTHJ5aEQzN005bzNhZFNLcWRYQ21oYVRjN2EtREJJUmNDQnM1azVFTFRW?oc=5",
-   "o": "Traders Union",
-   "ts": 1798059284.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Le secteur chimique allemand s'apprête à connaître une année 2027 difficile en raison des prix élevés de l'énergie et des matières premières - Business AM",
-   "u": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU3Y0WGRkenUtb2Q3TkhVMWNXZVJadG5BUExKa3Q0Qk43bThmTHhod1p0N0JQWGFUenVyWWMwNnB5ZThxWF9yRzNad0FMRndwZDl4NkRraFNxMEo1dzc2NWFkZmF2bXdLR3VvTmphWTlqME1ONmhyS2VtelJZeDNPN2dOZ3hvY1hlZjdQc01Jcld6SDMyZkdtVkY4U0Y0X1hDWGV5ZzJ1TGpzREIySWxQSS0tTG5hQXdUaXM5VDN4bHlCcmIyOHdHMTVCWDJ4YmtzVXhCRzNacDRHVmtqOU1jdEo0TmtjcXpzQkRRVks1akVoUEg5UXdV?oc=5",
-   "o": "Business AM",
-   "ts": 1798058700.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Le Texas veut interdire à l’intelligence artificielle de se marier, d’avoir des propriétés, de diriger des entreprises et d’intenter des poursuites - Demócrata",
-   "u": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQN2RvUEdhZ3R1Xy03NU5ORHBxaWhpckRQeDRzalQ1NGFLLUIxRDFZdXBLQVVaelhELTVHSF9WZ0lMSlBNTjZVOFM1bHVESkJQNmp6S2IwOGF0RU5lcDRGWWRhYU5xMlExV0liSXRDX0FDMG10RDAyT2tsYVpON0MxTGRWNE1lWU9VVWVRR2FUcEpFZUVpX3oydHJoTUNKNFhIdGJ3N3ZMblNnWTZWTVd5ODFhS0hOZE9DMVpnd2NUeVowNVpsOHc2RWgwOUZmZ3A1bVpQbF9pRkgxYllLdHhEbk0tQTZRdzRMT0ZEeHUtMkg1M3kzbmNYdFBmWmhnbkVOMXZLZHpyWGh4UXY4VHVtZ1NpYlE2a1nSAZwCQVVfeXFMTXQ4Z01fY1hDb092YjZqbHhCRGZCVmJkMm81WjUtTjdmV3JNaGxEckRWNnlSd2lUZHJkTFdxR0RpU0dVckpoVkNBQTRKU0FvdjZReG5KalNkdUxNOEk4cVZYWnZnVnBoYlFSeGMwNVphSE54Z0xfYXRKVlU4U1BmSzhxckswZDdfN0hGSUVSVE9QRkZUcU1tODRnaWJ6U3dSamVCb24wbXE4Tm92RkIybUZrYWpPYklxajU1Y0txWnNwSlhJZFN2X1RLTFh0Vzg2bzQ2OWNNV1IyNHhqczhYdzQ1clVZeG9WVUJlQ2tHUXo2V3hPcDlsRFVnWWVVQ1RMMHBNbk9qam1FRlM1ejVlX2xFS0F4WGVUZ2Z3cXk?oc=5",
-   "o": "Demócrata",
-   "ts": 1798058496.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "L'assistant IA GM OnStar avec Gemini arrive sur la Cadillac LYRIQ 2027, même hors réseau - Meteora Web",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQekcwWmNtMUR3T3RiZ0NONWhBbUh6TUZhSXJuZlpvODFHbUpSbGduTmF2U3dlS3M2U29FNk5FZmZhSk5GSUtldU1MdXZJWFZONmhtQUgtaUNNVnh0VTdTeDI5OFoxYTJPVFdwUXE3SWg5UmFGZGY0bjdIdUtSTkJOTEVPYmdIRk4wUXJuRkxDaXBKX2Nxb2Vn?oc=5",
-   "o": "Meteora Web",
-   "ts": 1798055609.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "IA : 40 nouveaux câbles sous-marins en 2026 sous tension électrique - Dosya Haber",
-   "u": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZkJzWE00Vk02VXdtZmlHM284Y0doRlNKTmdRbno1cGRSUlYtZ0tHSUw0QmNPSHVkRkRROGlySkQxMHJNUXB4V2RVd0ZlbGota1lIVkF5T3hhVTc2dzNJLXlabWtZRGFxdXFHSG9LR1ZFREhmUXYxbEQ2WGJkU1d4X3BCTXU1N0dISnQ4SHdvelhGbExmY0otZ2xRdDNDbEcxaVZlMUk2TGM0eVc3?oc=5",
-   "o": "Dosya Haber",
-   "ts": 1798055400.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Le cash, un moyen de paiement résilient face aux cyberattaques - Bourse Direct",
-   "u": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQOGE3amJ2N3ZaS1gzUjhNeFV3TGFRN3VRS0JlUEY4WUVJWXMwaWJMNklvYTYtRWQ3Q3ZLUVNqamQ1Y3ZNeHRDMS1LQVF2Sk90WXIxQ1VEU01IbFBTbm1LS2k0aENiN1VFVWNsUWk5blYxd3FCOEszeF9pSnhMcE8tU1VQMHJYaW5XWG9BTlhlbHBiUHI5ZGlJbzFhMnFMRFUzRThmUjZTR0NfMzZkbEozMU9tOVZwQmQzbU9jMkhBUE15RWpHMHJsS3Zhbkd2dWJoalE0LVA5VThxS1BUZzdyVmtSSmc3WklKbThYN21ITktWR0xYR3g3QjdRNA?oc=5",
-   "o": "Bourse Direct",
-   "ts": 1798055280.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Les courbes de taux devraient continuer à s’aplatir en 2027 - L'Agefi",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOHdWVnM5dHdPLURRY0xKeExid044bS1FN3ZZd1gtSFBkc0t4am5UcDJBMXR5ZDNZMUJjbU1kZ1NYeUFkWGhRVm84VVlXc1BRdFN0UkNqbTVCNms3YVo5cUVmbjAzMVQ2Y3Z1Zkk5M2Z4OFUtQmlSVVRxa2szRTBQTkVDeXRKLVNIOFpLVjFUa2lTLXNnLTVaUEJKaVViYzliMDQw?oc=5",
-   "o": "L'Agefi",
-   "ts": 1798055102.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Prix international Prince Mohammad bin Fahd : six catégories soutiennent la connaissance, l’innovation et le développement durable - وكالة الأنباء السعودية",
-   "u": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1FOUNUdlowb1h4cEZINVV6UDlLM0hhclpSUGNHNFNUczdWY2lCUHRPUnFROF8zQ2pzUEVOSzhzRzVzbW80dFhBNjVR?oc=5",
-   "o": "وكالة الأنباء السعودية",
-   "ts": 1798054178.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Transcosmos lance AI Operations App, une suite d’agents IA spécialisés dans les processus pour le marketing digital - Zonebourse",
-   "u": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPek9WUEpfbjJlRUJRYTlGdDlzX3VwX1lpVnhqZWN4TXFvMk0wZUhYRTdJa0E0Y0pmVS1iUUt5MjZGX2RTSUVfMGVKdTd3QjVXXzZZcldHLVBiMndPbzVtZTVVeGlzMDhtOFltNlpFeVl1Z3N5QW9fdEd1d01ILTdkZmdYV3ZMS2lWSWxvMGVjcDRlSkVGZHBwNWxaMXJXM2FOR1JwZXpVcmNiY2NOUnJhaVA1THdEeFNudXJhdE9XQXgwRmtPWC1OY0RQR0ZJeXNBU19zSERJUG9UNy1zOU5lMkJPV1MxcjNFbFVnTVVEWQ?oc=5",
-   "o": "Zonebourse",
-   "ts": 1798053628.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "Bénin : Maroc Telecom rachète Celtiis et prépare sa fusion avec Moov Africa - Socialnetlink",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNk15bHFscUNZaENGTzVOSWZwN0phWTNPU3ZoQVU2ZXZrV0gtc09vWWVDRXUyN0NxckZCWXBCcVZMaWk5X3A3RGU1LWR5VFQ3VGV1VElFVUgwX0dKLXM0U0g1RlZ0aXNkR3k5V29mRzh0dHNsbVpzbDBDTHdPRGNVd2RSTWZtT2ZOUWNMT3JhTUdwV3R4ckVac2lpLUotaVFScHZF?oc=5",
-   "o": "Socialnetlink",
-   "ts": 1798052524.0,
-   "m": [],
-   "s": [
-    "Médias & télécoms"
-   ]
-  },
-  {
-   "t": "Intérêts du Livret A, soins moins bien remboursés, calendrier du chèque énergie... Les 3 infos argent du jour - MoneyVox",
-   "u": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxOREowSHpPRE80SXduZC01ZDRTQ0J1Z0ExZTZqTklDcjZWU0xqN1hiRVFpb1gyZm9hX3RncS1pSTRyNFB6OU5yVVV5TmtDaHJ5YW1IS1VJajFCdXdIV0FraElEUFUwb3YwOTFNQmFock9Ra3NxUDZtN2tXTlh6enlMVmsxNnNJckhOT0tmYWowaUFaN2NoWTMyUjhSREVYUFVNMnNYOWVpcHhwRVhUR3FYMFZINEVYbi03cWNtUUFldGNJd3ZySFhiaTBJb09PNlhDazctQ2RqMDFFam5WS1M3bFFPXzZsNG9mSFpsaXdpUVA?oc=5",
-   "o": "MoneyVox",
-   "ts": 1798052460.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Lunettes Meta : interdiction à l'étude aux Pays-Bas - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOEtTLTR0Xy15M0xaTlRQRXJ4NU1fUkZqVDNTMGZGRFk2aU5PS3M3djhIMHJ4ei1PZ2RMbjAtaHBWVDRWWUVaX2htQ3BrNW9Hc25zZXVzbUZTR3k2aVZMM2FZT2xGVlQ2UUtYRFhWTHBzR3gxYlo5eTFqZmRpaTBXY2ZsdVNMRTh0QWRPaUk0b3lEdlU1bkNkMkdMWmtwMzA3Nnp6c2tvT3hoenNaR3RPejdDOWdCcFM1WVk1cUhkTQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798052414.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Eau, énergie, alimentation : le HCP et la FAO préparent le Maroc de 2040 - laquotidienne.ma",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX3FqQldxMmRPSEY5ZXFGM3V1QnJDbk5jYjU1Y2NZZ3plUDVXSEV3NkRLS0l6YkFXYlR6OFdzVDhGaW5YMEhUOXZMZlYtOVhlbDIzN25ybmhDYVZmM1RINWNPQ3ktSnBzbTlseE51UkZ5eHZvellUT0NUaVd1d00xNUZRcmFGTkdjYWpN?oc=5",
-   "o": "laquotidienne.ma",
-   "ts": 1798051277.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Derrière l’IA, les «damnés de la donnée» - Le Courrier",
-   "u": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5kNjNEa1labnNFMnBKTDVZTHFPbWV5Skl2ZVNNMDctQU9VcHhES1FyZ2p5S1hvb2xtWWdaeVdfZFF4TFluc0hMN2RvMWc3T1BwM3BXMDUwS1c4M1pQeHRtcWY2c2NsZGlLRXFOMS1FdnlHNEM0NXdKUXFn?oc=5",
-   "o": "Le Courrier",
-   "ts": 1798050867.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "BYD Seal 06 GT : arrivée en Europe et caractéristiques - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQMkxQTFV2WkhGYTJCN1lQZGxON294bG1OaXBZdGcxSklLcTRIWFVBMGx1TzVnWHA5dmp2cW93cUV0ZkRiS2l3ZXIxc3ZDWFJHZ1gxT01Ma1hIOVZqZ3dabndJaDR2b09JWVVkR3h2YWx0anFaWWQtQkYxZzBIWS01NC00c1pabmtDcDlaQ1NSVWxFaDQ0bkJGWnM0MUZTV0tDRWcxS0JxXzk3X21jektiOWZrX0E1QQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798050779.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Noël : pourquoi les jouets dopés à l’IA inquiètent les chercheurs - Pourquoi Docteur",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOTnRhbmkyUmdQdVV2RVEtemxfb1BhcDNLWktnNEVab0xIcG5zVmxSaHIyVG5VTjJJcllyNUtQYnZIX09fa0s0eUs2LVB1a3M0QmRrRlk4VUdpbHhhNldsY3dnM0xwRGF4S1dWM1dWMzJhNGlCaWJqellHQ2owaGhCQm8za19URXFsbmlWVmFkRURaM1QyNU9WZnVTM2pZNHpRanI4a3FZYm9tSTlJWjhR?oc=5",
-   "o": "Pourquoi Docteur",
-   "ts": 1798050300.0,
-   "m": [],
-   "s": [
-    "Santé & pharma"
-   ]
-  },
-  {
-   "t": "Les hackers se dopent à l’IA - Le Pharmacien de France",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9NN0RaSzRreXRlR2psdlQzMnJ1dlF6SkxkcmNGNWMxc2dDUWtfYUJRVUhJcjVMN0E5eU1TOFY1VWNvOXdUbFlXSWxIUDlZOGhGa3hZeWQ3RDhMTlZURkU5Q3pmU3hmT0g4MDVpTw?oc=5",
-   "o": "Le Pharmacien de France",
-   "ts": 1798049697.0,
-   "m": [],
-   "s": [
-    "Santé & pharma"
-   ]
-  },
-  {
-   "t": "Jeu vidéo et IA: le studio de développement en 2027 - Achievement Industry",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQQS1ObnJjTHYweUlxNkRFTWE4dzRtWkdlc3Z5a1hxZTdPVWRSeE84bVlHemZ5SENuRTY4cFFYWUN4clA0Q0cwQ3RJNXotNmQ1MXVOdmROX0JmQ1VaM0p2dllLM2RIQWRIYjlQTnVKUi14QVBDam02T1BEZFYwc2xERUdWRmtxaGZObGliTVN5QnpqNkI0RUJJN0NPeUNmMFhwdHBHdXZnc2s0UWpNc1ZadXBSTzFwQVcwVkduQjBrbmJmZ3NJRWt4aXR6LUI?oc=5",
-   "o": "Achievement Industry",
-   "ts": 1798049640.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Elle empochait 100 euros de primes pour 5,4 euros de remboursement: la Banque postale sanctionnée d'une amende de 6,5 millions d'euros pour des manquements sur des contrats d'assurance - Head Topics",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPa3hEX044bF9MdFU0WkhHQzZDNXJ0OU1xZHc5bjJIdjh3VTVnQk1haTJvQjh1SmEzUWtEMVpoTkZGbXkzYWFCcDVsUlE3Vk45dzlDWFFyUVhycF9majlTT2xqN1ZTS1lMcHZGQzhhckJ1UXdfU3Y5VzBQdThHMUR1aTlnSS1aZDhLR3ZrQnBKR0g5UE54R21r?oc=5",
-   "o": "Head Topics",
-   "ts": 1798049460.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "DÉCRYPTAGE. Pourquoi autant de cyberattaques en ce moment ? 'On est entrés dans une nouvelle ère' Comment l'intelligence artificielle a accéléré la menace en France - Head Topics",
-   "u": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQd2N6T0d4OVo3d2pIbXNadFdZbDJQcUFWN0t3MnVLV2oyNG1PSWVKZ0lYUmdFdXd6clhKS25lS1dST041U2hIeGtoelhKS2xxb2h0TzNJR25GUjZHZGJ6eU1WREFaM1hRQlp3X1VGZlBpdTNXMExFQXY5VVBwWXBZcS12bnE4UmhsX3dkR2I1ek5EZzlsQ1pqaUM2WGE?oc=5",
-   "o": "Head Topics",
-   "ts": 1798049100.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "DÉCRYPTAGE. Pourquoi autant de cyberattaques en ce moment ? \"On est entrés dans une nouvelle ère\" Comment l'intelligence artificielle a accéléré la menace en France - ladepeche.fr",
-   "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQU3VENzQxTV9IdVBNOUMxd1JhcVhRTlNrTzRaa3pWNlJYY1NzUm9qSDlSdVhaTkpDTlkybmRqa2k5bGloUFIxMUQ4RGp1WmlFRldCMGIyMUlTaFdCXzRURUlYR0dULUtJVnh1YkFxOVM3ZXlFSXBfVVNkMjYyZGR2Y3loMFdXbVNDZC1FdDRqcnRkOTgwXy1YUlQ4TFFVaEliM09kcFlWUDZTS2ExTWJ1OXhpZmRPdG9fRVphM0p3d010WENPaWlmbk9KcVhMVndJSDVwVmxwSjRXV1E2RV9SX2FoSUs0N1pUV1F0T09oa09JcGh5Vm9IMzFPNVItQ09fYXF6U0JtaERUbGV4b2dIbU81VzZVSkVGWml0SXVpWElCQ28?oc=5",
-   "o": "ladepeche.fr",
-   "ts": 1798048860.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": [
-    "Automobile",
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Lyon : Stéphanie Boisseleau décrypte les métiers de demain - Presse Agence",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSEd6dWlETXpCemNDdktyd05qOGxyTVpfWXQ1ajFzX2RCRTllaWZhN0VMdHp0NGcxRURQcVhfUzFxZkZxN2llT2xoT3RLdGZfbTF4dnUwT3JuODhtVVhQWHhUdVV6WVYxMEF2dXlBWGR5YTdVQ2ZlWGFfUHN4MDBJMXRYeU1nZE5kUnZIMzd2UTRfTFh5VUY0UWoxSkRSaE5rcUcxZ1FodlVNNkZNZWFTemhIMlZiTzdsd2FpcVQ1MVpnQQ?oc=5",
-   "o": "Presse Agence",
-   "ts": 1798048800.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "Stellantis injecte plus d’un milliard d’euros en France, avec 40 % alloués à l’usine de Mulhouse - https://horticulture-abadie-pyrenees.com/",
-   "u": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5LUWtjNWczYk5CV1BDRjNCbVR6WkFfQVZUQXEwNmlncUoxZXhRaW5FQmhEQm5RMnFWcnBVRURzRlhHSkRocWRKbWRyS0dzcFFmRVNuRzhTVm5kaE9HaDlkbklXNWNNVVM4RmdR?oc=5",
-   "o": "https://horticulture-abadie-pyrenees.com/",
-   "ts": 1798048730.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "L’image De Marque Et Le Contenu Marketing Générés Par L’IA : Cinq Principaux Points À Retenir Pour Les Entreprises - Legal 500",
-   "u": "https://news.google.com/rss/articles/CBMiowJBVV95cUxNeHJwLW9nalh0dlZ3d2N4RHdQbzh6QklTWVJ0ZTcyaHF0MTNpdV9vZkJuMTJUbFNMTTJtUENZZFhYWnpWQXg3NUpGYTdTOHBqVy1Cb1NveVlaN0tXanhsY1BDaC1HT1hGY0o0MnBjNlpsM2NFZTl5bEdZS0t0NkFsXzVQR0lOTWhBNGh3Z3NiNGRudXBtUXFCVDFEV3RBZ3EySzNrclpXOGEyd2Q2TnNsNm1BV2JON2JvMUZkcV9FWnBwZ2EwQ3lOT2pQTVBJV0xrOUdWT2tMWWxQX3FWRk11aENPYUhQRGpneExfbEFKV0NZejNDcV83XzBOWGg5Zk5aWllRUEhEbGJpcEV5ZDFoWG9nSklwSEJoYldJaHpjeTVRNmM?oc=5",
-   "o": "Legal 500",
-   "ts": 1798048022.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "Réunion intergouvernementale d’experts à sessions multiples sur l’investissement, l’innovation et l’entrepreneuriat en vue du renforcement des capacités productives et du développement durable, treizième session - UN Trade and Development (UNCTAD)",
-   "u": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTjVHOGJCMmMtTG82YkQ5RTlEaW9DX2gyX1pibEZSM3NOXzFfOVpicjljSlpBTFJCaFZvM1JidkZwdk1fV1YzcXVuaFFJNGRfUWw4SlhGa0lJYmIwdW5zT0ppbTdOeGFYS0ROam5XZm0wYTlxQUZRMlh4MEc0QUNUajJ4eWw2d05Bc3lKSkNmODdIYWJxb1VneWJFV3g0cWhUQUtJYkxNcHltWGRiVEpUajBleEg4YjdZc1I3M0ZxTVhvZzU2elE?oc=5",
-   "o": "UN Trade and Development (UNCTAD)",
-   "ts": 1798047681.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Inquiètes pour l’environnement, des associations déposent deux recours contre la construction du supercalculateur de Bessé-sur-Braye - Ouest-France",
-   "u": "https://news.google.com/rss/articles/CBMiswJBVV95cUxPakN0WjBmeDFKcEpxeGJkdnAtUG0zMWxiQkdmTGtMcUpiNUZlOE9VR2FvTkYtUFdXeUZSZC1KS2c2NU9kVGI0ajdVem9ibkZoRjgwM3Zfc3hCU0NJZ0xTaVdJVWh3QTN5N2VCYzFaMnlzQ3lGZVVIZTdkZjdscHpydVB5OVRTeEtrNFRJX0ZfNzRGdlV1OWFpVWdKcDNqUlJwUVZMWjFBM0xzQ1laYU9aT053VU03YXh1NERhZDM5dWRRR1NYQXp0Yk1BcEZyZjhleUxnY3h6aWh0V214bXZTUlRUSDg4ejF4SlZEV3VWbjE4OUJocUt0OVlKQVk3Uy1xbC1ndUlmRXN0UGE0UmFzWV8yRGVLd042M3lyT3U0NUVmYUM5OUx2bFVkSkZ4VG83MG0w?oc=5",
-   "o": "Ouest-France",
-   "ts": 1798047010.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "BMW usine Regensburg : record 2026 à 1 400 X1 et X2 par jour - Itransports",
-   "u": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQUVQxTWdEVWJ3WXhQUmZvWGlSUmFXZkdlc1dpN0NvZjBLVTJVSGhmNGFUM3lPVW42OHFtSGNOSjVOUmg4SE1yVl82ZHp0UGkzUnhuTGF3ZTlHT3k0QXJkU2stdXlDUUlsMzhNeDVGZFhGRmZtLUlDbDVSdGY1VjgxTGpNNms?oc=5",
-   "o": "Itransports",
-   "ts": 1798046100.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "L’actrice IA Tilly Norwood, ex-terreur de Hollywood, toujours en quête de son premier film - Le Figaro",
-   "u": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZGN0dVJhamNiY0JNODd3R3pMNkpaS2JyeFBqZThlRGYtaXFWTno5RHFFLTNqVmxHaXdHcWVrM2U3ZUxqSlphX3NUNDB0c3dJM1dUQkR0RFFWNV9zem1Dc19tREYyUEx2NjlEb2RXdktwRDZVODNVWWQxYTBRQ21kODBrRkdxN2JKTkk4TFpJVmxlNFZBZ0pra1NtWmFSeWR3bmpwUm1SelFXbm5rN1BhVnB4UkNBaTc5LS03cmgwbVFaZDlKZFBz?oc=5",
-   "o": "Le Figaro",
-   "ts": 1798046097.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Les acteurs du secteur de la certification possèdent des qualités convoitées - Investir Les Echos",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOQXY1YzRDWkFxaDB2QU9SSVJVaS1RcExVdmlUa04tNDYwdHN4OFBtSUd6N2xQMjBhRF94VzFncmhMNUFLRXJkTGdmbUZEZUJWNlAwUDBlREZhanI3QWZrQkZxdE9UYVV0empIeHVGOGlpNDVNdmg4TTdFeGpndE42Yzl5bjJxUGlnODFNV0tNdERmYWVra2ZUTERjS2JWQWhmX21SUWo5WWYwSzgwZEFqTlBOeVJoYm5HVHYxXzd1dzdRcFpteU1IZTVIS1IxTFVMdmg4?oc=5",
-   "o": "Investir Les Echos",
-   "ts": 1798045705.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Le français Harmattan AI recrute à Rabat pour développer ses drones militaires - Bladi.net",
-   "u": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOTjJnSEtQU2xoNGt1RVprdDZ5dnlyV1FaUWZpLWNUYlVSeWlWUm54bEhILXpvT2hBU29EOHJtWkhkNklQTW5hZ1pDamdFMk5WcUF3LUEtZ3pjZnd2cVhHNENQclg0WTBISXUzSlJCdUxtN2UtUkp6OE9fUV9JZXZ5ZHBjbGZ1RHhmd3Byc1NHZy1FQnBpSDNxY2hDLUYzSGM?oc=5",
-   "o": "Bladi.net",
-   "ts": 1798045200.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Point économique du 23 décembre : l’inflation américaine résiste, le pétrole recule et les puces restent sous pression - Libnanews",
-   "u": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNY0FzMV9Oc0doQThpUGJUN09zRGRlam1FSGluTzQ4ekZNQzU0NWRIRmZnY0IzeUhEUi0xd25UT2RpRmxJZ3lLTFlPZmxjYWFQQVA0M1pRUUx1T1c4Y0haWlVYdHc1TUxJWFFkaGhOVXgyRG5kOWJvdE5ZUDJhZGQydjFpT29uQ3lLcU5RVlV2b0loa0Y3MHdpV1JrRlBjbTluZzhZSENOT3ZrbHROQlI1aDcxWFNXaDZvZFczR0pDRXdkVkxkcDNxNEthdzFCX0VKQ3dN?oc=5",
-   "o": "Libnanews",
-   "ts": 1798045200.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Schiaparelli, Snipes, Bottega Veneta, ... les États-Unis confirment leur dynamique retail - FashionNetwork France",
-   "u": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQWTlBQTNpNDF6MlZJWXBYN3hxT1dUNkdiQ1dwMWdlbVFyWWlORzcyc2hQenJ4V0JMZ0JuZnAwZVdRRDFTUXlSalVBVVJ4OC0tc1RqTnRxSHJrWUhJVjdpcGNpbHVlcHBkM013MHBQeGtKSnd6YU5UaEJjQTBManlfUUtRV3pTVHB4TjZXbGwtTmRqRFFzY3Fsem9Tblo1QUZhZWx2RG1HaU5YbHdOa0FYbFFuMTZfdDNrdkF0UW5sQnpMSEYxcnFlSjhn?oc=5",
-   "o": "FashionNetwork France",
-   "ts": 1798045140.0,
-   "m": [
-    "Insights"
-   ],
-   "s": []
-  },
-  {
-   "t": "Promouvoir la coopération entre le ministère vietnamien de la Sécurité publique et SBI Holdings - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNU1Yxc0RIbUlOUGZLdGRhbUZLR1JLWkNHdVktUU5waVdBcVo2RXRNTXdSZzZZZnplYlJ5MC1QZWo5UGxqX3J0NXJsWURNUG94S0hSblBfXzhkN2VUWWFPY3pjTFF5U1lqZTQtTTRYNXdZdE1BdUFmdTJwbTdnRFMxNUJsWFJfRUNqLTJJ?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798044937.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Cloudflare : hausse de 3 000 % des appels cyber - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQUExsd0VXRk1KekRLTnBvY1JMbzBCOElEZVJTMGdXSXU5dGtpRmZpTlF1TEY1UTRnQlpELTlsazcweHdmX0FOS0Y3Q1hCUi10TzRheVpBbUhyQkpacUdZUXQ5Qk56cnVYVmRRRFhyWVU3OS04OExleWNPbEduZlhzT0YyMTNHVzU3TGt2MVBRb0ZjRDZHLTJSbnk4bnB0Z2d3WHdSQzJWYm9GcnRNVHFXNHdUZFNNSnVpTkZEbEtCZw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798044917.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Garantir la sécurité énergétique jette les bases d'une croissance à deux chiffres. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNZGQ2UFYwV0lKQTZLNzFkUVJ4UExQQmRUR1dsRUtvNWF1WlZVUUJPWHBRRy1meEY5c0NkZlpBSy14NHNKZUxzN096VnItRy1EbmNmTlFTOTkxbldFZUpINjFWZHJVc1JPU1pkN0tYZVdpZmRYQjVzZEJXWjlyZFZLeHVBZHNsVmRNNS1ubTBPdjVORkc1d1pF?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798044850.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Drones, IA, industrie militaire : La Tunisie veut renforcer sa coopération avec l’Inde - webdo",
-   "u": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRlB3Qk81anhqemo5RlYwaGViYk9YdDlYTFNHaDBSaDYzdHgyOUVSODByVXYyZHY5UTBBb1lDbDNKQUk2cWxpWk9zOFZOMWhnRVRyaWJpWDF4MEFXWEJkTkp0aE9RRDJNV0RMeGx0ZUJiNFJsTnR6TFNHWHAta2d1SFpjSHVNWmZFSTMxZHFGMXdWeldyM1B3YTJhRU1hdjB0TW5RT1hzWVpueU8ySUxzOFdfX1Jzd25JWUZKeFAycHMyWW1kbmlXRzE1Nm8?oc=5",
-   "o": "webdo",
-   "ts": 1798044780.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Quand Wadagni s’inquiète des effets de délestages incontrôlés, Faure préfère les airs - Togo Actualite",
-   "u": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQNGE1WVZTSEVkX29FcFlOLTJlVzMzRnJxWUhtZnlTRjBZeDlPbGhvanh1MkFPUFVrR2MyWHNNOFJMWjI3UzlpZXBZMnZaR3A4MVJhLU45Vk5wZnd2NWk2MU9GNHFfaC1HbWFrWl9ISVpKVmQyQ1JfalpvbFZXb1hOSE5UQzlweWFOMGdXdncxVHF0Y2VZYTRHYUc2VDlfNHU4cjJyNjhPVE8zenhJZHAw?oc=5",
-   "o": "Togo Actualite",
-   "ts": 1798044744.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Le Cac 40 s'offre les 8.300 points juste avant Noël - Investir Les Echos",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdUxBRy1LUlhSanNFU1RSdV9YbzNWQW1pRUh3XzFsRHlVdmxGOFhNM0xQUldnWlRjYnRSTmNyN1daNVRyRl9faXJ4dS1qQlVZc0lCdTBxWTFMSUxjaDhCbDI3c0dHSUFhMVN6VjdOd2N1UEJoUEV2Tl90UERTeUl3azUzQUpVTk5CZTNxN3VHMW9XZ2RQeGE3cmRyZllfWlBLbGFuYzVuZ3N0dktqTUxSejlORmkwYV96alZ3SA?oc=5",
-   "o": "Investir Les Echos",
-   "ts": 1798044231.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Des élèves de Lao Cai remportent le premier prix du Concours national d'innovation pour les jeunes et les enfants. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQ0JTWlVHY0xoS2sya2dfMElabXFfSDg3V044U0tRZHljSnE5SDk4ZUdnZ2lGRG8wd0dHTG54N3VMb0FiSDZHZDB2a3Bhd3ZpR3VnQXhTRmVZbXhqUVlqY3dkZk1aalJSVFVpQ19DY29RWnhMbldHOV8xdDV4bEpHZExTQzA0RDhuVzU5MEliYjVzRU5mNmh6NDBVR1JhUG4wSloyNDdmUE1MQV8tRHZzSGx3MUFLVlk?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798044193.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Le Maroc plaide pour une administration plus proche des citoyens - Atlasinfo",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQZU9FYVZMUGFBZHcxQzVUajhsLS1jeGJucXVRbXZZS2NJU0lYY0ZTTmE2V2tmQXVkNnQ2cWNac0VQaFZ0aExrVUFody03NEczNmQ5dFRPcHd0SHUzZFlaX1FKeklCT0tnS3FnU09UOXZMWW1ENHFXRDV4eWthN0lvQWotYkpDcEIzbzJ2dGxB?oc=5",
-   "o": "Atlasinfo",
-   "ts": 1798044168.0,
-   "m": [],
-   "s": [
-    "Médias & télécoms"
-   ]
-  },
-  {
-   "t": "Que se passe-t-il aujourd’hui avec l’action New Era Energy ? - Invezz",
-   "u": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOUlpnSjVjSnk1TEtCeEU5aWcwajdrMzZDOEtHRDQ0OXJJUy1wMG9OWWFhWjlNcnM4bE1qVDNlMEY1YmlRckpfMmpjbmR0cjhWNmNDNldhQ2ExN0dSeElJQ0dpQVN4UW5GMWozaWJpNG9ZREo5ZkZRd1BRbXVTdmdKT0s3TGFoc1piME5FdS1XbzhnbVZLczV5dDJtMDlRbFg5Nk9n?oc=5",
-   "o": "Invezz",
-   "ts": 1798044000.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Le cloud, catalyseur d’innovation et de compétitivité - Il Mattino",
-   "u": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQaEx2Wkl2Z1VNbU1KWU9JWkQ4V05fTk52TzZWN1o3V0w2UlhRa00tdzl1NVdxYjRrM3QyazhJNndpRjB1Z1k3MWstLWtkVUNwS3BES2ZyQVUtTjhib09DdHBrTUtQN2Zqb1VIckg3UXpLaFNrSVlxWUszZ3h0Z0gzdURha2hNSkNiYmoycXhrUTZveE5nbWhnetIBngFBVV95cUxQOWhieUY3WFQ1NkpaTXpueFgwVTZVblVjY2RkUi1zSUU1dDJKdlZzbFJfNHQzak40SEVPcUtxazBIS2FZVW9tckdIZ2tMMWtBQnh6QnNNc3JmSjF3T05FZ0kxNV9nXzdIa2Q5YW10UHZEOUtGX3RvMENFU1pnRTlfaHdFWGZBWFNXTUNYeUZpM3RTb2R0SjA0MmNKUlBaQQ?oc=5",
-   "o": "Il Mattino",
-   "ts": 1798043757.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Une feuille artificielle produit du méthanol grâce au soleil et au CO₂ - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNc0w0SkZJTTJrdXUyb214dkRaVkd6UDhPRjJpVG9XT0hELVZIVkhucVJJZjg0c0ZXMWhsT2NxR19UWXdBSHZZX3hIYjhlZUR6eFVSQkhLUXA5d0R5MHBEU05nYWJRVXZUdVJJZGxTMU84M3RtWkFfc2NfUGh1RTdpMTlBY0owX19RRndEaGlLY1YzLUloU0dfZXYwdnp1ell1Wm9ELVMxSFJrSDBYUXkwYWFRZEJyZW96b0RWOFVldw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798043605.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Leur innovation a séduit Dior et Vinci : ces deux Marseillais vont participer au plus prestigieux salon du monde - Actu.fr",
-   "u": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQYVNtWFdieTZlbmpRejZiUGZGWnNqajZ0Nkp2SDZGbkVmYzFjMU1Nc0N1NUlsckJOVk9rdHdibjF1bFFnSFl2NnI5dkZaYnVwaThVOGhjSnBzQ3hZZ0V0RWRNMW9CTkhMZlRhbjllZ0o2M1AxYWV4RDNLVllRTFQ2QU5UcTMzNUJjN2hRdTVnakVQSkplOUtCOWJfQWVZeGlhZFZIRDhBa0FfcVZHTm51NkNWME1aNnZKTFA2U1RlRmpGejRUWnJnT3lyTjB0THVuSXlndG1hNkxWN1JHQk5sN295XzNjdzdKeURDa0ZmeDdHRmxUSUxNMnhHbmN6YWQ0Vkwxcmo2bGg0VG1qNG1lYw?oc=5",
-   "o": "Actu.fr",
-   "ts": 1798043542.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Les lunettes connectées de Meta bientôt interdites aux Pays-Bas ? - FashionNetwork France",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNeGVtVXF3cHZmRnZILUpkQWZjdm1CR0Joa3hLbnFETUt4VTJPR093R3ExUlFEVlhaRGhwWUFIc1NWYjdUX2ZoOWZGUDdfUDZPY25fOGtNOEk3WU4yV1ltdXloU21QUGs1U3lhLWhLeUFGUUxfUzFEb1JmZmZ3YnlCSlVSd3F1Y3BGVXZkSW5ZUlBPLVliZVd3MkFOeUxvVkF2eG42Q2IycXhYODdaMU0yVmFn?oc=5",
-   "o": "FashionNetwork France",
-   "ts": 1798043419.0,
-   "m": [],
-   "s": [
-    "Retail & e-commerce"
-   ]
-  },
-  {
-   "t": "Comment l’économie intelligente façonne de nouveaux atouts de développement pour la Chine - Guinéenews",
-   "u": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQOGVLTWZqQjlzV1puOFlZVjlqaXp2WHhrZkRpaHlfTXVraDNnQWRaVHVmWmRkWHN5MWlDREVmTjRTU182STJ5RTZtdGtZd05FNDI2RDhsLUNPRHRiWWFWUkRya2ZucmpnX2xpejZPVDJKYl81My1IWm16bnpUUkQzczZtdUc1Sl9EazE3eDNoVGZBa2xrc3FlbGpCX3Z4WUpJSFpGWGlBUVUzYzlrMGk1QTN1YWh3ek15b0JYZ0t1VlnSAcABQVVfeXFMUDhlS01makI5c1dabjhZWVY5aml6dlh4a2ZEaWh5X011a2gzZ0FkWlR1ZlpkZFhzeTFpQ0RFZk40U1NfNkkyeUU2bXRrWXdORTQyNkQ4bC1DT0R0YllhVlJEcmtmbnJqZ19saXo2T1QySmJfNTMtSFptem56VFJEM3M2bXVHNUpfRGsxN3gzaFRmQWtsa3NxZWxqQl92eFlKSUhaRlhpQVFVM2M5azBpNUEzdWFod3pNeW9CWGdLdVZZ?oc=5",
-   "o": "Guinéenews",
-   "ts": 1798043038.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Le PIB a progressé de 0,2 % en octobre grâce à l’extraction de ressources - Radio-Canada",
-   "u": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQQy1fa2NXMHlMeDhyS3gtWmQyanBSMklUNzZpV2FaTVBDZUg2VmZhcm9Gem5Kb1NVTHZxejlhZktkT3g2YlpnZzRiRjIwQTRScm9aN1QtMk5rbkJveXN0c19PYmlOLUJJaVBybzR4VmFZMjhvclJkTjBIVzhWWlptR0pDTVAzN1Z4OEloRlRB?oc=5",
-   "o": "Radio-Canada",
-   "ts": 1798042947.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "FITUR LGBT+ 2027 à Madrid : dates, programme et exposants - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOT0U4TjVIWDhaZG5lb2hUUFRCVi1hOUJ2RVRiaWY3RWMyY0pCQURIZkZGMDk4VDczUGhwZmYtd2ppSE4tbDBlaWFxLV95TndKVjFZSnhlVHdPc3U5RVNRS2lVZmdkeko1ZXoyaFFpdG53Mk9UTUFjakRuRjlZUEZIcnZ4Z1E0a2VVR0xEQmR2UkkxcWFlN2U4ci12YXBxeWh2SEpxLTRUbE5VVmVWUVFWMl9BaW1naDJOa3c?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798042709.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Tesla Robotaxi sans pneu : vidéo tournée à Miami - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQT2RnblhLZUhtX2FrYnZRa2RWYUhXMWZrTGhxbkRYZnl2OE9vbWJuV25sR3lnU3Z2Z0VrVWctVUNJME1xZ3pZVkg1V0UyNUdKclNPaTRFYko3M05VcVR4ZkNGcEJRY3dkT3hRekEtN216Mm0yekxhNVVOdXQ4YUdYZk5qQmpoekgyR0laQ3pnYkltaW4zYWlDZ3FlalBMU1BONmtQU3hsY3h4ZGtWQmV0Y0REU0Fxc2hxUk5kTXN6WQ?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798042543.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Et si l’IA créait demain un médicament pour chaque patient ? - Webmanagercenter",
-   "u": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcVNnaXBEWVBra2RaaFZwMngyYmI5ZVEyeFNJY3Niam1HSWFZdWc1WXBLVGNkRGVxR1Z3SDIzSE9LUHdYLTVpQUFaTm0wdDFsQ0xuWkNEdVBHc1ZSWEV6cDhTY1BXWVhsd1JkMzlXNU9zRlI5cnhqSHlIYmREZWxhYTNDd0lPOG5BT1BiU0I5aS1YMFJUUmltSmN2YVVQU2hVRFhsYzByTW9nLUExUlE?oc=5",
-   "o": "Webmanagercenter",
-   "ts": 1798042328.0,
-   "m": [],
-   "s": [
-    "Industrie",
-    "Santé & pharma"
-   ]
-  },
-  {
-   "t": "Nouveautés Facebook : la chronologie des annonces et mises à jour - LEPTIDIGITAL",
-   "u": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBKRGdCWWRvSzhUYzYzNmdZZURUSHBtZENPU3NRbGJvV1d1N1o2N1VjRHAtS0xZTk5FZEhnY2FZRVNIR05uUWh0ZVNqSDNlTHJxN3dva2FycWtSMUdiR1h6Y3FUY3lOVXBfVTFYSHBmcEpqSlNENWFqNV9LVQ?oc=5",
-   "o": "LEPTIDIGITAL",
-   "ts": 1798042266.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "Quelle place prendra l’intelligence artificielle au travail en 2027? - TVA Gatineau",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVHM2czE1YlQ5NjEyQThvamE4RHZKbEZQNGUzNV81bDZWUFhmNExSRWI0UjQwMlBmOUNnTlJLaVg0ZGRseEc0cG1lN3hoMURsLU4yQzlYMERqN1hEYnFXaG9FMmg4SmRoUVBmQXZKTU9mQ3c0OFpSOWVzUjFINzZJUF84QUgxb1AxZWl3WkRJSWtvTU5H?oc=5",
-   "o": "TVA Gatineau",
-   "ts": 1798042032.0,
-   "m": [
-    "Marketing"
-   ],
-   "s": []
-  },
-  {
-   "t": "L'énergie au service de la croissance : un moteur du développement économique durable - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTUc2QVJXUWgyQXprRXlrZTY0RldLV3Mwd0hPRHp5OGhTNmFWa3M4cXVWNmZKanJmWE03QXB2Y2N6ZVNodGx2WDU3MHNTdXVGYlJLSUs0NFJoZjdheWVJYjJwY2djd0VXa1VwYXJoMjkzbUktYnhzTTNjRkZXMGJfLUxzWm5EZ2JDYkhUTGg0dXcya1E?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798041873.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Volkswagen veut concevoir ses propres puces automobiles - VIPress.net",
-   "u": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkRVcFBtYWZ2VnNXR1AtREFpWDlwdDBCbWxRQkdIUFM0UTJtaWYyQkVHMXpiVUx1NExXNnNFUkZtbGxOdG5sM1NxLUtBSlJYVEpNbDNBSlVaT203Sl8tMWdvUEkzUjZnMW1HV0JkZ0EwTnV0ZERFN1ZQMjBwQlNaTTl3?oc=5",
-   "o": "VIPress.net",
-   "ts": 1798041738.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Proposition pour Hanoï de diversifier les sources d'énergie des centres de données d'IA. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNX0FFRTB5SGNWZW1WWmo5WTlYSDUzNG11WlFWQVdGQ3RrUXB0UllOQkVVQ0NWb05hT1duV08yUDlSMlh3UDNUaXQ5NmVQdkNVQ2llTUNBNzNhbzYtMFVOVmgzNXVqQU1xN3FtU2dWM1BZUklvVnJQWDJSeXFScDY4TVl0ak0zNUlsRmF0Y3ZBaEJZZw?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798041698.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Anfa Realties poursuit le développement des Villas d’Anfa 5 - Lebrief",
-   "u": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNektFNnBnQ2hwQ19GeDg0NW5vQUJSckVFSGZnaGVGc21ETF9nMmZMSzA5OWhFb2RXRktlRHA3VUpmRm44ZThGMFJSaEZtSlVVem5QUEpybjlIN3BFRDhTUERUMHVJQXVkZ2JWTEIzTGxMWmdWWWFieFBsY3BWNkZtbVdfUVpHbnJVNWZvMFRrV0stWHlrZVFB?oc=5",
-   "o": "Lebrief",
-   "ts": 1798041660.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Régulation de l’IA : le Maroc prépare ses propres garde-fous - Lebrief",
-   "u": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91eFVQX1E1ZWVESk1kdGtPM2xhdnBEWjZjUHkwVUlhOTJ5SUFJRUlmVHRjYmt1X2tnZ0I1VnJfWVN5NURyMEtnTC1fQzFXaUk0T1VlN0lfYXJzWF93aHVxMA?oc=5",
-   "o": "Lebrief",
-   "ts": 1798041600.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Alain Bouillé, expert en cybersécurité : \"Le système bancaire a toutes les capacités pour résister\" aux cyberattaques - lanouvellerepublique.fr",
-   "u": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOYnE4enNLamswLUprelN0Sm5ZdTB5LTAtU0Z1Y2l5RjctXzdLclJnajhDeThaR0dROTU1cDVmMDJ4ZC1ZQm9nU0ZfOS1iaVI4SDhFRkpOQ09icGJpbzBRQTJvLW5CaU5XbnlfVEl6ejUxWUdROExzbUlnZS0wQ1AwMHBhS19wR1RpZWNtQnpib3NzOXlwT3dmZDJsQVRVVjU3cDV4OGlmbDRaTlhXcGZzREFkS1k0N0VfUG9Pd254ellkaGVNTGg2YlR6bV8yOE92eGxTenI1QTFjZFBhcFM1NG44Ym1BT2EybFJySnplM1k3YjhlOVBQWkJoMXI?oc=5",
-   "o": "lanouvellerepublique.fr",
-   "ts": 1798041600.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Eau, énergie, alimentation : le HCP et la FAO préparent les scénarios du Maroc à l’horizon 2040 - Finances News Hebdo",
-   "u": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMkJRUVFWVTRFQ0xmWlg0dlJJZTRXdFVsRVppbkpPQ042cDktUTJLNnptd3BtZDRzSEFKQlBSSTNKRFJ6MV9IMWd4eTAzNmFEeEd5QjJiZE1sMWpndjlvTGRBMFI0a1p6Tko3cnItdl9ud0ZQR01RUUxoVmxFaDhIMzJhQnNDZE9meXpLVUFnZnQ4LU1JMm9PdDFndE5sX3BlT2NVWUFpcDhveVRodTFFdHM5MnFBQQ?oc=5",
-   "o": "Finances News Hebdo",
-   "ts": 1798040940.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "TRIBUNE – Innovation numérique en Tunisie : du laboratoire au marché, le défi de la conversion économique - Leconomiste Maghrebin",
-   "u": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMXpjTGhZVGIwSmQwRm9Ld3lTTmlGVktJYlR3M3VObjBpV0k4YlRoeVUtZmM5RkMxcGhXSXlBM3lORC11VHNBMzV5NTUzS0tWRkJRanBzVXYyUnZ2WHpwZWVuY0xtNWl6di1mb205YXluUG9ZQ2IwaUUxbjdTNHJWaWQ0TWFRZVYxdVlyc3p4OVRKbjNjaTlTQmh3RGdrRXBObUZHMDhlX2dCcGdienZVTWlEamtjV2ZwY0FVZTRaVmxmVk50OHRjZlhNVVY3a1dVVVNQRENsVHJsMzNlUmJ0OF84NA?oc=5",
-   "o": "Leconomiste Maghrebin",
-   "ts": 1798040706.0,
-   "m": [
-    "Innovation",
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Le Bitcoin remonte un peu, Anthropic rassure les marchés crypto face au péril quantique - Génération NT",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSnFTdU1ZN3VWRlV6V19RdFByeHpZWW1sUl84ZkJVM2tLdnFac2JmYUlrTFFseWpBdVp1TzdXa0prODN2YTRzNTZvWVZ0amNZaENaVGRxZmJ6ZDc1d2VrVzZfNUxyZEVFWmo2a0dYdERXZDRnQUlTRF9kTXI2anVLX0wtMUNUaXlNMFF30gGQAUFVX3lxTE9CZXpmeTdjTl9qM0UzWW5SME4zeXg5ZWIzZEZRMUIxeDg2MXFqT2hQWlhnd3B0enZlaXBQWDltZ2QwU2JoYmpvSGZYTXJJdnlBeWxqdGxfaE1MRXlqRVNGTUpTLXNjV1lBNlhDM0FvUkdpUXdCNmQzX0dTYXRKdEdCT3NNdkkxdElNa2tOaGQ2cg?oc=5",
-   "o": "Génération NT",
-   "ts": 1798039801.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Si la Chine bloque ses terres rares, même les voitures diesel pourraient manquer d’aimants - L'Automobiliste",
-   "u": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbVlkS1JSMmFZc2ZBWUJyM1B2dXpIMlpFTEluOF9FbmdrMndpSHRLbTlPdTZrQ3llV0FUdkZSSVBxcTVJTnNEVzVyVlVCWG0tX3pmMEIyMHBZUHM0NjZxcDFaSmt2eG5BZmRUM2JHNl84MTA4d1NabnpBcDFOY3k5ZmV4R21QNW8?oc=5",
-   "o": "L'Automobiliste",
-   "ts": 1798039200.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Usure des pneus : pourquoi le contrôle visuel ne suffit plus - Auto Infos",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMWdGcGRCTGJ5dk8xcE5YbXlMQlA0RWtrLTlPb1VUb1UtcmY1dnZWVDNQZUhzb3d3MTQ0dXlQQjVwVTJKUWpRQWdsT0tDNmlPNGQtXzBRN0dDSVYxdjRGdWJzbE8ySEVGVGxwNE9uSm0wZnRtalZzWXVHRG4wb1Zsc0R4ZkZQSTlpNE9nWlpNanlqWHI3Z0VPRDR1VFhKWUVL?oc=5",
-   "o": "Auto Infos",
-   "ts": 1798038900.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Japon : la banque centrale relève ses taux, le gouvernement mise sur la relance - Gavroche Thaïlande",
-   "u": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9UZmM3aDJVbXZBUmFqZzNPc0dMM2tpeEhhXzd6TDZ1UnpZclp4aDY1SlFRTlJZb1o4RkIwUW9xXy04VGlrYTJLMEtDZ0xPM083QmJIYkRPOFJfc21MbjZIb2NPbFAweHVBc1VNQk5GUjJyOTlUTy1ycUt2dEJMZXc?oc=5",
-   "o": "Gavroche Thaïlande",
-   "ts": 1798038775.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "Avec l’essor de l’IA, les centres de données pourraient consommer 950 milliards de kWh d’électricité à l’échelle mondiale d’ici 2030. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQam5yaFIweE5DVGFlV2xoWms2YTdKcWRmeWpIX2tOV1lsUjh2WkNCNHRrcUROSnd1VkpCZmhZS1pvQ3NGSzFMSzFwYkczcmlydEJkUW9vLXI5YjZnRzQ0c05Uc3N3UWtBdUZrYzZ2VGRUblc1dVJVTlY4ekRFZ3BzT3Q4N18tUk1fR1ZMd24yMVBwWEowdXZGVmw2cG54TE9ZVGc?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798038631.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "De l’industrie au développement informatique, la recette gagnante de ces PME qui ont réussi le virage de l’IA - Le Figaro",
-   "u": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOR2tqemlaaFlSNFJ1MGpieGJ3NEFFbUlodkdpOVdIZEdBaF9HZzdUbEItWlRUZU1rLUJreGRONzhteXVXbjRtNmNPWmdLcjZCVzFxR0Y5UTNxQjJtV1V1OThLOF9QTy03NU9DVGlPWnRWTmx1MVpxU1FHdnJOQ1VRTm5zV0xNRGY0eG15QVhoR01vc08wbTZsZmw0RkhtWGFCTG5JcWhKYmFHUk5rMTBFMWExOGNXT0NxdU1ZOV9UNy1pWUpEd3FkM244TXI5RkExT0tadzIwS09pUWwwUFBTUVdKcnY?oc=5",
-   "o": "Le Figaro",
-   "ts": 1798038000.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Dans la Silicon Valley, les artisans de l’intelligence artificielle consultent des astrologues et des sorciers - Mon Carnet – de l'actualité numérique",
-   "u": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNMUdPV0w5SWNnZkR6UVQzTnAwNnNDN2ZSMDFEQ0ltMVRGRGtWNG4wVm1aMU5UQ3FDcndkYy15c2JOa3d3TDJIMDJIV2YzeVJRVHFCTWkzVjE3dnRCbmx2T1hJQzF6YTVIR3BIVUdiZGpuNllwcXA2Zl9JQkRZMUxKUUhtSlIydzdwQ3BjSkZKcjFwOXB5Tllicm9sc0s5Z2Z4N1F3NUswbUdaeDQ1NlJFV1o1ekVQbzRJS05lY2JYaXNQTzRDRnFwUzdpY3ZwNTR1Y1ZXMUdKTk5tZw?oc=5",
-   "o": "Mon Carnet – de l'actualité numérique",
-   "ts": 1798037875.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "La limite de l'IA, c'est l'énergie. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1Idmh1cDhBZHpWeUVNVDJOcjBPZ2RPbEpwWXgxVWFOek0wTmdQT1J3bjVxYXJjeGlyZ2xVVXhERzlVVjlqazQzTlJaMVR5TjhsRUJfVHg1WUNsZ0tJcTZMQmN5c2Y2UQ?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798037791.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Mistral 5 : un coût par tâche compétitif face à ses concurrents chinois et américains ? - LEPTIDIGITAL",
-   "u": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2FWamszU1dHUUZMbXhSTWNPQ3QySWk5SnZaX2pjQzFBZW5sQWc3RzJ3Q01ibjV2MUxMTF9Ib3VPeFdaNXBzZDhwdW9OeUdNdXJMamlUeFREaDdaTVg3cEs0cUcyMmhNUm50amtTcVNlczZUSDlvb0t1S09pcHFRQ1A3X3gyLVNka1YxMmprVmdNT2dMVmFsdThNWTJ4Y2V3dzdna1JoZk04M3V0bnVfbTZraEY?oc=5",
-   "o": "LEPTIDIGITAL",
-   "ts": 1798037664.0,
-   "m": [
-    "Marketing",
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "CJD Maroc : 25 ans d’engagement pour l’entrepreneuriat marocain - Lebrief",
-   "u": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPcVVHNzhzbUV1ZjZpczRIUVFWTXdqQzZ2RWFpTEVBODZCOHN6ZVotcjdjcTh1Y0xrUXlwOUNNR082OTBxMnhIdG1lb194MC01SWIxTTctQTBNWW54Rm9JZjJwQktGNm9jY2tMc0RMOUVuMl92UFI1RFdyUkcwWDBJWDM0R3dVZXpTbm9fbUotSW50RWdkU3NZSnhNeFNtbHVu?oc=5",
-   "o": "Lebrief",
-   "ts": 1798037400.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "IHG rachète Plum Guide et mise sur la location de luxe - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNVjV5SjNFaS1WZHpHN3hhcE9ZaGtjNDY3YXl2dS1xQ0JNZGFiLWVHd2ZZUUZWZk8zLWFiSEdoWk5IQ2hmeHRaRzVwZ0JweG9UeGhfY05aWXJJUnVEYWpKMDFMQkh4ellKQnhGMnUxM0NfM0RhMWkxZDl6UWctWDh2R2RwTkhUQ19HVjVFUjB0TkdKX0YyTUJyb3dDanpqcGRMUW5rU2hHakNNYVllQXROVFZSUjI2YzRjSkE?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798036926.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "« Notre voulons doubler nos parts de marché aux Etats-Unis, en biologie moléculaire délocalisée d'ici à 2028 » - Investir Les Echos",
-   "u": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNcnlWbE1ZemplMkZVaDkwOEtoRUhqaTd2SmlTcjJRS2wwTC16cG1TRDg2bk03N0taQTRrMWtpYWxrSGh3TndkRl9TZEJQLU1pNXJnMzQ5ZU52NDlSZzhnX1Q4eFhVdmN2amlkZnozUm5TY0xDNlpzTVZzeUkzcWNLNUZLQzlpOGE0aTEwNE52azdqM2VaRDNDa0tvZW1HZWp1VEF1d29DcnpDemZieTJUZnNmNkVEelBFMGh1TkhZVGZfdHQ1ajNRSjJkQl8tdU8xNWljTlFmRnFrTDdyS0x2cjlacHNXbnNoa1QxS01ycEJjQk42eVVpaUxFSkNzQQ?oc=5",
-   "o": "Investir Les Echos",
-   "ts": 1798036693.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Autriche : recharge nocturne sur les parkings des commerces - KarloBag.eu",
-   "u": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPZDl6bmk0VnBpM2dwcEY3a2RwVGJidTBYczdBUEpZR0lpM0o2VjRNa2tVVmRWZXRDU2NuZEhYdnNjb3p4c29jdTJUbDJfbldyNG5jUHVNaTB6eW9qay1SNE9NV2tzdjRyb2hJY0JGXzdBQjhUX1IzMlU5bWhJMWphUHZOa3hobnVLVnlYVkU5NkRLN0pCdUxoRWRxMjVib3FvYjJ2czNkZXFJTUZDVUhqZmg4R2ZuckJLUDZ4SGhEaw?oc=5",
-   "o": "KarloBag.eu",
-   "ts": 1798036419.0,
-   "m": [],
-   "s": [
-    "Automobile"
-   ]
-  },
-  {
-   "t": "Croissance à deux chiffres et défi de la sécurité énergétique. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQQnd5NWxIUVpYaHp0WmZ0bzNDWTFKYjJJSHZra3lHSVFGS2VWeGxENlA0aTNGeXFfUVJPZkVhSG45RDkwcURvbl83YUZuVGFCa1ZDMEw1MjlLYzFYejNoenREU1FKajNCNWo5OHoxVTBDSFNNdDhTaUZMQ09MU3Btd2pOUzY3UQ?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798035968.0,
-   "m": [],
-   "s": [
-    "Industrie",
-    "Énergie"
-   ]
-  },
-  {
-   "t": "iciHaïti - CONATEL : Vœux de Noël et du Nouvel An 2027 - IciHaiti.com",
-   "u": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPLWhieE56YVNUejFEM2IzS01HeFZ1X0xmYnliMThJWjlwZjBPenNTUzREUTNhbURNX0V5VzM1Z1hsbU1pQmF5eWp3Qi1sYzI5RmtiTHdBbG9PekFTaXU2NFozVUR4YmV1N01MaEF2NzZWZlFmZHZ0bzRHcEZOSzlhX2Nab1hjN0poWFFDbWl6MHZMbjhtZWxoaUFrQQ?oc=5",
-   "o": "IciHaiti.com",
-   "ts": 1798035844.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Économie 2026, prévisions pour 2027 : Maintenir la croissance malgré les incertitudes mondiales. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNV18wOVY4Q3dpUndHR08xamZ1WXZmMWhGVndiZkcxWnZjdUtyNjROaFM2RndNQUZXbWszYXZvY0RRa2lYdXhIVGREUVVOSHJCUmxkU1htNmdDcUEzM1pHMnpKVWxBb0R2SEpoQWJuNmFncnJhUDE5VTJBTGFKdVE2eDJTaGdzNFAtaDViOURVcTBWNDNFM29aUHc2SEJaSmFlcGc?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798035531.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "L’inflation américaine atteint 3,8 % en novembre, les taux de la Fed en ligne de mire - TradingView",
-   "u": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBRRVlrUG1Oa3VpU3NwbWFqdmJmV0NyV01WN3Qzc1ViYnJ1eTREblNXcnFQOTZzQy1saEFJc29MV0hubnN6SlBNNWt4VDR1U25rQTY1eEpyS2xnX0E4LURkQ1dfSG9mUQ?oc=5",
-   "o": "TradingView",
-   "ts": 1798035417.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Investir dans l'infrastructure de l'IA : inquiétudes concernant les pénuries de financement et la surcapacité. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNU2tYT2pJcHk2c2hrSlJnMm1jR1VFemx1bUJvNEw3c05pdmpxcW4wRmFabExKZ2RmWXFVeFhvRExhQzZUWTRhXzVrR2VLcVpWQ05JOGRDblZycUZVLU4zWnlEZXZTZEJUamlCa2k2dzZOV2tFLTktMm1YbVRyTlVZeA?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798035393.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Hanoï développe son infrastructure d'IA, créant une dynamique de croissance à deux chiffres. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQTHYyR3Fja3RMTC1nUW91aUNNTnBwaWhUTnpMdHdEclBDalJ3NHpwRmY0YUwtR0ZQdFhFNlNZb053VU5WQTl1bmxOb2ZhYnY3N2dsUDFsclBwNUdJT1lPbmtaM0VTbGNzS3JERjdZX21TRmh4bzNtRkVHXzVKcHNnc3dqOUVBcjFHZnhqam9qRVQ3Q2h3?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798035359.0,
-   "m": [],
-   "s": [
-    "Énergie"
-   ]
-  },
-  {
-   "t": "Comment concevoir des interfaces IA qui inspirent confiance ? - La Revue Tech",
-   "u": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWjJRZkZrZnBuT1UyV0F2eVFZcjNmZnBJTHFUVmdfdTc0NTNYUFlkdFdsMFlpZUtUY18zZlFxMEVDNWtEVWpCdUxRbFZzckZFdXI5SndySkNmV19qcE5ZNGFRRWtpSTdxOU8wUXdDdDlHZGtDUXN0bk5uQXpScVUxSVl0bVJOUjZIVWJz?oc=5",
-   "o": "La Revue Tech",
-   "ts": 1798035111.0,
-   "m": [
-    "Innovation"
-   ],
-   "s": []
-  },
-  {
-   "t": "Hanoï prévoit que l'IA deviendra un moteur de croissance industrielle à deux chiffres. - Vietnam.vn",
-   "u": "https://news.google.com/rss/articles/CBMipAFBVV95cUxON2hJcmZNVmhCSmxCY29aWUxjWjZFbXZPUFBqQkEwN1V3T1ZFU3ZVdDctalhfbEFuZURqU0NuNjdma2RlZVpqOEIyUHFWS1lEQjhCU1BjMzE5d1hBdEIwaXlBcFpBVm9sRzdqVVNlbW1BMm53S1E0cHVKdmk5Umo5X3pEOERjMG0yaEZGZFp2T2RKdFJoUG9OdWRkelRfUk9kUGJWUw?oc=5",
-   "o": "Vietnam.vn",
-   "ts": 1798035036.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Hôtellerie internationale : double consécration pour le Tunisien Lotfi Mosbahi - La Presse de Tunisie",
-   "u": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMjlmcC1ISUhDN0FGY0ZEQlBNd2RYanU1MmlndDM4eXVmRU8yXzR6U3pQbDZ0alJsUGtjejBnUlZPakJQMXBYeTVDSk9XaEd1eVF4MFVCMWo5Y0xpb2U1N1E1ZnpvSGJraklCVGFjdUYtVDJfUEVYTnRpWDdUQ2lOX0VaSGNGQ0Itb0w4RUhkRE0zaU5VdUpMbXYzc0IzTTE1MG12UHMyTjJ6bXV3QmRrWGlB?oc=5",
-   "o": "La Presse de Tunisie",
-   "ts": 1798035021.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Risque de cyberattaques : comment se préparer? - Radio-Canada",
-   "u": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2hCcEczbUdiYjNBUjFrSDloYWJhdkl2M2tqb2QxWnNnN0k0Z3dMNWUtTklfVFBMQU1hTHRjZU9ONFNhSEpkUVd0RWZVeHpyaGRRTGdQenF3alRQWTdZeUFNN1JjUWFKcUp0TFRfejZWc3VBRTRpYTNjQm1GRXctMThRUnhsbm1NVXdiYmRyODM?oc=5",
-   "o": "Radio-Canada",
-   "ts": 1798034992.0,
-   "m": [],
-   "s": [
-    "Banque & assurance"
-   ]
-  },
-  {
-   "t": "L’IA ralentit les embauches et les revenus des jeunes travailleurs, selon des études - Dataconomy",
-   "u": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV05QakFOMHFycWpQMkVvaktPNGlCdU1qZFAxUU9uZkV3YmxPTkNHdXYxMmxGUDlEVXVodFk5WnhJRmVZQXM5XzU1T0dVRzhtanVlWExaNXR4Q093LVFCa2xQaDZ6YXlMX3FnYlg4QmV4aDZobXVhLVY2ZFlZbUdfT3hrOUV4Z1oyLXlNTlZ3bXBTMTA2NC1aRjRHR1NCUjhFLVFpc0xwUEFsUDhSeGtOXzM1VDVJR1d0Rkczdw?oc=5",
-   "o": "Dataconomy",
-   "ts": 1798034443.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "Goldman Sachs pourrait embaucher moins de jeunes banquiers suite à l'augmentation de 40 % de ses commissions sur les transactions - Business Model Analyst",
-   "u": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOZHBHeGpOLTJrTTRNN2RwcHExYVF2bm56WkVvcjBaR0x3dXk0WV9jVXhCYmJxWDlGMUd1MUNrM0Y1bHJuZmtSS3VtSHp6RGF6MURXNmJZQzZFbVFNVWJJZnV5ZWV5cFV2Q21UNllRLUJ2bEF1M2U5QjVWV2VSdmJmanVETVR4Q2FIcWROZzVUdE0wTl9Yb2p2YzVlTzcyelp4dDl1OVZtcWYxWEM1NDNOWDluamozaFBHdGRaMFZVSlQ1UQ?oc=5",
-   "o": "Business Model Analyst",
-   "ts": 1798034400.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
-  },
-  {
-   "t": "« Follow the money ! » : comment la croissance oblige McKinsey - Consultor",
-   "u": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdTc5dzZNeERubkl2MVZNc0Q0MG13a3pUMDdDbzlzWTlPV0FLVElHSnNHd0hyOTZjbWhNMlk4X2RsaGFRR0tNQ2Z6Z0NQNTlnakYwbXVvX2ZEUE9xM2RqS3N3dHIxU0wyNWxoY2NSRlNXenRjMWFwekktQnVwWjhWb0NKMjBkSUNRWVpxa0k3X2YzUQ?oc=5",
-   "o": "Consultor",
-   "ts": 1798034400.0,
-   "m": [
-    "Direction générale"
-   ],
-   "s": []
-  },
-  {
-   "t": "Cybersécurité : comment l'IA booste les cyberattaques en 2027 - Presse Agence",
-   "u": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNRDJ2UEhTMkh5eUpBcXZlMlQ4ZmJlblNfcThobWpOblFhZHNta0w0ZVBSNk12QmtOUHRORllnT1ZpOWhEWXVJY2lSRkxEZjJleFBsN0lTRTNhSmpkYUlGTl9lRWxjU2h1RElRT0tKSWJka1Z5cHBaUC15cHd1RFhxWGkyeDlGN1lEejFZenJyRk5lMHh2bEIzSkg1ZVE1VDdVcmg2aWxHLV9CYnJBWmVXSklxb2t3Q04w?oc=5",
-   "o": "Presse Agence",
-   "ts": 1798034400.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Puces d’IA : Le vote américain fâche à la fois la Chine et l’Europe - TradingView",
-   "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1SNnlYd19DVTVJR3BldGllbTBteGh1dHVfQTJKNElONTRzOTg0d1RzLUFkMFo2UXNHYTZCWmx3LUxYYk04RTVOQTR3U05QaHlHRW1sYnI0STQ5bVhBUE4tQ3pVQ3FFdV9JVVpsbg?oc=5",
-   "o": "TradingView",
-   "ts": 1798034400.0,
-   "m": [],
-   "s": [
-    "Industrie"
-   ]
-  },
-  {
-   "t": "Fonds de pension : fin de l'exceptionnalisme américain ? - Presse Agence",
-   "u": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOeEhXYXJabm0xRVhzN0NxdGk2THlRNW9Xa3VNejlGQmoxR2dtU2l1WUowOV9ENlA0MnRfeDBsZWxIaVdhbW1BTHhWUUg3V08yc0ZDVldndF9CanRneGJlY0NvbVdydkRWTjZ3ZE9fU194WWVFWUNiMUVvb0c0WmhlOC1VSzZ6NDQtNFhfdGdjWUN3S2d2WjRwU0k1dkNTT3phQ21DZGlQMkJ3WDBMSGVyVWNCNm9aOVgwYlE?oc=5",
-   "o": "Presse Agence",
-   "ts": 1798034400.0,
-   "m": [
-    "Études de marché"
-   ],
-   "s": []
   }
  ]
 }
